@@ -1,0 +1,28 @@
+{
+  "confirmed": 26289,
+  "by_lecture": {
+    "P01": 921,
+    "P03": 1369,
+    "P05": 1123,
+    "P07": 1046,
+    "P09": 1464,
+    "P11": 1892,
+    "P13": 1967,
+    "P15": 1597,
+    "P17": 1809,
+    "P19": 1819,
+    "P21": 2069,
+    "P23": 1656,
+    "P25": 1768,
+    "P27": 1519,
+    "P29": 1734,
+    "P37": 1213,
+    "P48": 1323
+  },
+  "uncertain": 47,
+  "unresolved": 1,
+  "locations": 35050,
+  "regions": 241,
+  "source": "https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/global-true-solar-time.jsonl.zst",
+  "sha256": "dc90e2051a21c82aae13518c9bbc905286d4ed9dea7a681c92f3b8ca608974cc"
+}

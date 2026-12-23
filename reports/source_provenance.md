@@ -15,3 +15,9 @@
 ## 盲化事件
 
 建立來源索引時，BaziQA 首屆資料的自由文字來源欄含逐題鍵值並意外出現在工作終端。該屆 9 題一律標記為已暴露，排除於確認性分析，仍保留來源與資料完整性檢查。當時尚未訓練模型或建立封存檔。此後僅輸出核准欄位與總數。原始資料、自由文字來源欄和逐題答案均不得寫入報告。
+
+## 天紀定稿與地點表
+
+- [最終核對版](https://github.com/Renhuai123/nishi-ziwei-biji/tree/ce039a4e6f9c350afe92c84c0b539dffee387aa3/zuizhong)由引擎作者在 README 連結。逐列讀取末欄，僅保留「確定」列中採納或重新核對的文字。去掉理由與其他候選，保留講次、區塊及條號供追查。17 講共 26,337 條，其中 26,289 條可用，47 條可能、1 條無法確定。見 [核對表](tianji_sources.json)。
+- 原專案 `950e22c` 的 `research/nishi-video-reading-final/数据` 為另一版（26,263 條確定、29 條可能、45 條無法確定），另有 `docs/tianji-ziwei` 的 1,848 條短引，均不混入最終版。定稿狀態只說明課堂內容的轉錄把握，沒有驗證預言。這些資料不提供真實結局。
+- 僅下載 [35,050 地點附件](https://github.com/Renhuai123/ziwei-doushu/releases/download/final-edition/global-true-solar-time.jsonl.zst)，999,250 位元組，獨立限制名稱、大小與 SHA-256。含 241 國家或地區、366 筆均時差。來源為 Ouranic 及 [GeoNames](https://www.geonames.org/)（CC BY 4.0），地點東經校正另配 IANA，不能將固定 UTC 偏移當作歷史夏令時。未擷取命書解讀資料。

@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from qimen_lab.sources import obtain, read_manifest
+from qimen_lab.references import location_asset
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,6 +23,7 @@ def main():
     }]
     with ThreadPoolExecutor(4) as pool:
         paths = list(pool.map(lambda s: obtain(ROOT, s, args.offline), rows))
+    location_asset(ROOT, args.offline)
     print(f"校驗通過 {len(paths)} 檔，共 {sum(p.stat().st_size for p in paths)} 位元組")
 
 

@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:26:03.815803+00:00",
+  "updated_utc": "2026-12-23T10:29:38.805671+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -23,7 +23,14 @@
         "total": 16
       },
       "kinliuren": null,
-      "editions": null
+      "editions": null,
+      "references": {
+        "lectures": 17,
+        "confirmed": 26289,
+        "excluded": 48,
+        "locations": 35050,
+        "regions": 241
+      }
     },
     "G1": "pending",
     "G2-A": "pending",
@@ -44,7 +51,7 @@
     "奇門與梅花",
     "官方逐題比對及封存"
   ],
-  "source_files_verified": 128,
+  "source_files_verified": 146,
   "exposed_editions": [
     1
   ],

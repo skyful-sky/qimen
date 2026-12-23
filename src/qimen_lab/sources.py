@@ -10,7 +10,7 @@ from pathlib import Path, PurePosixPath
 REPOS = {
     "ChenJiangxi/BaziQA", "shunshi-ai/fate-bench", "Renhuai123/ziwei-doushu",
     "ChiShengChen/bazaar-of-fates", "Brhiza/mingyu", "kentang2017/kinliuren",
-    "kentang2017/kinqimen", "SylarLong/iztro",
+    "kentang2017/kinqimen", "SylarLong/iztro", "Renhuai123/nishi-ziwei-biji",
 }
 
 
@@ -26,6 +26,8 @@ def read_manifest(root: Path) -> list[dict]:
                 or not re.fullmatch("[a-f0-9]{64}", r["sha256"])
                 or not 0 <= r["bytes"] < 4_000_000
                 or "celebrity" in r["path"].lower()
+                or (r["repo"] == "Renhuai123/nishi-ziwei-biji"
+                    and not re.fullmatch(r"zuizhong/(P[0-9]{2}|index)\.html", r["path"]))
                 or rel.suffix in {".zst", ".zip", ".gz"}):
             raise ValueError("來源清單有重複、超限或不安全的路徑")
         unique.add(key)
