@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:27:39.417744+00:00",
+  "updated_utc": "2026-12-23T23:28:17.614186+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -66,7 +66,7 @@
       }
     },
     "G1": {
-      "status": "pending",
+      "status": "passed",
       "source_counts": {
         "wikidata": 118859,
         "cura": 13390,
@@ -157,7 +157,10 @@
         "blocked": 5,
         "blocked_total": 5
       },
-      "bootstrap": 2000
+      "bootstrap": 2000,
+      "registered": 16,
+      "closed": 16,
+      "report": "reports/stage1_track0_and_ceiling.md"
     },
     "G2-A": "pending",
     "G2-B": "pending",
@@ -167,9 +170,8 @@
   },
   "active_hypotheses": [],
   "next": [
-    "封閉含終期資料的原始來源",
-    "核驗保管與公開複本",
-    "G1 驗收報告及推送"
+    "確認第 1 階段測試、推送和遠端版本",
+    "第 2 階段預登記各流派及實證比較"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -186,5 +188,7 @@
   "organizer_cross_source_match": 335,
   "pushed_gates": {
     "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93"
-  }
+  },
+  "discovery_sealed": true,
+  "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655"
 }

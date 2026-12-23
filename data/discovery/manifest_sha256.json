@@ -1,0 +1,118 @@
+{
+  "datasets": {
+    "annual": {
+      "baseline": "91b28a35b93235020ec67dfc0255dcb682504b1d2fbe841fab9830cfa380654c",
+      "manifest": "1e9c999399daf696f0f53a9d7ff6dad6ef018a8275e7308d297e2efbc5f0487a",
+      "offsets": "af579cd385cdec6329f950ce603d890d6b3f710e5b235a970813668f321171d9",
+      "rows": {
+        "confirmation": 14721,
+        "discovery": 67013,
+        "oot": 12004
+      }
+    },
+    "cura": {
+      "baseline": "1ffb9f0e0290a9067f034fe6fbcfb04ccbe1a114f97b88406e3c763c65e1a8e9",
+      "manifest": "db23a7b308f6a9f1cebd4a95eb676aa71c90e7ead108031297751718bf2a2848",
+      "offsets": "b53fd99bb75ccd23bff3ea145640ab9c85467b95c43a470c6227939982f1db8b",
+      "rows": {
+        "confirmation": 1981,
+        "discovery": 9720,
+        "oot": 1689
+      }
+    },
+    "east_asian": {
+      "baseline": "759d62a1523e68dc1a2237eba9f510b68cd4c0e81c6609d506e5e8075243d586",
+      "manifest": "df6cee9090aa4f18e3941688b5e50802b232c3d7b037d47697c8c50fe9b90b74",
+      "offsets": "5418b833af5d602806935c25c4feefffba8d10dc5fe8a5833269daa865fd7291",
+      "rows": {
+        "confirmation": 366,
+        "discovery": 1634,
+        "oot": 284
+      }
+    },
+    "fomc": {
+      "baseline": "87b0389e47362cc26972425d50947b5a2e1b47d73e77995372d2e60c63280216",
+      "manifest": "79f9984c2d82f14fc0e52d519d2575970761e5b4f02c33034be0db6d2f46b265",
+      "offsets": "72ad8fd1be1b7f0b6de63174f7e4efd0f4a44ee941c634ad4f6b63d09f1ea615",
+      "rows": {
+        "confirmation": 12,
+        "discovery": 57,
+        "oot": 10
+      }
+    },
+    "football": {
+      "baseline": "558f33e7f83ac7b910e116a36117e8d4f83e3aa722690c674b7b351c9eaa1009",
+      "manifest": "986c8170ed426fc34783b0b3feda2b7e63ab5bea33295335c48176f44afa12dc",
+      "offsets": "b486f65899c715ca2c12ab808a40b39c0b5a5f9f314c93d00877f0fc026abd99",
+      "rows": {
+        "confirmation": 2631,
+        "discovery": 12724,
+        "oot": 2275
+      }
+    },
+    "market": {
+      "baseline": "9fea49f3caedd7177d923bbdbea11a4164be03a7a2c12fe5986b4ec04c6d1a56",
+      "manifest": "f36d8d043ed29f1a38a041faea0511a7a20c3d8789d071ffc01837b488060621",
+      "offsets": "7e73198222a9293f638b465ca0d4a09afb24a92bd3ad49bd8ba82e41c64b2bf8",
+      "rows": {
+        "confirmation": 1620,
+        "discovery": 7695,
+        "oot": 1356
+      }
+    },
+    "occupation": {
+      "baseline": "47629ef572764a669f23b6eaef904364378d71a775d84c9c99c87cbf62111717",
+      "manifest": "d3d1fdfe0e00fdbd74031df052e0d8c5fda6351a55420cde18e588357f63efdb",
+      "offsets": "637621f4416952b29fc928fb9d69c914ce50eeb03cde4aef4fc356d6d8b8b9d6",
+      "rows": {
+        "confirmation": 4891,
+        "discovery": 24744,
+        "oot": 4618
+      }
+    },
+    "quake": {
+      "baseline": "e14d2055f04ad7845e113746d9f60e6e5e23a2fdcca5546511ad1fc47a8b21cf",
+      "manifest": "891fea9ee349ab39fae5c2197ad62ddfbd2ba267805aed314ffe9b2f25e95a12",
+      "offsets": "5bb2e631408ec33aec8d98c6372dbbdb9952a3a0c15ba7a21f108dc0a49fbe5b",
+      "rows": {
+        "confirmation": 2640,
+        "discovery": 12788,
+        "oot": 2265
+      }
+    },
+    "wikidata": {
+      "baseline": "444fdac8badb1381d8c6c918dcd2826afb2312a695510fcbef4c34a31b734a23",
+      "manifest": "429f0812a8c3fa7621f00362e4f203e631a3bef3ff04cbf307bebf48a2632daa",
+      "offsets": "43ab66543c8bd456945813526c44863ea46acd681b6d8a95bfb98cf7c88c57c7",
+      "rows": {
+        "confirmation": 17902,
+        "discovery": 86299,
+        "oot": 14658
+      }
+    }
+  },
+  "protected_raw": [
+    "wikidata",
+    "occupations",
+    "cura",
+    "east_asian",
+    "football",
+    "markets",
+    "meta",
+    "quake",
+    "fomc"
+  ],
+  "sampling": {
+    "cura.sha256.json": "87209cf955d3e74d1cd21ee0afb0dd1b774e229032c888cf20e607c68388d655",
+    "east_asian.sha256.json": "413771a67790c6edb0830a80968bd22b664c8ad657a22a0effba573049a760ae",
+    "fomc.sha256.json": "6eff4c91e61c1a362072b3e97d6215fb3957d608a6e64b90cb970c32535fae58",
+    "football.sha256.json": "14054746c8133efa1a4494eee97a31a402979cc57f9527e97db6a99f66346e48",
+    "market.sha256.json": "75b1fa15572bc50e95dc80ffa5a2ef69c8bad29b01054ac243da9ac2de280b4a",
+    "metaculus.sha256.json": "a1c5fa414532a03b6e2e3ecf7432332711b3650d8a181be614b04bac76f5f3d7",
+    "occupation.sha256.json": "8a98be68ac5b997508c4be885f1f7667affdd3de0749dc65d9c7c7a43c9c6308",
+    "quake.sha256.json": "d6b235646fbb8dd26fe5fb3fb38003e31c194b83c2b655a845b12e40f545903c",
+    "statements.sha256.json": "3141f4f54884aaa2868b5d9ac97410c6b5c74e546e8e629e29f198daf85fcf71",
+    "venues.sha256.json": "f8e37a45c3a3a7f3c278b562f4131b17f63d5662f9e7ea40335ebf741102247b",
+    "wikidata.sha256.json": "3b8f0dfca882fc988ba094931f0ceb58ca6355d74603eb3d31b5f93675a7fd76"
+  }
+}
