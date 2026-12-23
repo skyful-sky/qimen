@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:39:00.939962+00:00",
+  "updated_utc": "2026-12-23T10:44:20.135413+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -29,7 +29,11 @@
         "pypi_structural": 7016,
         "pypi_errors": 3
       },
-      "editions": null,
+      "editions": {
+        "matched": 17,
+        "total": 17,
+        "meaning": "逐屆已核對主辦方頁面與可取原件，逐題鍵另列金銀組"
+      },
       "references": {
         "lectures": 17,
         "confirmed": 26289,
@@ -65,9 +69,8 @@
     "G0-V2"
   ],
   "next": [
-    "官網答案來源及人類基線核實",
-    "隔離封裝與雙分母計分",
-    "G0 驗收"
+    "實體封存及檢查權限",
+    "提交並推送 G0 報告"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -81,5 +84,11 @@
     "base_commit": "ea509caca43b21b65613c9605e3309ac6aa35df1"
   },
   "organizer_pages_fetched": 30,
-  "organizer_cross_source_match": 335
+  "organizer_cross_source_match": 335,
+  "preseal_summary": {
+    "gold": 345,
+    "silver": 195,
+    "excluded": 15,
+    "subjects_retained": 112
+  }
 }

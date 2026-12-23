@@ -1,4 +1,5 @@
 """依來源清單重建工作區。競賽來源只供獨立封裝步驟使用。"""
+
 import argparse
 import json
 from concurrent.futures import ThreadPoolExecutor
@@ -18,12 +19,18 @@ def main():
     state = json.loads((ROOT / "state/PROJECT_STATE.json").read_bytes())
     if args.contest and (state["stage"] != "Stage 0" or state["vault_materialized"]):
         parser.error("封存後禁止重建競賽來源")
-    rows = [r for r in read_manifest(ROOT) if args.contest or r["repo"] not in {
-        "ChenJiangxi/BaziQA", "shunshi-ai/fate-bench"
-    }]
+    rows = [
+        r
+        for r in read_manifest(ROOT)
+        if args.contest or r["repo"] not in {"ChenJiangxi/BaziQA", "shunshi-ai/fate-bench"}
+    ]
     with ThreadPoolExecutor(4) as pool:
         paths = list(pool.map(lambda s: obtain(ROOT, s, args.offline), rows))
     location_asset(ROOT, args.offline)
+    if args.contest:
+        from qimen_lab.organizer import organizer_snapshot, check_posts
+
+        print("官方屆別", len(check_posts(organizer_snapshot(ROOT, offline=args.offline))))
     print(f"校驗通過 {len(paths)} 檔，共 {sum(p.stat().st_size for p in paths)} 位元組")
 
 

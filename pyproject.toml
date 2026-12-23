@@ -12,6 +12,7 @@ dependencies = ["lunar-python==1.5.0", "tyme4py==1.5.3", "ephem==4.2.1", "tzdata
 [project.optional-dependencies]
 engines = ["sxtwl==2.0.7", "kinliuren==0.1.2.9", "bidict==0.24.1", "lunardate==0.3.1", "pydantic>=2.5,<3"]
 test = ["pytest>=8,<10", "pytest-cov>=6,<8"]
+seal = ["numpy==2.5.5", "rapidocr-onnxruntime==1.4.4", "opencv-python==5.1.0.95", "onnxruntime==1.32.0"]
 data = ["pyarrow==27.0.0", "beautifulsoup4==4.15.0", "requests==2.34.2", "zstandard==0.26.0", "lxml==6.2.1"]
 
 [tool.setuptools.packages.find]
