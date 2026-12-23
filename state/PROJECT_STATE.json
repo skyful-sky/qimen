@@ -1,6 +1,6 @@
 {
-  "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:46:01.701618+00:00",
+  "stage": "Stage 1",
+  "updated_utc": "2026-12-23T10:51:23.222749+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -65,18 +65,32 @@
         "matched_cross": 335
       }
     },
-    "G1": "pending",
+    "G1": {
+      "status": "pending"
+    },
     "G2-A": "pending",
     "G2-B": "pending",
     "G2-C": "pending",
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [],
+  "active_hypotheses": [
+    "G1-A",
+    "G1-C",
+    "G1-E",
+    "G1-F",
+    "G1-M",
+    "G1-N",
+    "G1-PC",
+    "G1-PF",
+    "G1-PW",
+    "G1-Q",
+    "G1-W"
+  ],
   "next": [
-    "登記第 1 階段基準與切分",
-    "核實公開資料及匿名特徵",
-    "計算基準、置換與同盤上限"
+    "分來源擷取、去識別與品質稽核",
+    "時間向前切分與尾端封存",
+    "基準、條件置換、同盤及選項解析"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -90,5 +104,8 @@
     "base_commit": "ea509caca43b21b65613c9605e3309ac6aa35df1"
   },
   "organizer_pages_fetched": 30,
-  "organizer_cross_source_match": 335
+  "organizer_cross_source_match": 335,
+  "pushed_gates": {
+    "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93"
+  }
 }

@@ -59,3 +59,14 @@ BaziQA 有效欄位 117/117（116 筆完整及 1 筆三柱），tyme4py 同為 1
 ### G0 通過
 
 [驗收報告](reports/stage0_engine_and_vault_audit.md)與[封存摘要](data/vault_sealed/manifest_sha256.json)已建立。三個檔案權限 000，含答案的原始資料目錄關閉。只核對檔案大小與權限，未讀取封存檔。11 項工程驗證結案，效度試驗 0 項。下一階段必須等本機測試、提交、推送及遠端核對後開始。
+
+## Stage 1
+
+G0 已核驗並推送，驗收提交 `6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93`。
+
+### 來源探測及預登記
+
+- CURA HTTPS 回應 `503 upstream connect error or disconnect/reset before headers. reset reason: remote connection failure`。原址 HTTP 與時光機均 200。原表座標為地區首府，非精確產房；不得重製原表。g5.tig12.net 為 `ProxyError: Tunnel connection failed: 403 Forbidden`，archive.org/wayback/available 回應 503，astrology-and-science.com/g-data2.htm 回應 404。Astro-Databank 說明頁 HTTP 200 但僅有 `Checking your browser...`，不繞過、不大量擷取。
+- Wikidata 初查 HTTP 200 但串流尾出現 SPARQL-QUERY 附錯誤堆疊，第二次 `ProtocolError: Connection broken: IncompleteRead(10 bytes read)`。改為有界日期及固定連接順序後取得完整 XML。只做欄位與筆數檢查，未用不完整內容。
+- Metaculus `/api/questions/` 回應 404，改用 `/api/posts/` 回應 200，試查歷史共識為空。Polymarket CLOB `/prices-history` 回應 410 `CLOB price history has been retired`。新 API 沿用舊參數得到 400，使用 v2 的 tokenId 與 interval 後 200。兩個未確認路徑 ewenme/transfers/data/README.md 及 ewenme/football-stadiums/data/stadiums.csv 均 HTTP 404，沒有用作場地依據。
+- 已登記 11 項基準與工程檢查。[設計](configs/zone1_design.json) 在取得研究樣本與擬合前鎖定。
