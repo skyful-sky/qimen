@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "files": {
+    "vault_answers.parquet": {
+      "rows": 540,
+      "bytes": 3163,
+      "sha256": "14c7bdea77c270254ed134b4f81b04d00165c798c88918fbe83a32f73a238332"
+    },
+    "vault_cases.parquet": {
+      "rows": 112,
+      "bytes": 4827,
+      "sha256": "7e73875fd22b35fc74a165b842b15d0ed325200d6887468b77da32893195d87d"
+    },
+    "vault_questions.parquet": {
+      "rows": 540,
+      "bytes": 54723,
+      "sha256": "fe7a54bea93839020497691012167d9593fe75c8f8be01e2cf2ad6f49ee391bc"
+    }
+  },
+  "source_sha256": {
+    "configs/sources.lock.json": "f23f621144f46f44498ddb148fe394314ffd7b1e2431082c09257cc6cced648c",
+    "configs/organizer.lock.json": "82edd4870b0b3282d08a3d54350249921806dc3e5bebdbaa8c199f3d83db30e1",
+    "configs/official_policy.json": "dd550e1c632ca6fa2173cc48b3fcb6b5d036bcd42f13cca14fc8d033179942cf",
+    "scripts/seal_contest.py": "0008d9b39b89f3ce3c6fc9a54bade9d83037a44d0a1ea3a88403b320f6e545a5",
+    "src/qimen_lab/official_keys.py": "8c6553c134573864b614c9309bb2f832a7616cfdd84d5c929791860a1617a453"
+  },
+  "total": 555,
+  "gold": 345,
+  "silver": 195,
+  "excluded": 15
+}

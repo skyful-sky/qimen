@@ -1,0 +1,541 @@
+{
+  "editions": [
+    {
+      "year": 2010,
+      "edition": 1,
+      "pages": [
+        71,
+        33
+      ],
+      "attachments": 0,
+      "text_length": 3282,
+      "subjects": 3,
+      "questions": 9,
+      "five_choices": 9,
+      "random": 0.2,
+      "expected_trimmed": null,
+      "provenance": {
+        "official": 9
+      },
+      "direct_match": 9,
+      "gold": 0,
+      "silver": 0,
+      "excluded": 9,
+      "conservative_gold": 0,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 6,
+          "out_of": 9
+        },
+        {
+          "rank": "亞軍",
+          "score": 5,
+          "out_of": 9
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "edition": 2,
+      "pages": [
+        74,
+        35
+      ],
+      "attachments": 0,
+      "text_length": 2685,
+      "subjects": 3,
+      "questions": 15,
+      "five_choices": 15,
+      "random": 0.2,
+      "expected_trimmed": null,
+      "provenance": {
+        "official": 15
+      },
+      "direct_match": 15,
+      "gold": 15,
+      "silver": 0,
+      "excluded": 0,
+      "conservative_gold": 15,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 8,
+          "out_of": 15
+        },
+        {
+          "rank": "亞軍",
+          "score": 7,
+          "out_of": 15
+        },
+        {
+          "rank": "季軍",
+          "score": 6,
+          "out_of": 15
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "edition": 3,
+      "pages": [
+        69,
+        36
+      ],
+      "attachments": 0,
+      "text_length": 2742,
+      "subjects": 3,
+      "questions": 15,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "official": 15
+      },
+      "direct_match": 15,
+      "gold": 15,
+      "silver": 0,
+      "excluded": 0,
+      "conservative_gold": 15,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 8,
+          "out_of": 15
+        },
+        {
+          "rank": "亞軍",
+          "score": 7,
+          "out_of": 15
+        },
+        {
+          "rank": "季軍",
+          "score": 6,
+          "out_of": 15
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "edition": 4,
+      "pages": [
+        67,
+        38
+      ],
+      "attachments": 0,
+      "text_length": 7904,
+      "subjects": 4,
+      "questions": 16,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "official": 16
+      },
+      "direct_match": 16,
+      "gold": 15,
+      "silver": 0,
+      "excluded": 1,
+      "conservative_gold": 15,
+      "champions": []
+    },
+    {
+      "year": 2014,
+      "edition": 5,
+      "pages": [
+        66,
+        30
+      ],
+      "attachments": 1,
+      "text_length": 12009,
+      "subjects": 7,
+      "questions": 35,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "unlisted": 35
+      },
+      "direct_match": 0,
+      "gold": 0,
+      "silver": 35,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2015,
+      "edition": 6,
+      "pages": [
+        65
+      ],
+      "attachments": 0,
+      "text_length": 66,
+      "subjects": 7,
+      "questions": 35,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "unlisted": 35
+      },
+      "direct_match": 34,
+      "gold": 34,
+      "silver": 1,
+      "excluded": 0,
+      "conservative_gold": 34,
+      "champions": []
+    },
+    {
+      "year": 2016,
+      "edition": 7,
+      "pages": [
+        64,
+        63
+      ],
+      "attachments": 0,
+      "text_length": 518,
+      "subjects": 7,
+      "questions": 35,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "unlisted": 35
+      },
+      "direct_match": 35,
+      "gold": 35,
+      "silver": 0,
+      "excluded": 0,
+      "conservative_gold": 35,
+      "champions": []
+    },
+    {
+      "year": 2017,
+      "edition": 8,
+      "pages": [
+        61,
+        14
+      ],
+      "attachments": 1,
+      "text_length": 4275,
+      "subjects": 8,
+      "questions": 35,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": null,
+      "provenance": {
+        "unlisted": 35
+      },
+      "direct_match": 0,
+      "gold": 0,
+      "silver": 35,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2018,
+      "edition": 9,
+      "pages": [
+        46,
+        58
+      ],
+      "attachments": 9,
+      "text_length": 14934,
+      "subjects": 9,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "official": 40
+      },
+      "direct_match": 39,
+      "gold": 34,
+      "silver": 1,
+      "excluded": 5,
+      "conservative_gold": 34,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 15,
+          "out_of": 30
+        },
+        {
+          "rank": "亞軍",
+          "score": 14,
+          "out_of": 30
+        },
+        {
+          "rank": "季軍",
+          "score": 13,
+          "out_of": 30
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "edition": 10,
+      "pages": [
+        56,
+        55
+      ],
+      "attachments": 23,
+      "text_length": 656,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "unlisted": 40
+      },
+      "direct_match": 0,
+      "gold": 0,
+      "silver": 40,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2020,
+      "edition": 11,
+      "pages": [
+        49,
+        48
+      ],
+      "attachments": 11,
+      "text_length": 710,
+      "subjects": 9,
+      "questions": 40,
+      "five_choices": 5,
+      "random": 0.24375,
+      "expected_trimmed": 6.999690097261366,
+      "provenance": {
+        "unlisted": 40
+      },
+      "direct_match": 0,
+      "gold": 0,
+      "silver": 40,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2021,
+      "edition": 12,
+      "pages": [
+        40,
+        23
+      ],
+      "attachments": 11,
+      "text_length": 1152,
+      "subjects": 9,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "third-party": 40
+      },
+      "direct_match": 0,
+      "gold": 0,
+      "silver": 40,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2022,
+      "edition": 13,
+      "pages": [
+        22
+      ],
+      "attachments": 5,
+      "text_length": 128,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "official": 40
+      },
+      "direct_match": 40,
+      "gold": 40,
+      "silver": 0,
+      "excluded": 0,
+      "conservative_gold": 40,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 16,
+          "out_of": 30
+        },
+        {
+          "rank": "亞軍",
+          "score": 15,
+          "out_of": 30
+        },
+        {
+          "rank": "季軍",
+          "score": 14,
+          "out_of": 30
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "edition": 14,
+      "pages": [
+        21,
+        16
+      ],
+      "attachments": 10,
+      "text_length": 78,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "official": 40
+      },
+      "direct_match": 40,
+      "gold": 40,
+      "silver": 0,
+      "excluded": 0,
+      "conservative_gold": 40,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 15,
+          "out_of": 30
+        },
+        {
+          "rank": "亞軍",
+          "score": 14,
+          "out_of": 30
+        },
+        {
+          "rank": "季軍",
+          "score": 13,
+          "out_of": 30
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "edition": 15,
+      "pages": [
+        15
+      ],
+      "attachments": 2,
+      "text_length": 986,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "official": 40
+      },
+      "direct_match": 39,
+      "gold": 39,
+      "silver": 1,
+      "excluded": 0,
+      "conservative_gold": 39,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 20,
+          "out_of": 30
+        },
+        {
+          "rank": "亞軍",
+          "score": 19,
+          "out_of": 30
+        },
+        {
+          "rank": "季軍",
+          "score": 18,
+          "out_of": 30
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "edition": 16,
+      "pages": [
+        6,
+        2
+      ],
+      "attachments": 19,
+      "text_length": 226,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "third-party": 40
+      },
+      "direct_match": 39,
+      "gold": 39,
+      "silver": 1,
+      "excluded": 0,
+      "conservative_gold": 0,
+      "champions": []
+    },
+    {
+      "year": 2026,
+      "edition": 17,
+      "pages": [
+        1
+      ],
+      "attachments": 12,
+      "text_length": 563,
+      "subjects": 8,
+      "questions": 40,
+      "five_choices": 0,
+      "random": 0.25,
+      "expected_trimmed": 7.201932771960589,
+      "provenance": {
+        "official": 40
+      },
+      "direct_match": 39,
+      "gold": 39,
+      "silver": 1,
+      "excluded": 0,
+      "conservative_gold": 39,
+      "champions": [
+        {
+          "rank": "冠軍",
+          "score": 23,
+          "out_of": 30
+        },
+        {
+          "rank": "亞軍",
+          "score": 21,
+          "out_of": 30
+        },
+        {
+          "rank": "季軍",
+          "score": 19,
+          "out_of": 30
+        }
+      ]
+    }
+  ],
+  "matched_cross": 335,
+  "total": 555,
+  "subjects": 117,
+  "retained": 540,
+  "retained_subjects": 112,
+  "trial_labels_used": 0,
+  "gold": 345,
+  "silver": 195,
+  "excluded": 15,
+  "conservative_gold": 306
+}

@@ -1,12 +1,12 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:44:20.135413+00:00",
+  "updated_utc": "2026-12-23T10:46:01.701618+00:00",
   "vault_sealed": true,
-  "vault_materialized": false,
+  "vault_materialized": true,
   "unseal_count": 0,
   "gates": {
     "G0": {
-      "status": "pending",
+      "status": "passed",
       "pillars": {
         "matched": 3,
         "total": 3,
@@ -55,6 +55,14 @@
         "matched": 64,
         "total": 64,
         "branch_coverage": 1
+      },
+      "vault": {
+        "total": 555,
+        "gold": 345,
+        "silver": 195,
+        "excluded": 15,
+        "retained_subjects": 112,
+        "matched_cross": 335
       }
     },
     "G1": "pending",
@@ -64,13 +72,11 @@
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [
-    "G0-V1",
-    "G0-V2"
-  ],
+  "active_hypotheses": [],
   "next": [
-    "實體封存及檢查權限",
-    "提交並推送 G0 報告"
+    "登記第 1 階段基準與切分",
+    "核實公開資料及匿名特徵",
+    "計算基準、置換與同盤上限"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -84,11 +90,5 @@
     "base_commit": "ea509caca43b21b65613c9605e3309ac6aa35df1"
   },
   "organizer_pages_fetched": 30,
-  "organizer_cross_source_match": 335,
-  "preseal_summary": {
-    "gold": 345,
-    "silver": 195,
-    "excluded": 15,
-    "subjects_retained": 112
-  }
+  "organizer_cross_source_match": 335
 }
