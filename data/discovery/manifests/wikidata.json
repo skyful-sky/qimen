@@ -1,0 +1,68 @@
+{
+  "cleaning": {
+    "dropped": {
+      "conflicting_values": 2722,
+      "extra_probe": 18071,
+      "invalid_age": 259,
+      "purged_jan1": 4497
+    },
+    "jan_1_to_10": [
+      4497,
+      2395,
+      2247,
+      2288,
+      2314,
+      2532,
+      2275,
+      2263,
+      2213,
+      2482
+    ],
+    "jan_baseline": 2334.3333333333335,
+    "jan_ratio": 1.9264600885334855,
+    "precision": 11,
+    "unique": 144408,
+    "valid": 118859
+  },
+  "dataset": "wikidata",
+  "parts": {
+    "confirmation": {
+      "bytes": 310250,
+      "first_block": 1912,
+      "folds": {
+        "5": 17902
+      },
+      "groups": 17902,
+      "last_block": 1919,
+      "rows": 17902,
+      "sha256": "e486482f7c6c22c547d77fbcfbc7eda305194156253495ff1bf4a6042b88c957"
+    },
+    "discovery": {
+      "bytes": 1428195,
+      "first_block": 1810,
+      "folds": {
+        "-1": 35688,
+        "0": 12230,
+        "1": 12590,
+        "2": 12708,
+        "3": 13083
+      },
+      "groups": 86299,
+      "last_block": 1904,
+      "rows": 86299,
+      "sha256": "37fe93e07b02ee104d54b20e34e32e0841d3a694bad4745253f278680518fe37"
+    },
+    "oot": {
+      "bytes": 253280,
+      "first_block": 1905,
+      "folds": {
+        "4": 14658
+      },
+      "groups": 14658,
+      "last_block": 1911,
+      "rows": 14658,
+      "sha256": "121edc469195a07c1ffb85635a0c0823a68626dcef86fe9c7e2af5245bc5d133"
+    }
+  },
+  "unit": "year"
+}

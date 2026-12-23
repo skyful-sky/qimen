@@ -1,0 +1,51 @@
+{
+  "cleaning": {
+    "clubs": 130,
+    "files": 35,
+    "geolocated": 15202,
+    "no_open": 20,
+    "unlocated": 2428,
+    "valid": 17630
+  },
+  "dataset": "football",
+  "parts": {
+    "confirmation": {
+      "bytes": 165153,
+      "first_block": 2888,
+      "folds": {
+        "5": 2631
+      },
+      "groups": 2631,
+      "last_block": 2942,
+      "rows": 2631,
+      "sha256": "6b0fbee8f6d23bb9af58e04d2aa90769dbbcdee108783f916a7a0b70390f7926"
+    },
+    "discovery": {
+      "bytes": 748605,
+      "first_block": 2587,
+      "folds": {
+        "-1": 2265,
+        "0": 2639,
+        "1": 2626,
+        "2": 2592,
+        "3": 2602
+      },
+      "groups": 12724,
+      "last_block": 2853,
+      "rows": 12724,
+      "sha256": "51effb1749de4fef323dca746d47edecbb8e0e7a6ef200c7f4e5fd2c718eb95a"
+    },
+    "oot": {
+      "bytes": 144741,
+      "first_block": 2854,
+      "folds": {
+        "4": 2275
+      },
+      "groups": 2275,
+      "last_block": 2887,
+      "rows": 2275,
+      "sha256": "428c935248ec50c4d3edd87cfa625465f7f33966971f27c88fba42df892601df"
+    }
+  },
+  "unit": "week"
+}

@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T11:01:43.866005+00:00",
+  "updated_utc": "2026-12-23T11:05:46.389126+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -75,6 +75,38 @@
         "quake_raw": 17693,
         "fomc": 79,
         "market_candidates": 10778
+      },
+      "split": {
+        "wikidata": {
+          "confirmation": 17902,
+          "discovery": 86299,
+          "oot": 14658
+        },
+        "cura": {
+          "confirmation": 1981,
+          "discovery": 9720,
+          "oot": 1689
+        },
+        "east_asian": {
+          "confirmation": 366,
+          "discovery": 1634,
+          "oot": 284
+        },
+        "football": {
+          "confirmation": 2631,
+          "discovery": 12724,
+          "oot": 2275
+        },
+        "quake": {
+          "confirmation": 2640,
+          "discovery": 12788,
+          "oot": 2265
+        },
+        "fomc": {
+          "confirmation": 12,
+          "discovery": 57,
+          "oot": 10
+        }
       }
     },
     "G2-A": "pending",
@@ -97,9 +129,9 @@
     "G1-W"
   ],
   "next": [
-    "歷史場地、配對及市場查價",
-    "分區鎖定與基準預設",
-    "基準、置換、同盤、盲解析器"
+    "預測市場報價、分組與核驗",
+    "統計基準及日期群聚空分布",
+    "語意解析器與同盤一致性"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

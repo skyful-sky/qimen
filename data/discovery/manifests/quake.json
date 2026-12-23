@@ -1,0 +1,49 @@
+{
+  "cleaning": {
+    "collisions": 0,
+    "pairs": 17693,
+    "source": 17693,
+    "valid": 17693
+  },
+  "dataset": "quake",
+  "parts": {
+    "confirmation": {
+      "bytes": 112116,
+      "first_block": 202006,
+      "folds": {
+        "5": 2640
+      },
+      "groups": 2640,
+      "last_block": 202512,
+      "rows": 2640,
+      "sha256": "7813a7e6d6c7845d4ac235db6878c9ce104370a55929dbf0ee5050ee04aee872"
+    },
+    "discovery": {
+      "bytes": 480153,
+      "first_block": 199001,
+      "folds": {
+        "-1": 2274,
+        "0": 2626,
+        "1": 2621,
+        "2": 2619,
+        "3": 2648
+      },
+      "groups": 12788,
+      "last_block": 201504,
+      "rows": 12788,
+      "sha256": "de343a80028daa93334141a71bd4673d595a556a7c21efc5cab6751bf085dbed"
+    },
+    "oot": {
+      "bytes": 96552,
+      "first_block": 201505,
+      "folds": {
+        "4": 2265
+      },
+      "groups": 2265,
+      "last_block": 202005,
+      "rows": 2265,
+      "sha256": "a899de530e0e578797f247784f79e6b3159c277b6c9960402575dbf70eaa2b45"
+    }
+  },
+  "unit": "month"
+}

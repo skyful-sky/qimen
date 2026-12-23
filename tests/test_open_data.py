@@ -77,3 +77,65 @@ def test_quote_leakage_barrier():
     assert market.read_quote(payload, stamp + 300, stamp - 1000) == (stamp, 300, 0)
     assert market.read_quote(payload, stamp + 300, stamp + 1) is None
     assert market.read_quote(payload, stamp + 86400 * 15, stamp) is None
+
+
+def test_discovery_time_partition():
+    from qimen_lab.data.splits import OPEN, folds, manifest_path, sha, schema_guard
+    import pandas as pd
+
+    for name in (
+        "wikidata",
+        "football",
+        "quake",
+        "east_asian",
+        "fomc",
+        "cura",
+        "market",
+    ):
+        if name == "market" and not manifest_path(name).exists():
+            continue
+        meta = json.loads(manifest_path(name).read_bytes())["parts"]
+        assert (
+            meta["discovery"]["last_block"]
+            < meta["oot"]["first_block"]
+            <= meta["oot"]["last_block"]
+            < meta["confirmation"]["first_block"]
+        )
+        if name == "cura":
+            assert not (OPEN / "cura.parquet").exists()
+            continue
+        p = OPEN / f"{name}.parquet"
+        assert sha(p.read_bytes()) == meta["discovery"]["sha256"]
+        d = pd.read_parquet(p)
+        schema_guard(d)
+        assert d.uid.is_unique and d.fold.max() == 3
+        outer = list(folds(d))
+        assert len(outer) == 4
+        for tr, te in outer:
+            assert d.block.iloc[tr].max() < d.block.iloc[te].min()
+            if name == "market":
+                assert d.settled.iloc[tr].max() < d.ts.iloc[te].min()
+                assert set(d.parent.iloc[tr]).isdisjoint(d.parent.iloc[te])
+            inner = d.iloc[tr]
+            for a, b in folds(inner, inner=True):
+                assert inner.block.iloc[a].max() < inner.block.iloc[b].min()
+
+
+def test_real_pair_and_market_invariants():
+    import pandas as pd
+    from qimen_lab.data.splits import OPEN
+    from qimen_lab.data.dynamic import paired
+
+    q = pd.read_parquet(OPEN / "quake.parquet")
+    assert ((q.ts - q.ref) % 86400 == 0).all() and not (q.ts == q.ref).any()
+    assert (
+        pd.to_datetime(q.ts, unit="s", utc=True).dt.strftime("%Y%m")
+        == pd.to_datetime(q.ref, unit="s", utc=True).dt.strftime("%Y%m")
+    ).all()
+    z = paired(q)
+    assert "ref" not in z and "magnitude" not in z
+    assert (z.groupby("uid").y.sum() == 1).all()
+    f = pd.read_parquet(OPEN / "football.parquet")
+    assert (f.closing.gt(0) & (f.closing + f.closing_draw).lt(1)).all()
+    assert (f.home_goals.gt(f.away_goals) == f.y).all()
+    assert (f.home != f.away).all()

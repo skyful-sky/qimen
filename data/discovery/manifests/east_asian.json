@@ -1,0 +1,48 @@
+{
+  "cleaning": {
+    "excluded": 0,
+    "source": 2284,
+    "valid": 2284
+  },
+  "dataset": "east_asian",
+  "parts": {
+    "confirmation": {
+      "bytes": 11754,
+      "first_block": 1992,
+      "folds": {
+        "5": 366
+      },
+      "groups": 366,
+      "last_block": 2016,
+      "rows": 366,
+      "sha256": "0fdf3bcb14964d49e5f91acdfe2da72a3cbf885c185276ec701ef12436a2e2a7"
+    },
+    "discovery": {
+      "bytes": 36695,
+      "first_block": 1847,
+      "folds": {
+        "-1": 664,
+        "0": 267,
+        "1": 199,
+        "2": 287,
+        "3": 217
+      },
+      "groups": 1634,
+      "last_block": 1987,
+      "rows": 1634,
+      "sha256": "a23bffb4f4918c040775fdeebe06dde6d38e240434a7b64ef3ac527195670c42"
+    },
+    "oot": {
+      "bytes": 10109,
+      "first_block": 1988,
+      "folds": {
+        "4": 284
+      },
+      "groups": 284,
+      "last_block": 1991,
+      "rows": 284,
+      "sha256": "a325ff8e11d497146435368df81caf6921defb95ecdfd5bd225946ed910d7b9d"
+    }
+  },
+  "unit": "year"
+}

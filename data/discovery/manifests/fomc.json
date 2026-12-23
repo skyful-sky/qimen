@@ -1,0 +1,47 @@
+{
+  "cleaning": {
+    "statements": 83,
+    "valid": 79
+  },
+  "dataset": "fomc",
+  "parts": {
+    "confirmation": {
+      "bytes": 6513,
+      "first_block": 20299,
+      "folds": {
+        "5": 12
+      },
+      "groups": 12,
+      "last_block": 20796,
+      "rows": 12,
+      "sha256": "44fe68d9c56ff19153903075dfc0349df168aa89efe5244bde707799c840ddac"
+    },
+    "discovery": {
+      "bytes": 8156,
+      "first_block": 17198,
+      "folds": {
+        "-1": 23,
+        "0": 9,
+        "1": 8,
+        "2": 9,
+        "3": 8
+      },
+      "groups": 57,
+      "last_block": 19802,
+      "rows": 57,
+      "sha256": "b26c2264fe91c5eac81f4426fe646f3e94c32a94839c2e64b64396b0c49ba761"
+    },
+    "oot": {
+      "bytes": 6450,
+      "first_block": 19844,
+      "folds": {
+        "4": 10
+      },
+      "groups": 10,
+      "last_block": 20257,
+      "rows": 10,
+      "sha256": "7bcd16f65c8eb5c1c68240706eb70562ca3750b5a76a450d7a5957831925e647"
+    }
+  },
+  "unit": "day"
+}

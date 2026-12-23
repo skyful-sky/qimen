@@ -1,0 +1,68 @@
+{
+  "cleaning": {
+    "archive_unique": 15906,
+    "dropped": {
+      "bad_time_or_location": 2,
+      "discordant_group_rows": 217,
+      "duplicate_rows": 152,
+      "outside_common_period": 2147,
+      "reprinted_example": 17
+    },
+    "overlap": [
+      1817,
+      1918
+    ],
+    "source_rows": 15925,
+    "unique_groups": 15645,
+    "valid": 13390,
+    "volumes": {
+      "1": 2090,
+      "2": 3623,
+      "3": 3048,
+      "4": 2723,
+      "5": 2414,
+      "6": 2027
+    }
+  },
+  "dataset": "cura",
+  "parts": {
+    "confirmation": {
+      "bytes": 57846,
+      "first_block": 1901,
+      "folds": {
+        "5": 1981
+      },
+      "groups": 1981,
+      "last_block": 1918,
+      "rows": 1981,
+      "sha256": "6040144e8efef8bc03708c224cc66e15af3b1bfd3f85604d43ee934990d2494c"
+    },
+    "discovery": {
+      "bytes": 253668,
+      "first_block": 1817,
+      "folds": {
+        "-1": 3987,
+        "0": 1425,
+        "1": 1349,
+        "2": 1472,
+        "3": 1487
+      },
+      "groups": 9720,
+      "last_block": 1891,
+      "rows": 9720,
+      "sha256": "610a582c578bd6eebe06dc8e6bc3010b8b90614ab01b4d0fca5d3de90da9cfa5"
+    },
+    "oot": {
+      "bytes": 50249,
+      "first_block": 1892,
+      "folds": {
+        "4": 1689
+      },
+      "groups": 1689,
+      "last_block": 1900,
+      "rows": 1689,
+      "sha256": "0c939860e9562704db10a855e48e0ccd20f3b829f68945141097fb5f1ee81efb"
+    }
+  },
+  "unit": "year"
+}
