@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:09:35.585386+00:00",
+  "updated_utc": "2026-12-23T23:10:42.255484+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -122,6 +122,20 @@
         "four": 1000,
         "ziwei": 1000,
         "kickoff": 1000
+      },
+      "parser": {
+        "domains": 33,
+        "template_ok": 132,
+        "template_total": 132,
+        "complex_ok": 8,
+        "complex_total": 8,
+        "exact": 140,
+        "total": 140,
+        "valid_rate": 1.0,
+        "unknown_abstentions": 5,
+        "unknown_total": 5,
+        "blocked": 5,
+        "blocked_total": 5
       }
     },
     "G2-A": "pending",
@@ -132,13 +146,12 @@
   },
   "active_hypotheses": [
     "G1-L",
-    "G1-M",
-    "G1-N"
+    "G1-M"
   ],
   "next": [
-    "盲解析器的欄位驗證與零樣本組合",
-    "歷史合約報價與時間分割",
-    "綜合稽核 G1"
+    "逐年風險集",
+    "歷史合約查價及分割",
+    "第一階段綜合報告"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

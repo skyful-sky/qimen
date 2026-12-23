@@ -1,0 +1,14 @@
+{
+  "domains": 33,
+  "template_ok": 132,
+  "template_total": 132,
+  "complex_ok": 8,
+  "complex_total": 8,
+  "exact": 140,
+  "total": 140,
+  "valid_rate": 1.0,
+  "unknown_abstentions": 5,
+  "unknown_total": 5,
+  "blocked": 5,
+  "blocked_total": 5
+}
