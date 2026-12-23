@@ -1,5 +1,7 @@
 calendar:
   clock: standard
+  clock_alternatives: [standard, civil, apparent]
+  rollover_alternatives: [midnight, zi_start]
   day_rollover: midnight
   solar_terms: instant
   boundary_minutes: 15
@@ -12,5 +14,17 @@ ziwei:
   hi_profile: natal_only
 qimen:
   method: chaibu
+  methods: [chaibu, zhirun]
+  hour_engine: bazaar
+  hour_engines: [bazaar, kinqimen]
+  zhirun_variants: {bazaar: futou_9_days, kinqimen: upstream_solar_term_offsets}
+  minute_engine: kinqimen
+  natal_anchor: birth
 liuren:
   month_general: zhongqi
+  noble: 0
+  noble_alternatives: [0, 1]
+  transition_alternatives: [zhongqi, jieqi]
+  transmission_engine: kinliuren_git
+  transmission_alternatives: [kinliuren_git, kinliuren_pypi, bazaar]
+  shehai_tiebreak: meng_zhong_ji

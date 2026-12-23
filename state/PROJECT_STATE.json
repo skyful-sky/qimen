@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:29:38.805671+00:00",
+  "updated_utc": "2026-12-23T10:31:19.872985+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -22,7 +22,13 @@
         "matched": 16,
         "total": 16
       },
-      "kinliuren": null,
+      "kinliuren": {
+        "matched": 8640,
+        "total": 8640,
+        "bazaar_structural": 7572,
+        "pypi_structural": 7016,
+        "pypi_errors": 3
+      },
       "editions": null,
       "references": {
         "lectures": 17,
@@ -30,6 +36,11 @@
         "excluded": 48,
         "locations": 35050,
         "regions": 241
+      },
+      "qimen": {
+        "chaibu": 48,
+        "zhirun": 28,
+        "per_method": 48
       }
     },
     "G1": "pending",
@@ -40,16 +51,14 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G0-L1",
-    "G0-L2",
     "G0-M1",
-    "G0-Q1",
-    "G0-V1"
+    "G0-V1",
+    "G0-Y1"
   ],
   "next": [
-    "天紀重跑及六壬差分",
-    "奇門與梅花",
-    "官方逐題比對及封存"
+    "梅花與納甲",
+    "官網逐題核實及封存",
+    "G0 驗收"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

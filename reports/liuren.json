@@ -1,0 +1,276 @@
+{
+  "kinliuren_git": {
+    "total": 8640,
+    "matched": 8640,
+    "structural_parity": 8640,
+    "differences": {},
+    "by_course": {
+      "伏吟": {
+        "total": 720
+      },
+      "賊克": {
+        "total": 4044
+      },
+      "比用": {
+        "total": 972
+      },
+      "反吟": {
+        "total": 720
+      },
+      "遙克": {
+        "total": 780
+      },
+      "涉害": {
+        "total": 912
+      },
+      "別責": {
+        "total": 108
+      },
+      "昴星": {
+        "total": 192
+      },
+      "八專": {
+        "total": 192
+      }
+    },
+    "examples": []
+  },
+  "bazaar": {
+    "total": 8640,
+    "matched": 7572,
+    "structural_parity": 7572,
+    "differences": {
+      "first": 816,
+      "transmissions": 1068
+    },
+    "by_course": {
+      "伏吟": {
+        "total": 720,
+        "transmissions": 252
+      },
+      "賊克": {
+        "total": 4044
+      },
+      "比用": {
+        "total": 972
+      },
+      "反吟": {
+        "total": 720,
+        "first": 48,
+        "transmissions": 48
+      },
+      "遙克": {
+        "total": 780
+      },
+      "涉害": {
+        "total": 912,
+        "first": 684,
+        "transmissions": 684
+      },
+      "別責": {
+        "total": 108
+      },
+      "昴星": {
+        "total": 192
+      },
+      "八專": {
+        "total": 192,
+        "first": 84,
+        "transmissions": 84
+      }
+    },
+    "examples": [
+      [
+        "甲子",
+        "子",
+        "午",
+        [
+          "first",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "丑",
+        "未",
+        [
+          "first",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "寅",
+        "申",
+        [
+          "first",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "卯",
+        "酉",
+        [
+          "first",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "辰",
+        "戌",
+        [
+          "first",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "巳",
+        "亥",
+        [
+          "first",
+          "transmissions"
+        ]
+      ]
+    ]
+  },
+  "kinliuren_pypi": {
+    "total": 8640,
+    "matched": 269,
+    "structural_parity": 7016,
+    "differences": {
+      "group": 8297,
+      "kind": 6307,
+      "first": 1289,
+      "transmissions": 1621,
+      "IndexError": 3
+    },
+    "by_course": {
+      "伏吟": {
+        "total": 720,
+        "group": 720,
+        "transmissions": 316,
+        "first": 7,
+        "kind": 72
+      },
+      "賊克": {
+        "total": 4044,
+        "group": 4044,
+        "kind": 4044,
+        "first": 28,
+        "transmissions": 28
+      },
+      "比用": {
+        "total": 970,
+        "group": 956,
+        "first": 319,
+        "transmissions": 319,
+        "kind": 226
+      },
+      "反吟": {
+        "total": 720,
+        "group": 720,
+        "kind": 720,
+        "first": 361,
+        "transmissions": 371
+      },
+      "錯誤": {
+        "total": 3,
+        "IndexError": 3
+      },
+      "遙克": {
+        "total": 780,
+        "first": 12,
+        "group": 780,
+        "kind": 780,
+        "transmissions": 12
+      },
+      "涉害": {
+        "total": 911,
+        "first": 417,
+        "group": 625,
+        "kind": 341,
+        "transmissions": 417
+      },
+      "別責": {
+        "total": 108,
+        "first": 20,
+        "group": 72,
+        "kind": 16,
+        "transmissions": 33
+      },
+      "昴星": {
+        "total": 192,
+        "group": 192,
+        "kind": 60,
+        "first": 4,
+        "transmissions": 4
+      },
+      "八專": {
+        "total": 192,
+        "first": 121,
+        "group": 188,
+        "kind": 48,
+        "transmissions": 121
+      }
+    },
+    "examples": [
+      [
+        "甲子",
+        "子",
+        "子",
+        [
+          "group"
+        ]
+      ],
+      [
+        "甲子",
+        "子",
+        "丑",
+        [
+          "group",
+          "kind"
+        ]
+      ],
+      [
+        "甲子",
+        "子",
+        "寅",
+        [
+          "first",
+          "group",
+          "kind",
+          "transmissions"
+        ]
+      ],
+      [
+        "甲子",
+        "子",
+        "卯",
+        [
+          "group",
+          "kind"
+        ]
+      ],
+      [
+        "甲子",
+        "子",
+        "辰",
+        [
+          "group",
+          "kind"
+        ]
+      ],
+      [
+        "甲子",
+        "子",
+        "巳",
+        [
+          "group"
+        ]
+      ]
+    ]
+  }
+}
