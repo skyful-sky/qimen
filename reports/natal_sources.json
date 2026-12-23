@@ -1,0 +1,17 @@
+{
+  "confirmed": 26289,
+  "quoted_segments": 61762,
+  "matched": 35,
+  "retained": 24,
+  "patterns_checked": 1408,
+  "identical": 1408,
+  "exact_clocks": 256,
+  "leap_clocks": 384,
+  "climate_total": 368,
+  "climate_complete": 362,
+  "shensha_natal": 71,
+  "shensha_annual": 50,
+  "annual_probes": 256,
+  "shensha_observed": 71,
+  "flow_observed": 39
+}

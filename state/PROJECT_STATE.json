@@ -1,6 +1,6 @@
 {
   "stage": "Stage 2",
-  "updated_utc": "2026-12-23T23:32:02.530317+00:00",
+  "updated_utc": "2026-12-23T23:43:02.302217+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -164,7 +164,24 @@
     },
     "G2-A": {
       "status": "pending",
-      "predictions_fit": false
+      "predictions_fit": false,
+      "sources": {
+        "confirmed": 26289,
+        "quoted_segments": 61762,
+        "matched": 35,
+        "retained": 24,
+        "patterns_checked": 1408,
+        "identical": 1408,
+        "exact_clocks": 256,
+        "leap_clocks": 384,
+        "climate_total": 368,
+        "climate_complete": 362,
+        "shensha_natal": 71,
+        "shensha_annual": 50,
+        "annual_probes": 256,
+        "shensha_observed": 71,
+        "flow_observed": 39
+      }
     },
     "G2-B": "pending",
     "G2-C": "pending",
@@ -172,14 +189,12 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G2A-CHART",
-    "G2A-SRC",
-    "G2A-TEXT"
+    "G2A-CHART"
   ],
   "next": [
-    "來源程式及條目核驗",
+    "核對節令、時界及歲運",
     "鎖定規則與比較清單",
-    "發現區特徵、巢狀驗證與時外確認"
+    "發現區巢狀驗證及時外確認"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
