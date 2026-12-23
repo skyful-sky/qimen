@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T04:53:05Z",
+  "updated_utc": "2026-12-23T04:55:22Z",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -20,7 +20,17 @@
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [],
+  "active_hypotheses": [
+    "G0-P1",
+    "G0-P2",
+    "G0-Z1",
+    "G0-Z2",
+    "G0-L1",
+    "G0-L2",
+    "G0-Q1",
+    "G0-M1",
+    "G0-V1"
+  ],
   "next": [
     "預登記排盤差分",
     "四柱及時區驗證",

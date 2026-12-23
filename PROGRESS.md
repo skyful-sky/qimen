@@ -11,3 +11,7 @@ G0 待驗。2026-12-23 UTC 確認私人遠端為空、預設分支 main。實際
 - 已推送初始規約。核對 127 份來源，共 3,888,506 位元組，見 [來源說明與盲化事件](reports/source_provenance.md)。第一屆 9 題不納入主要盲測。未查閱封存檔。
 - 已改用獨立 CPython 3.11.14 以支援 sxtwl。3.12 建置 2.0.6 時報錯 `Microsoft Visual C++ 14.0 or greater is required`。PyPI kinqimen 在套件匯入時回報 `ModuleNotFoundError: No module named 'config'`，改用已鎖定的上游 Git 程式。
 - 以 `python scripts/fetch_data.py --contest` 在首次封裝前取得全部來源，以 `--offline` 核對。之後省略 `--contest`，僅取引擎。
+
+### 預登記
+
+G0 已登記 9 項工程比對，無預測試驗。登記前作過各引擎匯入、單盤示例及天紀完整性測試的安裝檢查，不當作事前實驗。
