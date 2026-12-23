@@ -1,0 +1,88 @@
+{
+  "T0-Rand": {
+    "n": 21028,
+    "logloss": 0.6931471805599452,
+    "brier": 0.25,
+    "auroc": 0.5,
+    "ece": 0.0,
+    "accuracy": 0.5,
+    "rate": 0.5,
+    "mean_p": 0.5,
+    "bss": 0.0,
+    "delta_ll": 0.0
+  },
+  "T0-Freq": {
+    "n": 21028,
+    "logloss": 0.6931471805599452,
+    "brier": 0.25,
+    "auroc": 0.5,
+    "ece": 0.0,
+    "accuracy": 0.5,
+    "rate": 0.5,
+    "mean_p": 0.5,
+    "bss": 0.0,
+    "delta_ll": 0.0
+  },
+  "T0-Stat": {
+    "n": 21028,
+    "logloss": 0.6931471805599452,
+    "brier": 0.25,
+    "auroc": 0.5,
+    "ece": 0.0,
+    "accuracy": 0.5,
+    "rate": 0.5,
+    "mean_p": 0.5,
+    "bss": 0.0,
+    "delta_ll": 0.0,
+    "reliability": [
+      {
+        "bin": 5,
+        "n": 21028,
+        "pred": 0.5,
+        "obs": 0.5
+      }
+    ]
+  },
+  "folds": {
+    "0": {
+      "n": 5252,
+      "logloss": 0.6931471805599452,
+      "brier": 0.25,
+      "auroc": 0.5,
+      "ece": 0.0,
+      "accuracy": 0.5,
+      "rate": 0.5,
+      "mean_p": 0.5
+    },
+    "1": {
+      "n": 5242,
+      "logloss": 0.6931471805599453,
+      "brier": 0.25,
+      "auroc": 0.5,
+      "ece": 0.0,
+      "accuracy": 0.5,
+      "rate": 0.5,
+      "mean_p": 0.5
+    },
+    "2": {
+      "n": 5238,
+      "logloss": 0.6931471805599453,
+      "brier": 0.25,
+      "auroc": 0.5,
+      "ece": 0.0,
+      "accuracy": 0.5,
+      "rate": 0.5,
+      "mean_p": 0.5
+    },
+    "3": {
+      "n": 5296,
+      "logloss": 0.6931471805599453,
+      "brier": 0.25,
+      "auroc": 0.5,
+      "ece": 0.0,
+      "accuracy": 0.5,
+      "rate": 0.5,
+      "mean_p": 0.5
+    }
+  }
+}

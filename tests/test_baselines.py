@@ -1,0 +1,64 @@
+"""用公開比賽及匿名日精度資料核對指標與特徵隔離。"""
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from qimen_lab.data.splits import OPEN
+from qimen_lab.research.baseline import ordinary
+from qimen_lab.research.statistics import adjust, cluster_test, metrics, prob
+
+
+def test_real_calibration_brier():
+    x = pd.read_parquet(OPEN / "football.parquet")
+    x = x[x.fold >= 0]
+    y = x.y.to_numpy()
+    p = x.closing.to_numpy()
+    m = metrics(y, p, p, calibration=True)
+    assert m["brier"] == pytest.approx(np.mean((p - y) ** 2))
+    assert m["bss"] == 0 and m["delta_ll"] == 0
+    assert sum(b["n"] for b in m["reliability"]) == len(p)
+    assert abs(p.mean() - y.mean()) <= m["ece"] + 1e-12
+    assert cluster_test(y, p, p, x.block)["equivalent"]
+    with pytest.raises(ValueError):
+        prob([float("nan")])
+
+
+def test_ordinary_whitelist():
+    x = pd.read_parquet(OPEN / "wikidata.parquet").iloc[:400]
+    a, b = ordinary(x)
+    c, d = ordinary(x.drop(columns=["y", "uid", "block", "fold"]))
+    assert np.array_equal(a, c) and np.array_equal(b, d)
+    assert (a[:, 0] == x.date // 10000).all() and (a[:, 1] - a[:, 0] == 60).all()
+
+
+def test_multiplicity_order():
+    assert adjust([0.04, 0.01, 0.03]).tolist() == pytest.approx([0.06, 0.03, 0.06])
+    assert adjust([0.04, 0.01, 0.03], "bh").tolist() == pytest.approx(
+        [0.04, 0.03, 0.04]
+    )
+    with pytest.raises(ValueError):
+        adjust([1.01])
+
+
+def test_conditional_shuffle_is_bijective():
+    from qimen_lab.research.controls import permutations, strata, collision, codes
+
+    f = pd.read_parquet(OPEN / "football.parquet").iloc[:800]
+    g = strata(f, "football")
+    idx = np.arange(len(f))
+    for perm in permutations(g, n=3):
+        assert np.array_equal(g[perm], g)
+        assert np.array_equal(np.sort(perm), idx)
+        assert not np.array_equal(perm, idx)
+    from itertools import combinations
+
+    k = codes(f.ts)
+    y = f.y.to_numpy()
+    r = (f.y - f.closing).to_numpy()
+    result, _ = collision(k, y, r, codes(f.season))
+    pairs = [(i, j) for i, j in combinations(idx, 2) if k[i] == k[j]]
+    assert len(pairs) == result["pairs"]
+    assert result["statistic"] == pytest.approx(
+        np.mean([r[i] * r[j] for i, j in pairs])
+    )
