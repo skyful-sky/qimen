@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:08:17.269563+00:00",
+  "updated_utc": "2026-12-23T23:09:35.585386+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -131,6 +131,7 @@
     "G4": "pending"
   },
   "active_hypotheses": [
+    "G1-L",
     "G1-M",
     "G1-N"
   ],
