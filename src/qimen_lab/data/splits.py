@@ -237,8 +237,30 @@ def verify(name):
     return meta
 
 
+def verify_public(name):
+    """在沒有保管權的 Git 複本上，僅驗證有發行權的發現區檔案。"""
+    meta = json.loads(manifest_path(name).read_bytes())
+    p = path(name, "discovery")
+    if (
+        p.is_symlink()
+        or not p.is_file()
+        or sha(p.read_bytes()) != meta["parts"]["discovery"]["sha256"]
+    ):
+        raise ValueError("公開檔案缺少或摘要不符")
+    return meta
+
+
+def local_custody():
+    return (
+        SEALED.exists() or (ROOT / "data/vault_sealed/vault_answers.parquet").exists()
+    )
+
+
 def load(name):
-    verify(name)
+    if local_custody():
+        verify(name)
+    else:
+        verify_public(name)
     d = pd.read_parquet(path(name, "discovery"))
     schema_guard(d)
     return d

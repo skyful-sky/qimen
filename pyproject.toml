@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "qimen-lab"
 version = "0.1.0"
 description = "術數排盤、盲化與樣本外實證研究"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = ["lunar-python==1.5.0", "tyme4py==1.5.3", "ephem==4.2.1", "tzdata==2026.6", "PyYAML==6.0.5", "x-iztro==0.10.0"]
 
 [project.optional-dependencies]

@@ -8,9 +8,20 @@ from . import feeds, fomc, market, metaculus, occupations, wikidata
 
 
 def fetch(names, offline=False):
-    from .splits import verify
+    from .splits import verify, verify_public, local_custody
 
     state = json.loads((ROOT / "state/PROJECT_STATE.json").read_bytes())
+    if not local_custody():
+        for name in names:
+            if name in ("metaculus", "venues", "cura"):
+                print(name, "原始來源不隨 Git 複本發行")
+                continue
+            print(
+                name,
+                verify_public(name)["parts"]["discovery"]["rows"],
+                "發現區校驗完成",
+            )
+        return
     if state["stage"] != "Stage 1" or state.get("discovery_sealed"):
         for name in names:
             if name in ("metaculus", "venues"):
