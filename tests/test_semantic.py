@@ -47,3 +47,25 @@ def test_projection_identity_complement_and_deduplication():
         surface_scores(["A. 移民", "B. 移民"])[0]
         == surface_scores(["A. 移民", "B. 移民"])[1]
     )
+
+
+def test_mask_precedes_parser(monkeypatch):
+    from qimen_lab import bridge
+    from qimen_lab.option_filter import minimize
+
+    observed = []
+    original = bridge.parse_option
+
+    def inspect_tokens(s):
+        observed.append(s)
+        return original(s)
+
+    monkeypatch.setattr(bridge, "parse_option", inspect_tokens)
+    q = prepare(["香港、醫師", "倫敦、律師"])
+    assert not q.blocked and len(observed) == 2
+    assert observed == ["··、醫師", "··、律師"]
+    observed.clear()
+    for text in ("1999年3月4日", "正確選項", "生時", "八字", "農曆", "12:30"):
+        assert prepare(["護士", text]).blocked
+    assert not observed
+    assert minimize("1999年升職") == "1999年升職"

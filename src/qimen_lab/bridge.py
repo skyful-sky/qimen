@@ -6,6 +6,7 @@ import math
 from typing import Callable, Sequence
 
 from .semantics import Atom, parse_option, surface_scores
+from .option_filter import minimize
 
 
 @dataclass(frozen=True)
@@ -27,9 +28,8 @@ def prepare(options: Sequence[str]) -> Question:
     if not 2 <= len(options) <= 12 or isinstance(options, (str, bytes, dict)):
         raise ValueError("須提供逐一分隔的選項")
     try:
-        return Question(
-            tuple(parse_option(v) for v in options), surface_scores(options)
-        )
+        tokens = tuple(minimize(v) for v in options)
+        return Question(tuple(parse_option(v) for v in tokens), surface_scores(tokens))
     except ValueError:
         return Question(tuple(() for _ in options), tuple(0.0 for _ in options), True)
 

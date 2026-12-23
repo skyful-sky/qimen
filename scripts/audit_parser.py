@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from qimen_lab.semantics import Atom, parse_option
+from qimen_lab.option_filter import minimize
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -47,7 +48,9 @@ def audit():
         except ValueError:
             refused += 1
     total = len(tests) + len(extras)
+    isolated = sum(parse_option(minimize(s)) == atoms for s, atoms in tests + extras)
     return dict(
+        isolated_exact=isolated,
         domains=len(set(v for _, v in rows)),
         template_ok=ok,
         template_total=len(tests),

@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:20:30.119562+00:00",
+  "updated_utc": "2026-12-23T23:21:53.461040+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -136,6 +136,7 @@
         "kickoff": 1000
       },
       "parser": {
+        "isolated_exact": 140,
         "domains": 33,
         "template_ok": 132,
         "template_total": 132,
@@ -157,7 +158,6 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G1-BL",
     "G1-M",
     "G1-U"
   ],
