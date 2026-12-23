@@ -576,6 +576,13 @@
   {
     "repo": "Renhuai123/ziwei-doushu",
     "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/share.ts",
+    "bytes": 3588,
+    "sha256": "573033f80a7eefc8660716fd22533c117461c5ad58695806fa8dc9f3263b81ce"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
     "path": "lib/ziwei/shier-shen.ts",
     "bytes": 8171,
     "sha256": "1ea6c4d27298ea776f8ddac5212ca41c9832f1eccc8450d2cb109080d9ae0b0e"

@@ -1,0 +1,23 @@
+{
+  "matched": 16,
+  "total": 16,
+  "scope": "15 套原檔，十二神只含引擎及公式，不含 UI",
+  "exit_codes": {
+    "chart-entry.test.ts": 0,
+    "clock-adjust.test.ts": 0,
+    "dst-cn.test.ts": 0,
+    "hongluan-tianxi.test.ts": 0,
+    "iztro-time-index-boundary.test.ts": 0,
+    "leap-policy-validation.test.ts": 0,
+    "natal-dual-sihua-same-palace.test.ts": 0,
+    "pan-integrity.test.ts": 0,
+    "patterns-dingfu.test.ts": 0,
+    "patterns-dinggui.test.ts": 0,
+    "patterns-dingpin.test.ts": 0,
+    "patterns-dingza.test.ts": 0,
+    "patterns-sihua-bonus.test.ts": 0,
+    "shier-shen-formulas.test.ts": 0,
+    "sizhu-lichun-boundary.test.ts": 0,
+    "solar-date-exists.test.ts": 0
+  }
+}

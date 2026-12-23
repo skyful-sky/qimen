@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T04:58:28.123958+00:00",
+  "updated_utc": "2026-12-23T05:04:12.543670+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -14,8 +14,14 @@
         "fate": 69,
         "tyme": 117
       },
-      "iztro": null,
-      "renhuai": null,
+      "iztro": {
+        "matched": 17280,
+        "total": 17280
+      },
+      "renhuai": {
+        "matched": 16,
+        "total": 16
+      },
       "kinliuren": null,
       "editions": null
     },
@@ -27,8 +33,6 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G0-Z1",
-    "G0-Z2",
     "G0-L1",
     "G0-L2",
     "G0-Q1",
@@ -36,9 +40,9 @@
     "G0-V1"
   ],
   "next": [
-    "紫微與天紀回歸",
     "六壬及奇門差分",
-    "梅花及封存"
+    "梅花",
+    "官網題源與封存"
   ],
   "source_files_verified": 127,
   "exposed_editions": [

@@ -4,7 +4,12 @@ calendar:
   solar_terms: instant
   boundary_minutes: 15
 ziwei:
-  leap_month: split_15
+  leap_month: split
+  alternatives: [split, origin-month, prev-month, next-month]
+  year_start: lunar_new_year
+  mainstream_engine: x_iztro
+  tianji_engine: renhuai
+  hi_profile: natal_only
 qimen:
   method: chaibu
 liuren:
