@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:25:16.526168+00:00",
+  "updated_utc": "2026-12-23T23:27:39.417744+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -74,7 +74,8 @@
         "football_raw": 17630,
         "quake_raw": 17693,
         "fomc": 79,
-        "market_candidates": 10778
+        "market_candidates": 10778,
+        "market": 10671
       },
       "split": {
         "wikidata": {
@@ -116,6 +117,11 @@
           "confirmation": 4891,
           "discovery": 24744,
           "oot": 4618
+        },
+        "market": {
+          "confirmation": 1620,
+          "discovery": 7695,
+          "oot": 1356
         }
       },
       "ece": {
@@ -126,7 +132,8 @@
         "quake": 0.0,
         "fomc": 0.12155180552118947,
         "annual": 0.000413845155456144,
-        "occupation": 0.015618587540536454
+        "occupation": 0.015618587540536454,
+        "market": 0.0399382978723405
       },
       "permutations": {
         "ymd": 1000,
@@ -149,7 +156,8 @@
         "unknown_total": 5,
         "blocked": 5,
         "blocked_total": 5
-      }
+      },
+      "bootstrap": 2000
     },
     "G2-A": "pending",
     "G2-B": "pending",
@@ -157,14 +165,11 @@
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [
-    "G1-M",
-    "G1-U"
-  ],
+  "active_hypotheses": [],
   "next": [
-    "收齊歷史合約報價",
-    "獨立複核資料切分、保管及統計指標",
-    "第一階段驗收報告"
+    "封閉含終期資料的原始來源",
+    "核驗保管與公開複本",
+    "G1 驗收報告及推送"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

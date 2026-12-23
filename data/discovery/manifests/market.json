@@ -1,0 +1,52 @@
+{
+  "cleaning": {
+    "candidates": 10778,
+    "event_groups": 2226,
+    "multi_date_parent_rows": 44,
+    "raw": 30734,
+    "valid": 10671,
+    "windows": 350,
+    "without_prior": 63
+  },
+  "dataset": "market",
+  "parts": {
+    "confirmation": {
+      "bytes": 53709,
+      "first_block": 20631,
+      "folds": {
+        "5": 1620
+      },
+      "groups": 262,
+      "last_block": 20784,
+      "rows": 1620,
+      "sha256": "a6da5e953bd7053ed67e7af50d335e0eab7cbf650468c46dc9882632acec5726"
+    },
+    "discovery": {
+      "bytes": 274696,
+      "first_block": 19849,
+      "folds": {
+        "-1": 1350,
+        "0": 1589,
+        "1": 1565,
+        "2": 1604,
+        "3": 1587
+      },
+      "groups": 1721,
+      "last_block": 20533,
+      "rows": 7695,
+      "sha256": "234f22e855d76e703c432423707093f8aaa4d2e1aca862f84c244ec60dee96ac"
+    },
+    "oot": {
+      "bytes": 51493,
+      "first_block": 20536,
+      "folds": {
+        "4": 1356
+      },
+      "groups": 243,
+      "last_block": 20628,
+      "rows": 1356,
+      "sha256": "f38f2413869cda6ebc97ae8567a70d999a216b4c30aa5de12a13ba6eacda0965"
+    }
+  },
+  "unit": "day"
+}
