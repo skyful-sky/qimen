@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 387" width="1050" height="387" role="img">
+<title>普通基準的可靠度圖</title><desc>圓面積代表各分箱樣本量比例，虛線是理想校準。</desc>
+<rect width="100%" height="100%" fill="#f7f9f8"/>
+<g font-family="system-ui, sans-serif" fill="#183f41">
+<text x="29" y="30" font-size="19" font-weight="700">Wikidata 早逝</text>
+<text x="29" y="51" font-size="13">n = 50,611　ECE = 0.0162</text>
+<path d="M53,73 V323 M53,323 h250" stroke="#d6e2df" fill="none"/>
+<text x="53" y="342" font-size="12" text-anchor="middle">0</text>
+<text x="45" y="327" font-size="12" text-anchor="end">0</text>
+<path d="M115.5,73 V323 M53,260.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="115.5" y="342" font-size="12" text-anchor="middle">0.25</text>
+<text x="45" y="264.5" font-size="12" text-anchor="end">0.25</text>
+<path d="M178.0,73 V323 M53,198.0 h250" stroke="#d6e2df" fill="none"/>
+<text x="178.0" y="342" font-size="12" text-anchor="middle">0.5</text>
+<text x="45" y="202.0" font-size="12" text-anchor="end">0.5</text>
+<path d="M240.5,73 V323 M53,135.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="240.5" y="342" font-size="12" text-anchor="middle">0.75</text>
+<text x="45" y="139.5" font-size="12" text-anchor="end">0.75</text>
+<path d="M303,73 V323 M53,73 h250" stroke="#d6e2df" fill="none"/>
+<text x="303" y="342" font-size="12" text-anchor="middle">1</text>
+<text x="45" y="77" font-size="12" text-anchor="end">1</text>
+<path d="M53,323 l250,-250" stroke="#627676" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="69.10" cy="302.35" r="4.27" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 1，3607 筆，預測 0.064，觀察 0.083</title></circle>
+<circle cx="93.30" cy="285.44" r="10.22" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 2，20663 筆，預測 0.161，觀察 0.150</title></circle>
+<circle cx="112.34" cy="266.01" r="10.13" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 3，20299 筆，預測 0.237，觀察 0.228</title></circle>
+<circle cx="135.90" cy="235.82" r="4.46" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 4，3926 筆，預測 0.332，觀察 0.349</title></circle>
+<circle cx="164.32" cy="195.15" r="2.40" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 5，1142 筆，預測 0.445，觀察 0.511</title></circle>
+<circle cx="188.74" cy="139.96" r="2.00" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 6，448 筆，預測 0.543，觀察 0.732</title></circle>
+<circle cx="212.09" cy="111.01" r="2.00" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 7，513 筆，預測 0.636，觀察 0.848</title></circle>
+<circle cx="231.21" cy="149.92" r="2.00" fill="#00766d" fill-opacity=".74" stroke="#00766d"><title>分箱 8，13 筆，預測 0.713，觀察 0.692</title></circle>
+<text x="379" y="30" font-size="19" font-weight="700">CURA 職業</text>
+<text x="379" y="51" font-size="13">n = 5,733　ECE = 0.0272</text>
+<path d="M403,73 V323 M403,323 h250" stroke="#d6e2df" fill="none"/>
+<text x="403" y="342" font-size="12" text-anchor="middle">0</text>
+<text x="395" y="327" font-size="12" text-anchor="end">0</text>
+<path d="M465.5,73 V323 M403,260.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="465.5" y="342" font-size="12" text-anchor="middle">0.25</text>
+<text x="395" y="264.5" font-size="12" text-anchor="end">0.25</text>
+<path d="M528.0,73 V323 M403,198.0 h250" stroke="#d6e2df" fill="none"/>
+<text x="528.0" y="342" font-size="12" text-anchor="middle">0.5</text>
+<text x="395" y="202.0" font-size="12" text-anchor="end">0.5</text>
+<path d="M590.5,73 V323 M403,135.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="590.5" y="342" font-size="12" text-anchor="middle">0.75</text>
+<text x="395" y="139.5" font-size="12" text-anchor="end">0.75</text>
+<path d="M653,73 V323 M403,73 h250" stroke="#d6e2df" fill="none"/>
+<text x="653" y="342" font-size="12" text-anchor="middle">1</text>
+<text x="395" y="77" font-size="12" text-anchor="end">1</text>
+<path d="M403,323 l250,-250" stroke="#627676" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="425.26" cy="301.22" r="3.58" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 1，287 筆，預測 0.089，觀察 0.087</title></circle>
+<circle cx="438.66" cy="286.18" r="8.81" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 2，1738 筆，預測 0.143，觀察 0.147</title></circle>
+<circle cx="464.02" cy="244.41" r="5.74" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 3，738 筆，預測 0.244，觀察 0.314</title></circle>
+<circle cx="491.40" cy="223.95" r="5.53" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 4，684 筆，預測 0.354，觀察 0.396</title></circle>
+<circle cx="518.11" cy="207.56" r="6.57" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 5，968 筆，預測 0.460，觀察 0.462</title></circle>
+<circle cx="538.02" cy="200.15" r="7.55" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 6，1278 筆，預測 0.540，觀察 0.491</title></circle>
+<circle cx="556.44" cy="185.50" r="2.00" fill="#35559b" fill-opacity=".74" stroke="#35559b"><title>分箱 7，40 筆，預測 0.614，觀察 0.550</title></circle>
+<text x="729" y="30" font-size="19" font-weight="700">英格蘭足球主勝</text>
+<text x="729" y="51" font-size="13">n = 10,459　ECE = 0.0117</text>
+<path d="M753,73 V323 M753,323 h250" stroke="#d6e2df" fill="none"/>
+<text x="753" y="342" font-size="12" text-anchor="middle">0</text>
+<text x="745" y="327" font-size="12" text-anchor="end">0</text>
+<path d="M815.5,73 V323 M753,260.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="815.5" y="342" font-size="12" text-anchor="middle">0.25</text>
+<text x="745" y="264.5" font-size="12" text-anchor="end">0.25</text>
+<path d="M878.0,73 V323 M753,198.0 h250" stroke="#d6e2df" fill="none"/>
+<text x="878.0" y="342" font-size="12" text-anchor="middle">0.5</text>
+<text x="745" y="202.0" font-size="12" text-anchor="end">0.5</text>
+<path d="M940.5,73 V323 M753,135.5 h250" stroke="#d6e2df" fill="none"/>
+<text x="940.5" y="342" font-size="12" text-anchor="middle">0.75</text>
+<text x="745" y="139.5" font-size="12" text-anchor="end">0.75</text>
+<path d="M1003,73 V323 M753,73 h250" stroke="#d6e2df" fill="none"/>
+<text x="1003" y="342" font-size="12" text-anchor="middle">1</text>
+<text x="745" y="77" font-size="12" text-anchor="end">1</text>
+<path d="M753,323 l250,-250" stroke="#627676" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="773.32" cy="323.00" r="2.00" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 1，49 筆，預測 0.081，觀察 0.000</title></circle>
+<circle cx="793.59" cy="284.70" r="3.44" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 2，483 筆，預測 0.162，觀察 0.153</title></circle>
+<circle cx="817.85" cy="257.40" r="6.16" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 3，1551 筆，預測 0.259，觀察 0.262</title></circle>
+<circle cx="840.90" cy="232.44" r="8.27" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 4，2791 筆，預測 0.352，觀察 0.362</title></circle>
+<circle cx="864.75" cy="208.87" r="8.30" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 5，2817 筆，預測 0.447，觀察 0.457</title></circle>
+<circle cx="889.19" cy="184.95" r="6.35" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 6，1648 筆，預測 0.545，觀察 0.552</title></circle>
+<circle cx="913.70" cy="150.83" r="4.26" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 7，742 筆，預測 0.643，觀察 0.689</title></circle>
+<circle cx="938.32" cy="132.90" r="2.66" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 8，288 筆，預測 0.741，觀察 0.760</title></circle>
+<circle cx="962.81" cy="109.11" r="2.00" fill="#aa511a" fill-opacity=".74" stroke="#aa511a"><title>分箱 9，90 筆，預測 0.839，觀察 0.856</title></circle>
+<text x="525.0" y="373" font-size="14" text-anchor="middle">橫軸為平均預測機率　縱軸為實際事件比例　圓面積反映各箱樣本量　虛線為理想校準</text>
+</g></svg>

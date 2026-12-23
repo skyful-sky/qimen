@@ -51,7 +51,9 @@ def metrics(y, p, p0=None, *, calibration=False):
         brier=float(brier.mean()),
         auroc=auc,
         ece=ece,
-        accuracy=float(np.mean((np.asarray(p) >= 0.5) == y)),
+        accuracy=float(
+            np.mean(np.where(np.asarray(p) == 0.5, 0.5, (np.asarray(p) > 0.5) == y))
+        ),
         rate=float(y.mean()),
         mean_p=float(prob(p).mean()),
     )

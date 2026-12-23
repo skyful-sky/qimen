@@ -75,3 +75,9 @@ def test_risk_year_shares_subject_partition():
     x, _ = ordinary(d)
     assert np.array_equal(x[:, 1], d.event_year)
     assert (x[:, 1] - x[:, 0] - 1 == d.age).all()
+
+
+def test_balanced_probability_ties_on_skewed_public_sample():
+    d = pd.read_parquet(OPEN / "annual.parquet")
+    y = d.y.to_numpy()
+    assert metrics(y, np.full(len(d), 0.5))["accuracy"] == 0.5
