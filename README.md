@@ -13,7 +13,7 @@
 ~~~bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test,data,engines,research]'
+python -m pip install -c configs/python312.constraints.txt -e '.[test,data,engines,research]'
 export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -m pytest -q
 ~~~
@@ -34,6 +34,7 @@ python -m pytest -q
 ~~~bash
 python scripts/fetch_data.py --offline --discovery
 python scripts/verify_public.py
+python scripts/audit_repository.py
 ~~~
 
 版本庫附可分發的匿名發現區 Parquet、逐筆普通機率、每來源的清洗報告及內容摘要。受授權限制的 CURA 原表只留在保管工作區。另有開放區時外確認與終期兩段，後者須與競賽封存檔一同在第五階段一次核驗。不能將缺失的條目補成已解封資料。
