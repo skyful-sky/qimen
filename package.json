@@ -1,0 +1,10 @@
+{
+  "name": "qimen-lab-crosscheck",
+  "private": true,
+  "description": "僅供紫微引擎差分與天紀回歸測試",
+  "dependencies": {
+    "iztro": "2.7.1",
+    "lunar-javascript": "1.7.3",
+    "tsx": "4.21.0"
+  }
+}

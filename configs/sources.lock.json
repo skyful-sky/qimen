@@ -1,0 +1,891 @@
+[
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "LICENSE",
+    "bytes": 1063,
+    "sha256": "564ce88bb4b429af546cbb523065957ba92482cf8ee270052218dec135e6e0b5"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/shensha-tables.json",
+    "bytes": 7811,
+    "sha256": "af552e743b6d5542ec5d55931bb3733b9763aa2b964191d1060bb7e7955df61f"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/shensha.ts",
+    "bytes": 25799,
+    "sha256": "3ddb8a2f73b2aaf24c74e852d6a1d354189cfb4f2203c4ca55752c2fb7f2dcc5"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/classics/data/bazi-qiongtong.json",
+    "bytes": 19803,
+    "sha256": "6e9937e774ecbc311ed54281564a0d1737bfb7cc9f3e3b9e323cde7b8e6fed10"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "LICENSE",
+    "bytes": 1380,
+    "sha256": "06225ade7e3fe445162466c4b4ad888fcb7d1ae5812efc53ccfa9945c3828ff9"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2021.json",
+    "bytes": 46728,
+    "sha256": "e9fecb4c90c2592aa30927246d90529ecebdc151bb389b40847cb25a2fbecbec"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2022.json",
+    "bytes": 40172,
+    "sha256": "c7e13430c3ccb30734391362e370decf0d83528ac80b7e6083ed7cf2faa7d623"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2023.json",
+    "bytes": 41873,
+    "sha256": "36f70d2dd447ec0cb2bd28404dfa36bc2b7d329ee227408cdb02872a7dce6918"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2024.json",
+    "bytes": 41028,
+    "sha256": "826e7627a934e9cad1ea118773bd1584fd9b423eaa4ec9fdd712de7a6a2b6e5f"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2025.json",
+    "bytes": 41135,
+    "sha256": "e6e058f547ef8c83e891b86e64e4caf41a85fbb20fcff614c9674c360678df59"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/contest8_2026.json",
+    "bytes": 41936,
+    "sha256": "4fc007c7ea0c8a4aad4c69fb927837553cc087952f68504b9aa841b07ac9f889"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2010.json",
+    "bytes": 14453,
+    "sha256": "79e49cbd6133ed377e35a50be36f6eef63ca8bd8e29030a5e4dc627f395d121d"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2011.json",
+    "bytes": 13612,
+    "sha256": "a7e61a7502d862e9e8e9c6e1bd40a6d47bb3fa7731207ea47ecd32198cf07756"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2012.json",
+    "bytes": 14237,
+    "sha256": "e7da69d2253a31c2063b0b2225a087c0ed134a41338349c77719c75c8af5be6d"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2013.json",
+    "bytes": 20307,
+    "sha256": "9c480cf3012ff148bd4b2a2075e594843d72806c409f43db804fe99df58441fa"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2014.json",
+    "bytes": 35504,
+    "sha256": "e5af9691123801937f256ae5a60ee46a1869a710152839323f8975891e88ece6"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2015.json",
+    "bytes": 34616,
+    "sha256": "283e40582a36c242903fa7ce17cf06132d9742738986effbfd727840fb974a6a"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2016.json",
+    "bytes": 35730,
+    "sha256": "109eb09c9d34f62982a7e24b32bb91014aa4d3b4e4f155bddcc46763f3012afc"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2017.json",
+    "bytes": 43285,
+    "sha256": "e40406d4b95c67054c0d0260b2543412e839ff27ba654567e45d7db1de2a882c"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2018.json",
+    "bytes": 46060,
+    "sha256": "84e80d193c3ccc242421f7096659b22c3073d3f25c9d79b1678cf5fffe64890b"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2019.json",
+    "bytes": 39367,
+    "sha256": "f1e140566076cfd6a237baab720fa1ae8d60e2a29205bed7a394b22f53bf4aae"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "charts/bazi/hkjfma_2020.json",
+    "bytes": 44612,
+    "sha256": "b391e84ee515d5bc725cd94821eb98fe9e647313db018bd2b3c17a1e84816434"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2021.json",
+    "bytes": 24782,
+    "sha256": "ca2173a2f598407f8e60dfca6e16b40089ff729f53b5753feff7460735485c57"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2022.json",
+    "bytes": 22246,
+    "sha256": "f966d11b6e1752200e877bf583779625f6a85c694a033dce88a1acb4d0bfb1d8"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2023.json",
+    "bytes": 21923,
+    "sha256": "04c51196ca9ac69e00e1eb372cb95a53ed2a09ff7af5f2ec4fc1ccde8818f44a"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2024.json",
+    "bytes": 24161,
+    "sha256": "64e01fc7b572cb81afc788e1b9685b38232ed8832074239f4cba2ef9d977620e"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2025.json",
+    "bytes": 25211,
+    "sha256": "e10cd870ef10b71ce1b91d6b8e1dd1fac4b39ba6908d99bc192e8437c7487736"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/contest8_2026.json",
+    "bytes": 23618,
+    "sha256": "bab40d87ad7021964c33b8292c40d5d01aa6ec8edad19078775b4d67019905a2"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2010.json",
+    "bytes": 6621,
+    "sha256": "68907802eca37af9a1bde17ca4f92f7dba7db8c21d4b8c6df8ebca45932a3055"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2011.json",
+    "bytes": 9376,
+    "sha256": "f4a7465088f0eeb4661d0f87d277b246cc8bf51635e8bdbfd81f892b4c36df68"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2012.json",
+    "bytes": 9274,
+    "sha256": "9bd8bbf703a54d8a1558451ff11f2b3562bef2f1fa4565f231e8c3f57ba036d5"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2013.json",
+    "bytes": 10908,
+    "sha256": "143de78794f2b2642a817450c92d6a20280a793c465e3d49bd8762d522792885"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2014.json",
+    "bytes": 20749,
+    "sha256": "69ea67c7a7d5f29cf59b2148edd3cb915a4d2a620f28bf86c404e871b256a3ea"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2015.json",
+    "bytes": 21286,
+    "sha256": "31f2b51fd72d02f73e547339348ab13c7118439eb5e4e90090df3c19b87de855"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2016.json",
+    "bytes": 20202,
+    "sha256": "3c15a005a745cb92867f42c409d53c2131eb017effd1bb0047eea872d79c0dcb"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2017.json",
+    "bytes": 22628,
+    "sha256": "1f800dcc02b307f66eeb0037503015180aebdfea888052b034231a6ceca3eef2"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2018.json",
+    "bytes": 25121,
+    "sha256": "739c4e6433c4add96100256c8b45ebb8eb3cee2298729b65b9bc679ff99df337"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2019.json",
+    "bytes": 26399,
+    "sha256": "a2caa7115e5ad915aaeb28282951f2f346049b5b8b9e0ef10e5bab05ddd0e597"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "data/hkjfma_2020.json",
+    "bytes": 25572,
+    "sha256": "d9e9d9a65db9102f2644518d978530473d1c2c725a2a7b271dd4b6ba22991a3e"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "paipan/bazi.py",
+    "bytes": 3345,
+    "sha256": "465de992cff75b603aa1341bc7d46657f3e633a5ea50296c8a6b1035be8e8c5d"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "paipan/build_charts.py",
+    "bytes": 6277,
+    "sha256": "c2de1bdd8f1ae93485aa58059850fd820f04b57c232b781863cf9ca031bd3b61"
+  },
+  {
+    "repo": "ChenJiangxi/BaziQA",
+    "revision": "c62ca451ef53e1e2599f515864625e6df532c698",
+    "path": "paipan/timeconv.py",
+    "bytes": 4233,
+    "sha256": "7a6e847bc8bb90fed47fbb96e11478e3562fa34d6ba21fa1e8c53ef7952d5a13"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "LICENSE",
+    "bytes": 1343,
+    "sha256": "74b4c3b888fa911932d771db6f257ae75e9f0e95757ffb76010bd7275c50aaf5"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/bazi_ext.py",
+    "bytes": 47754,
+    "sha256": "dac64d5b3f754457f39eab3383d39e3ab6944c343a262b7c37ebcbb8422ae855"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/birth.py",
+    "bytes": 3640,
+    "sha256": "42f023eaf63859da184229d413fdc4e846598f32f68e29d59c33831a8a51ceab"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/bazi/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/bazi/bazi.py",
+    "bytes": 5932,
+    "sha256": "9db81df17799609a6f8a041431738fa8d1b24820b691ca0a05de2814b06b4c8d"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/liuren/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/liuren/liuren.py",
+    "bytes": 3115,
+    "sha256": "aece1635c86a1d3a82386f9ee1f834614c8137679ae14553fd63c56b17f52dd7"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/qimen/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/qimen/qimen.py",
+    "bytes": 2862,
+    "sha256": "4121080968759844e2560fce325d5759748646222a5661ce82ed92359202f9cf"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/ziwei/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/ziwei/ziwei.py",
+    "bytes": 4325,
+    "sha256": "1a37ed9a469a418c09b722d0f9bd3b467df01ff7fd571847b06bca7f500175b0"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/engines/ziwei/ziwei_core.py",
+    "bytes": 5348,
+    "sha256": "ddfa611214c14651063fc4eca46f82f3548d75ae914496bac926e3b3b2c18185"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/liuren_ext.py",
+    "bytes": 9293,
+    "sha256": "07516951634451ab615ac8cd6752a0fb481e7f125e527cda3801f719e0947707"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/lunar.py",
+    "bytes": 2147,
+    "sha256": "5a7148ab342f183995a2b6be1c697730d333d8bb4cd76f3bd5accc65d3216f2b"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/qimen_ext.py",
+    "bytes": 9601,
+    "sha256": "2b1e64a5b2884db355b3abf4115328cc7dc5bffe7080312ec7b953bbdb09796c"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/schemas.py",
+    "bytes": 3348,
+    "sha256": "8419cb385aa3c5cf5f1069cbd35b4dd72d0eec18d8113adc69f7c2cf12cba042"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "fortune/ziwei_ext.py",
+    "bytes": 16786,
+    "sha256": "9f2084489428357650e2e470478cd9e7d621bc946ad5483df865fd033ca2dc75"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "pyproject.toml",
+    "bytes": 2856,
+    "sha256": "9deedb1495c724bc9821c00b53d6f52498d01021a0a04627e95b0a2aa795dabc"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "scripts/liuren_fullspace_check.py",
+    "bytes": 3793,
+    "sha256": "a11362560c7cad8a8fa62a64317e263f6f39eddba2f1eebc1826be520e477fae"
+  },
+  {
+    "repo": "ChiShengChen/bazaar-of-fates",
+    "revision": "e1b2751bc7cb8f6e714ff053612ca127680cf90c",
+    "path": "scripts/ziwei_fullspace_check.py",
+    "bytes": 4704,
+    "sha256": "887c320c3140336374723b8336be0449a002656e635cfbaecdee4406dccf0c4c"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "DATASET-LICENSE",
+    "bytes": 4758,
+    "sha256": "3b05a5645a4331194491b3e06cf09b7c37b81eb927d728af3ef9fe8ad68ed74b"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "LICENSE",
+    "bytes": 1069,
+    "sha256": "c0214b387494be5b7a6d3e7bf62897e43dd425c2b77f42e20925029252275be4"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "docs/tianji-ziwei/LICENSE.md",
+    "bytes": 663,
+    "sha256": "eeaecc9cacf60d639da49277a788456fe862f1d15dee21ff91fc3b80346b3b09"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "docs/tianji-ziwei/entries.jsonl",
+    "bytes": 739532,
+    "sha256": "cc72cc7d574bc82245acee868f880a941e4193fe61942b433ffcf401a61b0485"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/algorithm.ts",
+    "bytes": 37161,
+    "sha256": "4734d6491010af6c553ca9c43509edbce11318467270668ca73129522e558021"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/chart-entry.ts",
+    "bytes": 8179,
+    "sha256": "0d8b28f37cf9d89923651fb601cfcb92c47bb54003654238c8139e076709370f"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/cities.ts",
+    "bytes": 27057,
+    "sha256": "b7e4f21774e7a48f5bd9bddc14b3b5eecf79c35a6be6de416f6ee141c98829d9"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/clock-adjust.ts",
+    "bytes": 2401,
+    "sha256": "776f199c477ca2efbfdf2517866db50ca420faad358bc9987c47f3fec7b2ba2f"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/constants.ts",
+    "bytes": 5638,
+    "sha256": "02f190b8e2718c202de239d57a7e26e0b7b8e1f5155ddce1dbfe92ca1d6eec4e"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/dst-cn.ts",
+    "bytes": 5577,
+    "sha256": "06b39645faa1a625614cb31cc19c604092abd32bfbed55caa0d40437c9bf8b84"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/lunar-javascript.d.ts",
+    "bytes": 1026,
+    "sha256": "507e9f20c4dc835dacede0354271500582d22071fd65d9a7e6c5396cdc58861d"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/lunar-solar.ts",
+    "bytes": 3520,
+    "sha256": "5fdebda6ab16aa96b8cfc2efe2311e5bf2f4d5af130780d0a853a014a60474f0"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/patterns-dingfu.ts",
+    "bytes": 7949,
+    "sha256": "1987bd0ebdf81792712a999817fbea1eaa33579f592280a10ae632df2b2a6425"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/patterns-dinggui.ts",
+    "bytes": 20117,
+    "sha256": "5b358b3d4dbe230dd83a48d6fdccb51690813c5eca7d7c137ce2ca157cc3b6a6"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/patterns-dingpin.ts",
+    "bytes": 10283,
+    "sha256": "b5f194be716646cac02b3bde662624a2945570443d22bc389113028d003516b4"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/patterns-dingza.ts",
+    "bytes": 17572,
+    "sha256": "cdb18bd69993b9138893b8ed438d4dd9310e8f2b6c3da648ac653738311abff2"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/patterns.ts",
+    "bytes": 57937,
+    "sha256": "7a86fcfeab0a176026fc519659c630e970a0fd2aa7cf60f09a8d26969398b0f4"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/school-config.ts",
+    "bytes": 16393,
+    "sha256": "cf1cb62502001c609a05d8386048d5cc23ea07fb24a21f2dd9dae0dec210d46f"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/school-data.ts",
+    "bytes": 21868,
+    "sha256": "029dc0b4491eecbcefa47002bae9bd2745260ff92d4f9765bd50ed8e4f851bd1"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/school-tables.generated.ts",
+    "bytes": 15781,
+    "sha256": "182a255d0121cd4f5f692ad2b29780c3fa36f3e1861768062c3b89b31fca196c"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/shier-shen.ts",
+    "bytes": 8171,
+    "sha256": "1ea6c4d27298ea776f8ddac5212ca41c9832f1eccc8450d2cb109080d9ae0b0e"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/sihua.ts",
+    "bytes": 10203,
+    "sha256": "32600c0e77a3472196d14f670f569e4748205f4164996e009a8c13958bdf60cf"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/true-solar-time.ts",
+    "bytes": 6634,
+    "sha256": "a8aead8de5eb62db55eb10fa3a0e4d264e96ca483752d2127f5391609a0dcddf"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/types.ts",
+    "bytes": 4692,
+    "sha256": "0882bb94110b5a28c7c6273a394a09dd2baae3f9ca38358b7f6fa53793af8fce"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "lib/ziwei/yunxian-context.ts",
+    "bytes": 5430,
+    "sha256": "81d7d55a34d885d4a07e2027a27f4ff3944b28baa054b0c58cd88c8741c3207b"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "package.json",
+    "bytes": 2236,
+    "sha256": "973c92c487e115bc4c1bd94ccc6890a21c4a73ca0a5dfe40f95f0f05369a07e6"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/chart-entry.test.ts",
+    "bytes": 12361,
+    "sha256": "f04a570602710c40bcdca22794b18f931986abe26ffd09f8f640fc25f8c7be4b"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/clock-adjust.test.ts",
+    "bytes": 2926,
+    "sha256": "a8d09135f562a8c43b0b73c3fb496756e869ccd87839584e7fb6cafab12cf5ff"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/dst-cn.test.ts",
+    "bytes": 7098,
+    "sha256": "b379b04ef3b6f265dae967a6b7561d41ff88495f5d351ab46d0a57e4d3b299bf"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/hongluan-tianxi.test.ts",
+    "bytes": 2354,
+    "sha256": "b49b8fa1758e265f037b92e508c0338a1ea8157f346ae5b8eb21322f2f25973f"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/iztro-time-index-boundary.test.ts",
+    "bytes": 1979,
+    "sha256": "614315e7a1bb077eb6b5dda49f26fb422761e51fa49edaf54822a05f9331738d"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/leap-policy-validation.test.ts",
+    "bytes": 5260,
+    "sha256": "bab641363eae7f467458f03e141abc45b40d631b1be1c504865b0da331fa5199"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/natal-dual-sihua-same-palace.test.ts",
+    "bytes": 1571,
+    "sha256": "ed92534e73a00986c1eacad0e2cdeead4d98e8f42ec60d9448a267ee08b1edc7"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/pan-integrity.test.ts",
+    "bytes": 4857,
+    "sha256": "a6a2bf70fb0481c3ad56cfe39b6390a274925833c5d0100022f818cd427010f4"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/patterns-dingfu.test.ts",
+    "bytes": 8236,
+    "sha256": "955e0a23935a0326329dc02a7c0718569168392561998a1592000d703b7e8604"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/patterns-dinggui.test.ts",
+    "bytes": 9510,
+    "sha256": "bf666bbe35a990d5a7117f3d34e18cc71aefe5fa4f6018dba27a664bd2cd81ed"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/patterns-dingpin.test.ts",
+    "bytes": 8328,
+    "sha256": "e0bc110797012baa95a57b690585f5ba96602cd1132a7b5a70edb53c3375b21d"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/patterns-dingza.test.ts",
+    "bytes": 10300,
+    "sha256": "ed22142745a27afcf9a6d9c0c7488e011ff86690ef0f9ad369fdd0fb17d0fe7f"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/patterns-sihua-bonus.test.ts",
+    "bytes": 3802,
+    "sha256": "5d788cf8ce953fdee3d7cc8512c5bf7ad3877e0619060ab19a6a6aab2c3c4648"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/shier-shen.test.ts",
+    "bytes": 7287,
+    "sha256": "2be62f6dda65a409123d55fabad321ebab6c3b8aaed848a438407d639dadeaea"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/sizhu-lichun-boundary.test.ts",
+    "bytes": 3113,
+    "sha256": "8f5b4f7659bfdbf52288e995b06f435e0d7add5bcf9ffdfa52acc05c7bcd43e4"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "scripts/regression/solar-date-exists.test.ts",
+    "bytes": 1063,
+    "sha256": "b0c918ef1d807d9b533cd0f77f3bcca8bcc6d6cbdb950cb7618b45ea259fa7be"
+  },
+  {
+    "repo": "Renhuai123/ziwei-doushu",
+    "revision": "950e22cc28555d1f9b7eab79403ce3509f519a64",
+    "path": "tsconfig.json",
+    "bytes": 682,
+    "sha256": "f00b4868ad4a062b2e9883a5b4fff35b4f83829c149dc44ae1ad534e18616cce"
+  },
+  {
+    "repo": "SylarLong/iztro",
+    "revision": "70fce097918c0f1539c4d0fce6c3da1e7b60ec89",
+    "path": "LICENSE",
+    "bytes": 1073,
+    "sha256": "e6c7b6e313cbda3135b41bccc66c98be132cb8319d0d465903d17e669e748b36"
+  },
+  {
+    "repo": "SylarLong/iztro",
+    "revision": "70fce097918c0f1539c4d0fce6c3da1e7b60ec89",
+    "path": "package.json",
+    "bytes": 2753,
+    "sha256": "fdf0fdea279517f24a034b997a7a8980cf2306d85f345cc98419f6748db5f12f"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "LICENSE",
+    "bytes": 1065,
+    "sha256": "e3bf50050f67e58c7025303f0e730c553662c029217fe132f3a8842bb2ba3b93"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "src/kinliuren/__init__.py",
+    "bytes": 3,
+    "sha256": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "src/kinliuren/jiuzongmen.py",
+    "bytes": 6454,
+    "sha256": "43cca92b072b55103bc512168841507789025234e71ac7fb1c58ef7e61327e35"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "src/kinliuren/kinliuren.py",
+    "bytes": 145492,
+    "sha256": "a5783664bc0e0d94d2b1eb6a060cb887ad9706a74566d91831da3ef33e631940"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "tests/test_jiuzongmen.py",
+    "bytes": 1710,
+    "sha256": "9fd11d66ad959e503f48238b24e7493f65244069ef6e1aa71ebeb8ee8621c0dd"
+  },
+  {
+    "repo": "kentang2017/kinliuren",
+    "revision": "7a1a43741ba99606a7511840044f75b2f2e807f3",
+    "path": "tests/test_kinliuren.py",
+    "bytes": 1932,
+    "sha256": "b2e00ae4862d377ad5548042ab632aed74d646e0e6328037dfe2b7d7d758a7dc"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "angan.py",
+    "bytes": 42948,
+    "sha256": "980d62e931bda09673ccec8ee7d8234c6fafbacfb51c1b26f7ad9abfca4bae37"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "config.py",
+    "bytes": 50026,
+    "sha256": "6dc7d1b33783e7ce8a547a0405f587de8b5fb8707b4ab80e94cae1c5469e7395"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "jieqi.py",
+    "bytes": 12117,
+    "sha256": "ebf7b344831984eb17061d46c77108375887d04c2ec7774176765d961b9c3cf9"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "kinqimen.py",
+    "bytes": 31269,
+    "sha256": "d804df7b3d30a6f92470330d6adfd0c5ce320e36b1635a33c537065ee3d04682"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "requirements.txt",
+    "bytes": 150,
+    "sha256": "201d33758b294848cd8ac58ed3f99f296630202622a151fbce49baea2682f5dc"
+  },
+  {
+    "repo": "kentang2017/kinqimen",
+    "revision": "44eff63fd18e5f42b558de5c674e853fb5da6618",
+    "path": "tests/test_zhirun_day_offset.py",
+    "bytes": 929,
+    "sha256": "c1edb0ac1319fefcc98d638eafe5ec427000bcab1e7f7b99f2e3aec7771a9610"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "LICENSE-DATA",
+    "bytes": 1089,
+    "sha256": "21e73917d30e2219f663e601e6c1a1d470ecb964ad22bbed1188c5ac0fbad0ba"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/cases.json",
+    "bytes": 711107,
+    "sha256": "cd67849fb74d9007c9f20dd259a75877c8ab0a296f1484eb4a13567a2b0f6293"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/hkjfma_categories.json",
+    "bytes": 15997,
+    "sha256": "baf1910658566e103e0ed86e3804e9e2b6ac8e70b1098229867e34e54ab6965e"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/hkjfma_qa.json",
+    "bytes": 489226,
+    "sha256": "ca3ced96b82cd183f317b1a08ea92e42ee55b9a83e2d75d542434ec66c96f322"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/human_baseline.json",
+    "bytes": 18305,
+    "sha256": "ed2c71c267372bdb40456704a2368014166d07fc8e023b05cc7a094f36b14b46"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/raw/hkjfma/SOURCES.md",
+    "bytes": 2189,
+    "sha256": "1eaa3a9c0c990a356b46b1cfd9b6768094c865ce9b7525a4f2935274d343a917"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "data/raw/hkjfma/_pages_index.json",
+    "bytes": 79870,
+    "sha256": "f832b08fa1a04df4b83e36cd8fa21a6587674a712491e2c0a8b1c6aa9be063c0"
+  },
+  {
+    "repo": "shunshi-ai/fate-bench",
+    "revision": "0a6e47c2f9efc927cc6a9f46e001768a2898175c",
+    "path": "scripts/charts.py",
+    "bytes": 8938,
+    "sha256": "db1c183b41c42e62fea3fd112753378a234071ff367edbd1f5c53bf1cb49c108"
+  }
+]

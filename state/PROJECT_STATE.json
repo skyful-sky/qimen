@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T04:45:06Z",
+  "updated_utc": "2026-12-23T04:53:05Z",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -22,9 +22,13 @@
   },
   "active_hypotheses": [],
   "next": [
-    "確認上游版本與欄位",
-    "建立排盤及差分測試",
-    "核實官網與封存",
-    "驗收 G0"
+    "預登記排盤差分",
+    "四柱及時區驗證",
+    "核實各引擎與官網",
+    "封裝並驗收 G0"
+  ],
+  "source_files_verified": 127,
+  "exposed_editions": [
+    1
   ]
 }

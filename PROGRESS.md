@@ -5,3 +5,9 @@
 G0 待驗。2026-12-23 UTC 確認私人遠端為空、預設分支 main。實際平台為 Windows，獨立 CPython 3.12.12 環境，Node 24.22.3。原沙箱 Git 回報 `Could not resolve host: github.com`，允許連線後複製成功。
 
 目前禁止讀取答案。題庫尚未建立，研究試驗 0 項。下一步依序核實來源、比較曆法及各排盤引擎、封裝競賽資料並驗收。
+
+### 來源鎖定
+
+- 已推送初始規約。核對 127 份來源，共 3,888,506 位元組，見 [來源說明與盲化事件](reports/source_provenance.md)。第一屆 9 題不納入主要盲測。未查閱封存檔。
+- 已改用獨立 CPython 3.11.14 以支援 sxtwl。3.12 建置 2.0.6 時報錯 `Microsoft Visual C++ 14.0 or greater is required`。PyPI kinqimen 在套件匯入時回報 `ModuleNotFoundError: No module named 'config'`，改用已鎖定的上游 Git 程式。
+- 以 `python scripts/fetch_data.py --contest` 在首次封裝前取得全部來源，以 `--offline` 核對。之後省略 `--contest`，僅取引擎。
