@@ -1,0 +1,69 @@
+{
+  "cleaning": {
+    "dropped": {
+      "conflicting_values": 2722,
+      "extra_probe": 18071,
+      "invalid_age": 259,
+      "not_at_risk": 25121,
+      "purged_jan1": 4497
+    },
+    "jan_1_to_10": [
+      4497,
+      2395,
+      2247,
+      2288,
+      2314,
+      2532,
+      2275,
+      2263,
+      2213,
+      2482
+    ],
+    "jan_baseline": 2334.3333333333335,
+    "jan_ratio": 1.9264600885334855,
+    "precision": 11,
+    "unique": 144408,
+    "valid": 93738
+  },
+  "dataset": "annual",
+  "parts": {
+    "confirmation": {
+      "bytes": 254021,
+      "first_block": 1974,
+      "folds": {
+        "5": 14721
+      },
+      "groups": 14721,
+      "last_block": 1979,
+      "rows": 14721,
+      "sha256": "52fefddda958c6056f7409ebe3f28c1d85ff636743678ce7a4f79f8f7a7746aa"
+    },
+    "discovery": {
+      "bytes": 1128613,
+      "first_block": 1872,
+      "folds": {
+        "-1": 27515,
+        "0": 9729,
+        "1": 9603,
+        "2": 9676,
+        "3": 10490
+      },
+      "groups": 67013,
+      "last_block": 1964,
+      "rows": 67013,
+      "sha256": "964dd6769033cca3c9800224691f5fb4f422e486d0b92132f77fa00bfbfa7040"
+    },
+    "oot": {
+      "bytes": 207358,
+      "first_block": 1967,
+      "folds": {
+        "4": 12004
+      },
+      "groups": 12004,
+      "last_block": 1971,
+      "rows": 12004,
+      "sha256": "13c00945ce1f64f0ab72f36e05316642e4b78777ff027fb53df2749f73fbd251"
+    }
+  },
+  "unit": "risk_year"
+}

@@ -9,7 +9,7 @@ import re
 import pandas as pd
 
 from ..organizer import sanitize
-from .common import RAW, anonymize
+from .common import RAW, ROOT, anonymize
 from . import wikidata as wd
 
 
@@ -17,7 +17,22 @@ def _day(day):
     return day.year * 10000 + day.month * 100 + day.day
 
 
-def wikidata():
+ANNUAL = json.loads((ROOT / "configs/annual_plan.json").read_bytes())
+
+
+def landmark(year):
+    for i, (begin, end) in enumerate(ANNUAL["fold_birth_ranges"]):
+        if begin <= year <= end:
+            last = min(end, begin + 3 * ((year - begin) // 3) + 2)
+            return last + ANNUAL["offset_years"], i - 1
+    raise ValueError("年界無效")
+
+
+def annual():
+    return wikidata(annual_risk=True)
+
+
+def wikidata(annual_risk=False):
     rows = defaultdict(list)
     for y in range(wd.SPEC["start"], wd.SPEC["end"] + 1):
         for uid, *r in json.loads(gzip.decompress(wd.retrieve(y, True).read_bytes())):
@@ -54,6 +69,17 @@ def wikidata():
         region = min(
             (int(r[1:]) for r in regions if re.fullmatch("Q[0-9]+", r)), default=0
         )
+        fields = dict(age=60, y=int(age < 60))
+        if annual_risk:
+            event_year, _ = landmark(b.year)
+            if d.year < event_year:
+                flags["not_at_risk"] += 1
+                continue
+            fields = dict(
+                age=event_year - b.year - 1,
+                event_year=event_year,
+                y=int(d.year == event_year),
+            )
         out.append(
             dict(
                 uid=uid,
@@ -61,8 +87,7 @@ def wikidata():
                 sex=sex,
                 region=region,
                 multi=int(len(regions) > 1),
-                age=60,
-                y=int(age < 60),
+                **fields,
             )
         )
     mean = sum(jan[i] for i in range(2, 11)) / 9

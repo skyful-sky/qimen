@@ -21,7 +21,7 @@ def codes(*columns):
 
 
 def strata(d, name):
-    if name in ("wikidata", "cura", "east_asian"):
+    if name in ("wikidata", "cura", "east_asian", "annual"):
         return codes(d.date // 10000, ((d.date // 100) % 100 - 1) // 3, d.sex, d.region)
     if name == "football":
         return codes(d.fold, d.league, d.season, (d.closing * 10).astype(int))

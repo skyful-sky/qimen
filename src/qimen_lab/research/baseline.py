@@ -22,7 +22,7 @@ def ordinary(d):
     phase = 2 * np.pi * (day.dt.day_of_year.to_numpy() - 1) / 365.25
     x = [
         year,
-        age + year,
+        d.event_year.to_numpy(float) if "event_year" in d else age + year,
         age,
         np.sin(phase),
         np.cos(phase),
@@ -95,9 +95,10 @@ def birth_forward(d):
     x, z = ordinary(d)
     y = d.y.to_numpy()
     result = np.empty(len(y))
-    for year in np.unique(x[:, 0]):
-        tr = x[:, 0] < year
-        te = x[:, 0] == year
+    years = d.block.to_numpy()
+    for year in np.unique(years):
+        tr = years < year
+        te = years == year
         if tr.sum() < 100 or np.unique(x[tr, 0]).size < 5:
             result[te] = prior(y[tr])
         else:

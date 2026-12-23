@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:10:42.255484+00:00",
+  "updated_utc": "2026-12-23T23:11:49.290267+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -106,6 +106,11 @@
           "confirmation": 12,
           "discovery": 57,
           "oot": 10
+        },
+        "annual": {
+          "confirmation": 14721,
+          "discovery": 67013,
+          "oot": 12004
         }
       },
       "ece": {
@@ -114,7 +119,8 @@
         "east_asian": 0.02357001290951994,
         "football": 0.011740643593052127,
         "quake": 0.0,
-        "fomc": 0.12155180552118947
+        "fomc": 0.12155180552118947,
+        "annual": 0.000413845155456144
       },
       "permutations": {
         "ymd": 1000,
@@ -145,7 +151,6 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G1-L",
     "G1-M"
   ],
   "next": [

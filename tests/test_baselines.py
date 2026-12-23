@@ -62,3 +62,16 @@ def test_conditional_shuffle_is_bijective():
     assert result["statistic"] == pytest.approx(
         np.mean([r[i] * r[j] for i, j in pairs])
     )
+
+
+def test_risk_year_shares_subject_partition():
+    d = pd.read_parquet(OPEN / "annual.parquet")
+    w = pd.read_parquet(OPEN / "wikidata.parquet")
+    assert d.uid.is_unique and not {"death", "dod", "death_year"}.intersection(d)
+    assert d.age.between(59, 61).all()
+    overlap = d.merge(w[["uid", "fold"]], on="uid", how="left", validate="1:1")
+    assert (overlap.fold_x == overlap.fold_y).all()
+    assert (d.block == d.event_year).all()
+    x, _ = ordinary(d)
+    assert np.array_equal(x[:, 1], d.event_year)
+    assert (x[:, 1] - x[:, 0] - 1 == d.age).all()

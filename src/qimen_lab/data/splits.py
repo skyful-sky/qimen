@@ -15,7 +15,7 @@ from . import natal, dynamic, fomc
 
 PLAN = json.loads((ROOT / "configs/validation_plan.json").read_bytes())
 SPEC = PLAN["split"]
-NATAL = ("wikidata", "cura", "east_asian")
+NATAL = ("wikidata", "cura", "east_asian", "annual")
 DYNAMIC = ("football", "market", "quake", "fomc")
 NAMES = NATAL + DYNAMIC
 RESTRICT = ROOT / "data/restricted"
@@ -37,6 +37,8 @@ def get_source(name):
 
 
 def partition_key(d, name):
+    if name == "annual":
+        return d.event_year
     if name in NATAL:
         return d.date // 10000
     t = pd.to_datetime(d.ts, unit="s", utc=True)
@@ -63,6 +65,16 @@ def allocate(d, name):
     d["block"] = partition_key(d, name)
     by = ["date", "uid"] if name in NATAL else ["ts", "uid"]
     d = d.sort_values(by, ignore_index=True)
+    if name == "annual":
+        d["fold"] = (d.date // 10000).map(lambda y: natal.landmark(y)[1])
+        lo, mid, hi = (
+            d[d.fold < 4].copy(),
+            d[d.fold == 4].copy(),
+            d[d.fold == 5].copy(),
+        )
+        if not lo.block.max() < mid.block.min() <= mid.block.max() < hi.block.min():
+            raise ValueError("年度風險集時段重疊")
+        return lo, mid, hi
     mask = quantiles(d.block) < 1 - SPEC["sealed_share"]
     early = d[mask].copy()
     tail = d[~mask].copy()
@@ -173,7 +185,7 @@ def build(name):
         "dataset": name,
         "cleaning": audit,
         "parts": {},
-        "unit": SPEC["unit"][name],
+        "unit": "risk_year" if name == "annual" else SPEC["unit"][name],
     }
     blobs = []
     for k, part, p in zip(("discovery", "oot", "confirmation"), df, files):
