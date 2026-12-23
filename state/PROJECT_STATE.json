@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T10:51:23.222749+00:00",
+  "updated_utc": "2026-12-23T11:01:43.866005+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -66,7 +66,16 @@
       }
     },
     "G1": {
-      "status": "pending"
+      "status": "pending",
+      "source_counts": {
+        "wikidata": 118859,
+        "cura": 13390,
+        "east_asian": 2284,
+        "football_raw": 17630,
+        "quake_raw": 17693,
+        "fomc": 79,
+        "market_candidates": 10778
+      }
     },
     "G2-A": "pending",
     "G2-B": "pending",
@@ -88,9 +97,9 @@
     "G1-W"
   ],
   "next": [
-    "分來源擷取、去識別與品質稽核",
-    "時間向前切分與尾端封存",
-    "基準、條件置換、同盤及選項解析"
+    "歷史場地、配對及市場查價",
+    "分區鎖定與基準預設",
+    "基準、置換、同盤、盲解析器"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

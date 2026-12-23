@@ -70,3 +70,9 @@ G0 已核驗並推送，驗收提交 `6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93`�
 - Wikidata 初查 HTTP 200 但串流尾出現 SPARQL-QUERY 附錯誤堆疊，第二次 `ProtocolError: Connection broken: IncompleteRead(10 bytes read)`。改為有界日期及固定連接順序後取得完整 XML。只做欄位與筆數檢查，未用不完整內容。
 - Metaculus `/api/questions/` 回應 404，改用 `/api/posts/` 回應 200，試查歷史共識為空。Polymarket CLOB `/prices-history` 回應 410 `CLOB price history has been retired`。新 API 沿用舊參數得到 400，使用 v2 的 tokenId 與 interval 後 200。兩個未確認路徑 ewenme/transfers/data/README.md 及 ewenme/football-stadiums/data/stadiums.csv 均 HTTP 404，沒有用作場地依據。
 - 已登記 11 項基準與工程檢查。[設計](configs/zone1_design.json) 在取得研究樣本與擬合前鎖定。
+
+### 公開資料擷取與命理清洗
+
+- WDQS 已完整取得 1810–1919 的 110 份去識別結果，雙日期精度均為 11。144,408 個鍵中 2,722 筆衝突、259 筆年齡不符。1 月 1 日 4,497 筆，後九日日均 2,334.33，倍率 1.9265。剔除全部元旦及額外探測日 18,071 筆後餘 118,859 人。國籍代理未知 13、性別未知 7。
+- CURA 6 卷排除 17 筆重印範例及 2 筆時地異常後有 15,906 筆，按標準時刻與地點合併並排除類別衝突，取共同年份 1817–1918 後 13,390 人。只允許工作區本機重建個別資料。東亞 2,284 人只擷取日期、性別、區域、匿名鍵與二元目標。
+- 35 份聯賽檔 17,630 場，USGS 審核 17,693 震，FOMC 83 份聲明中 79 份確認美東下午二時及收盤。Polymarket 350 窗 10,778 候選，另查時點歷史報價中。未擬合模型，未讀取題庫。

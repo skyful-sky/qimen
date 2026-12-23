@@ -1,0 +1,14 @@
+{
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=1990-01-01&endtime=1993-01-01&minmagnitude=5.5&eventtype=earthquake": "903f276aba8bbacc3aa9c8d911b8729a3cd5f786107ab61dfdfe452b459a905a",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=1993-01-01&endtime=1996-01-01&minmagnitude=5.5&eventtype=earthquake": "5c4cfc8db1adc122b1429910150fde56b135869ad34357c31c8631aae40c6f59",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=1996-01-01&endtime=1999-01-01&minmagnitude=5.5&eventtype=earthquake": "bddb69f1094d31108a45e6eb12719fea30a255e769f99d1d99e5b53a9c4f5f1d",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=1999-01-01&endtime=2002-01-01&minmagnitude=5.5&eventtype=earthquake": "aa6978a70db3f59dd6d0051b422451ae2f4879bb320f17c23a2fef2002d3a3da",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2002-01-01&endtime=2005-01-01&minmagnitude=5.5&eventtype=earthquake": "5ade94557c73a480615af8ce09baa9d61fddb1a8291b1b7b6c8546205a83d973",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2005-01-01&endtime=2008-01-01&minmagnitude=5.5&eventtype=earthquake": "a9555dcc06542e150f297870881830eb0871acb2f3b00e4ab49efa502c3131bc",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2008-01-01&endtime=2011-01-01&minmagnitude=5.5&eventtype=earthquake": "07fa158c4fb76f3a7b3e332e75b1564ea06d9f23d0c3f8c57119f8de908ec241",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2011-01-01&endtime=2014-01-01&minmagnitude=5.5&eventtype=earthquake": "dda7c41ec72d758d6108f7e3a84cba67655e6db12b4511ef25e24c8cac652e3a",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2014-01-01&endtime=2017-01-01&minmagnitude=5.5&eventtype=earthquake": "3a77c35b61bb02ad5007d4b5b70964ab107e78775dd1209b1d35f1636022b8ec",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2017-01-01&endtime=2020-01-01&minmagnitude=5.5&eventtype=earthquake": "8b13ddfc37c332b14df4c9d36679a4f86655e9ed00046afc12f65c06bbfc19bc",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2020-01-01&endtime=2023-01-01&minmagnitude=5.5&eventtype=earthquake": "04dce5233503d6e2dd60c4471f230d13f65d071c95eafc4b855ed88e222e1e89",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&orderby=time-asc&starttime=2023-01-01&endtime=2026-01-01&minmagnitude=5.5&eventtype=earthquake": "aeff938afe56059d1f2ee2e34afed0c8092e27111a4dc06d54a906a018b7b3bf"
+}

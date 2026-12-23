@@ -16,3 +16,8 @@ data/vault_sealed/*.parquet
 data/vault_sealed/*.lock
 *.tmp
 .env*
+data/discovery/**/raw/
+data/confirmation/
+data/restricted/
+data/features_cache/
+experiments/*.lock
