@@ -1,0 +1,191 @@
+[
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/pillar-labels.ts",
+    "bytes": 346,
+    "sha256": "194cce86e9ca3244e840a0314118f11434130cb7f1a33096e76faf668e51be02"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/special-pattern-rules.json",
+    "bytes": 3558,
+    "sha256": "8c05a8ebf6196221f144dbe482e3ba9113e2c9087080e86c34662e1ad947059c"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/shared/shensha-tables.ts",
+    "bytes": 3765,
+    "sha256": "7e12a91bf58310790fe7616fd775d483aa4009c75cfe1f8016f07f796250a358"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/ganzhi-foundation.ts",
+    "bytes": 7621,
+    "sha256": "408cb3d70599ecf7048d66396606e921d33b10d63c4c4188e529305e7e2c5e99"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/classics/bazi-qiongtong.ts",
+    "bytes": 2325,
+    "sha256": "718280d8c95759d726ba258d799c48fcdedbae485576021745c47b60153fa47d"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/classics/data/bazi.json",
+    "bytes": 22429,
+    "sha256": "162ebe8e3ca25f3d703c6973ff21e473298cbe8514778f40d2b2948ec3b32dc4"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/classics/data/ziwei.json",
+    "bytes": 21981,
+    "sha256": "1cb3f738020fcfa7a5eec1d59cd254055787b9c9beb2cabb20612888ba0b2fe7"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/pillars.ts",
+    "bytes": 15780,
+    "sha256": "2428c291638619d49d190cd5fd683dafc11c5d28b5492f40e23e1f5bba5ffb99"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/pillar-labels.json",
+    "bytes": 146,
+    "sha256": "86249bad1f135600640b73471fe05dc07b106bbe09b57d6600d78c1034ba9570"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/shared/tianyi.ts",
+    "bytes": 1598,
+    "sha256": "b1c63cc41e21fa24db0e135b14eee1e71d7cdaa2bba07003980cebf00cee583b"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/shared/shichen.ts",
+    "bytes": 1030,
+    "sha256": "19c557387034856d2a021dadeab8e1ed25ce53f41cb8b72d721df38ee895112a"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/shared/ganzhi-constants.ts",
+    "bytes": 1125,
+    "sha256": "28045c239e744af1d1df13960ca998ff2fa0954fd16ba79ac3656821350fa9dc"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/ganzhi-tables.ts",
+    "bytes": 7029,
+    "sha256": "916d28956e3d704e9e1f164ba219fa4af65fd474032ebcb1e61fd637a748bbc3"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/ganzhi-relations.ts",
+    "bytes": 6268,
+    "sha256": "0237afc85028f30ab49d4a84bfb3dc92e2964db43ada473e834c3d94d61cbb88"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/ganzhi-wuxing.ts",
+    "bytes": 5352,
+    "sha256": "da0c30faf24dde1900166e4a0e2f887aa6bd6b56c0d952bd8ad9a84fcc753b6f"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/data/ganzhi.json",
+    "bytes": 6952,
+    "sha256": "2f41220dcad66094e0dd3f874906cf6b878ebe5d0ccb8ee90baa9fb7502960b0"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/core/domain-error-base.ts",
+    "bytes": 1728,
+    "sha256": "c1693f9db7443cce462e9deed2c85e4904cba9e0bcea4f5223bfd0f204190e9b"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/climate-rules.json",
+    "bytes": 338370,
+    "sha256": "a96489554ef0d45830dfe9917e70612c8fdc5e9f12ad0a96a4bd56f7da4e1b59"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/climate-details.json",
+    "bytes": 89562,
+    "sha256": "c7bb95ba5d443a786e5a267ba0e3c30c3c37d481077bcf5cfd445e0a6ba1a5fb"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/climate-match.ts",
+    "bytes": 10112,
+    "sha256": "915406b5409228a8f279b1c81bbfb590710475bfd53faf86aa8cce79331acc5f"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/climate-decision.ts",
+    "bytes": 7228,
+    "sha256": "f2d3cf85dcddfe50d4423562bc34f27352880e778ce31d581358d8967cc69e41"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/climate-match-tables.json",
+    "bytes": 141,
+    "sha256": "876063e88e348be9fed630716431d5f642e7785fe6a59163f1f2e091f159ebd2"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/fortune-shensha.ts",
+    "bytes": 2755,
+    "sha256": "3b9c63b459a2f1e86fbd459589f43100705a12897571c791d1fe2e7fae6d35f3"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/fortune-shensha-tables.json",
+    "bytes": 649,
+    "sha256": "de5e99ef9d606229d71e6394de91aec9ddce60cfe05978bd03ed7d242f670a79"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/climate.ts",
+    "bytes": 7165,
+    "sha256": "d0b4283ca8ae6a67d70c92bc79107837eac2b984d4c04ce2236c6334a2e9b7b4"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/natal-facts.ts",
+    "bytes": 8910,
+    "sha256": "8f69c38cb1fc8a9efc226542cf2b0e666fc9452a2d855440d1d30486a193b9b7"
+  },
+  {
+    "repo": "Brhiza/mingyu",
+    "revision": "3b170e9b5c70bbb4727215c5718d69c523c75432",
+    "path": "src/systems/bazi/data/natal-facts-tables.json",
+    "bytes": 959,
+    "sha256": "f9873e8076eb59083d899f2925a85d0a7f9e2417fee1c26ccbd961344998287f"
+  }
+]

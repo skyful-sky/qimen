@@ -1,6 +1,6 @@
 {
-  "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:28:17.614186+00:00",
+  "stage": "Stage 2",
+  "updated_utc": "2026-12-23T23:32:02.530317+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -162,16 +162,24 @@
       "closed": 16,
       "report": "reports/stage1_track0_and_ceiling.md"
     },
-    "G2-A": "pending",
+    "G2-A": {
+      "status": "pending",
+      "predictions_fit": false
+    },
     "G2-B": "pending",
     "G2-C": "pending",
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [],
+  "active_hypotheses": [
+    "G2A-CHART",
+    "G2A-SRC",
+    "G2A-TEXT"
+  ],
   "next": [
-    "確認第 1 階段測試、推送和遠端版本",
-    "第 2 階段預登記各流派及實證比較"
+    "來源程式及條目核驗",
+    "鎖定規則與比較清單",
+    "發現區特徵、巢狀驗證與時外確認"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -187,7 +195,8 @@
   "organizer_pages_fetched": 30,
   "organizer_cross_source_match": 335,
   "pushed_gates": {
-    "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93"
+    "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93",
+    "G1": "9741b08fe9ce1d0984d89b7d5793df2d819990c6"
   },
   "discovery_sealed": true,
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655"

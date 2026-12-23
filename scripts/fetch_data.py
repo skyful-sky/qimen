@@ -39,6 +39,9 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         paths = list(pool.map(lambda s: obtain(ROOT, s, args.offline), rows))
     location_asset(ROOT, args.offline)
+    from qimen_lab.natal.sources import extra
+
+    extra(ROOT, args.offline)
     if args.contest:
         from qimen_lab.organizer import organizer_snapshot, check_posts
 
