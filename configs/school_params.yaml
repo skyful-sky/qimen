@@ -1,0 +1,11 @@
+calendar:
+  clock: standard
+  day_rollover: midnight
+  solar_terms: instant
+  boundary_minutes: 15
+ziwei:
+  leap_month: split_15
+qimen:
+  method: chaibu
+liuren:
+  month_general: zhongqi

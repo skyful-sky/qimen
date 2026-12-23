@@ -1,0 +1,30 @@
+{
+  "stage": "Stage 0",
+  "updated_utc": "2026-12-23T04:45:06Z",
+  "vault_sealed": true,
+  "vault_materialized": false,
+  "unseal_count": 0,
+  "gates": {
+    "G0": {
+      "status": "pending",
+      "pillars": null,
+      "iztro": null,
+      "renhuai": null,
+      "kinliuren": null,
+      "editions": null
+    },
+    "G1": "pending",
+    "G2-A": "pending",
+    "G2-B": "pending",
+    "G2-C": "pending",
+    "G3": "pending",
+    "G4": "pending"
+  },
+  "active_hypotheses": [],
+  "next": [
+    "確認上游版本與欄位",
+    "建立排盤及差分測試",
+    "核實官網與封存",
+    "驗收 G0"
+  ]
+}
