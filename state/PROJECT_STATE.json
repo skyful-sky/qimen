@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T05:04:12.543670+00:00",
+  "updated_utc": "2026-12-23T10:26:03.815803+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -35,17 +35,25 @@
   "active_hypotheses": [
     "G0-L1",
     "G0-L2",
-    "G0-Q1",
     "G0-M1",
+    "G0-Q1",
     "G0-V1"
   ],
   "next": [
-    "六壬及奇門差分",
-    "梅花",
-    "官網題源與封存"
+    "天紀重跑及六壬差分",
+    "奇門與梅花",
+    "官方逐題比對及封存"
   ],
-  "source_files_verified": 127,
+  "source_files_verified": 128,
   "exposed_editions": [
     1
-  ]
+  ],
+  "runtime": {
+    "platform": "Linux",
+    "python": "3.12.14",
+    "node": "24.22.3",
+    "cpu_quota": 2,
+    "base_commit": "ea509caca43b21b65613c9605e3309ac6aa35df1"
+  },
+  "organizer_pages_fetched": 30
 }

@@ -25,7 +25,7 @@ def formula_only(upstream, out):
 
 def run(path):
     proc = subprocess.run(["node", "--conditions=react-server", "--import", "tsx", str(path)],
-                          cwd=ROOT, capture_output=True, encoding="utf8", timeout=90)
+                          cwd=ROOT, capture_output=True, encoding="utf8", timeout=1200)
     if proc.returncode:
         print(path.name, proc.stderr[:420])
     return path.name, proc.returncode
