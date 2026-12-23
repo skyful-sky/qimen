@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:06:30.222054+00:00",
+  "updated_utc": "2026-12-23T23:08:17.269563+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -115,6 +115,13 @@
         "football": 0.011740643593052127,
         "quake": 0.0,
         "fomc": 0.12155180552118947
+      },
+      "permutations": {
+        "ymd": 1000,
+        "three": 1000,
+        "four": 1000,
+        "ziwei": 1000,
+        "kickoff": 1000
       }
     },
     "G2-A": "pending",
@@ -125,15 +132,12 @@
   },
   "active_hypotheses": [
     "G1-M",
-    "G1-N",
-    "G1-PC",
-    "G1-PF",
-    "G1-PW"
+    "G1-N"
   ],
   "next": [
-    "實施五項同盤與時刻群聚檢驗",
-    "匿名選項詞組與結構盲解析",
-    "完成歷史報價查詢及分割"
+    "盲解析器的欄位驗證與零樣本組合",
+    "歷史合約報價與時間分割",
+    "綜合稽核 G1"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

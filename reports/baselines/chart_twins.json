@@ -1,0 +1,147 @@
+{
+  "ymd": {
+    "n": 50611,
+    "unique": 1820,
+    "repeated_groups": 1820,
+    "mixed_groups": 1814,
+    "pairs": 735794,
+    "people_in_twins": 50611,
+    "agreement": 0.6655843891089082,
+    "oracle_accuracy": 0.7875165477860544,
+    "statistic": -7.176631217831047e-05,
+    "control": {
+      "matched_pairs": 735794,
+      "reference": 0.6663166027194787,
+      "observed": 0.6655843891089082,
+      "difference": -0.0007322136105705201
+    },
+    "strata": 9731,
+    "movable": 46758,
+    "permutations": 1000,
+    "raw_p": 0.8621378621378621,
+    "null_mean": 0.0001231231770548857,
+    "null_sd": 0.00017399882733835171,
+    "null_95": [
+      -0.00022372904815252124,
+      0.0004586493441238495
+    ],
+    "holm": 1.0,
+    "bh": 0.8621378621378621
+  },
+  "three": {
+    "n": 50611,
+    "unique": 1820,
+    "repeated_groups": 1820,
+    "mixed_groups": 1814,
+    "pairs": 735794,
+    "people_in_twins": 50611,
+    "agreement": 0.6655843891089082,
+    "oracle_accuracy": 0.7875165477860544,
+    "statistic": -7.176631217831047e-05,
+    "control": {
+      "matched_pairs": 735794,
+      "reference": 0.6663166027194787,
+      "observed": 0.6655843891089082,
+      "difference": -0.0007322136105705201
+    },
+    "strata": 9731,
+    "movable": 46758,
+    "permutations": 1000,
+    "raw_p": 0.8621378621378621,
+    "null_mean": 0.0001231231770548857,
+    "null_sd": 0.00017399882733835171,
+    "null_95": [
+      -0.00022372904815252124,
+      0.0004586493441238495
+    ],
+    "holm": 1.0,
+    "bh": 0.8621378621378621
+  },
+  "four": {
+    "n": 5733,
+    "unique": 5618,
+    "repeated_groups": 113,
+    "mixed_groups": 50,
+    "pairs": 117,
+    "people_in_twins": 228,
+    "agreement": 0.5641025641025641,
+    "oracle_accuracy": 0.7807017543859649,
+    "statistic": -0.010046711894466544,
+    "control": {
+      "matched_pairs": 117,
+      "reference": 0.5602436405498127,
+      "observed": 0.5641025641025641,
+      "difference": 0.0038589235527514143
+    },
+    "strata": 596,
+    "movable": 5701,
+    "permutations": 1000,
+    "raw_p": 0.6563436563436563,
+    "null_mean": -0.002999837714102875,
+    "null_sd": 0.018650090624208283,
+    "null_95": [
+      -0.040509636634518904,
+      0.03299776077295714
+    ],
+    "holm": 1.0,
+    "bh": 0.8621378621378621
+  },
+  "ziwei": {
+    "n": 5733,
+    "unique": 5584,
+    "repeated_groups": 147,
+    "mixed_groups": 65,
+    "pairs": 151,
+    "people_in_twins": 296,
+    "agreement": 0.5629139072847682,
+    "oracle_accuracy": 0.7804054054054054,
+    "statistic": -0.007093582977680679,
+    "control": {
+      "matched_pairs": 148,
+      "reference": 0.5599191412718751,
+      "observed": 0.5675675675675675,
+      "difference": 0.007648426295692401
+    },
+    "strata": 596,
+    "movable": 5701,
+    "permutations": 1000,
+    "raw_p": 0.6323676323676324,
+    "null_mean": -0.0019702449494922113,
+    "null_sd": 0.01642486892473282,
+    "null_95": [
+      -0.033443159574632855,
+      0.028880954208288255
+    ],
+    "holm": 1.0,
+    "bh": 0.8621378621378621
+  },
+  "kickoff": {
+    "n": 10459,
+    "unique": 300,
+    "repeated_groups": 298,
+    "mixed_groups": 290,
+    "pairs": 324670,
+    "people_in_twins": 10457,
+    "agreement": 0.5091477500231004,
+    "oracle_accuracy": 0.5858276752414651,
+    "statistic": 9.360345591471061e-05,
+    "control": {
+      "matched_pairs": 141181,
+      "reference": 0.5093698788970688,
+      "observed": 0.5090061693853989,
+      "difference": -0.000363709511669863
+    },
+    "strata": 275,
+    "movable": 10438,
+    "permutations": 1000,
+    "raw_p": 0.4875124875124875,
+    "null_mean": 0.00010066982962077497,
+    "null_sd": 0.0003958216497423847,
+    "null_95": [
+      -0.000601276507789036,
+      0.0009445857453483994
+    ],
+    "holm": 1.0,
+    "bh": 0.8621378621378621
+  }
+}
