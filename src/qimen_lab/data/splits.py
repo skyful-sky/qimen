@@ -15,7 +15,7 @@ from . import natal, dynamic, fomc
 
 PLAN = json.loads((ROOT / "configs/validation_plan.json").read_bytes())
 SPEC = PLAN["split"]
-NATAL = ("wikidata", "cura", "east_asian", "annual")
+NATAL = ("wikidata", "cura", "east_asian", "annual", "occupation")
 DYNAMIC = ("football", "market", "quake", "fomc")
 NAMES = NATAL + DYNAMIC
 RESTRICT = ROOT / "data/restricted"
@@ -23,6 +23,10 @@ SEALED = ROOT / "data/confirmation"
 
 
 def get_source(name):
+    if name == "occupation":
+        from .occupations import clean
+
+        return clean()
     if name in NATAL:
         return getattr(natal, name)()
     if name in ("football", "quake"):
@@ -185,7 +189,7 @@ def build(name):
         "dataset": name,
         "cleaning": audit,
         "parts": {},
-        "unit": "risk_year" if name == "annual" else SPEC["unit"][name],
+        "unit": "risk_year" if name == "annual" else SPEC["unit"].get(name, "year"),
     }
     blobs = []
     for k, part, p in zip(("discovery", "oot", "confirmation"), df, files):

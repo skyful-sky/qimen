@@ -22,6 +22,19 @@ def run(name):
     output["p0"] = p
     if name == "quake":
         output["ts"] = d.ts
+    if name == "occupation":
+        from qimen_lab.research.baseline import occupation_forward, categorical_metrics
+        from qimen_lab.data.occupations import LABELS
+        import numpy as np
+
+        mat = occupation_forward(d, True)
+        ix = d.fold.to_numpy() >= 0
+        res["T0-Role"] = categorical_metrics(d.role.to_numpy()[ix], mat[ix])
+        res["T0-Role-Rand"] = categorical_metrics(
+            d.role.to_numpy()[ix], np.full_like(mat[ix], 0.1)
+        )
+        for j, label in enumerate(LABELS):
+            output[f"role_{label}"] = mat[:, j]
     store(path, encode(output))
     report = ROOT / "reports/baselines" / f"{name}.json"
     store(

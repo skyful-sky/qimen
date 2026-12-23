@@ -61,7 +61,7 @@ class Population:
         )
 
     @classmethod
-    def train(cls, x, z, y):
+    def train(cls, x, z, y, *, categorical=False):
         if len(np.unique(y)) < 2 or np.ptp(x[:, 0]) == 0:
             return None
         scaler = StandardScaler().fit(x)
@@ -79,6 +79,8 @@ class Population:
         X = obj.transform(x, z)
         w = np.exp2((x[:, 0] - x[:, 0].max()) / 10)
         obj.fit.fit(X, y, sample_weight=w)
+        if categorical:
+            return obj
         recent = x[:, 0] >= x[:, 0].max() - 2
         p = obj.fit.predict_proba(X[recent])[:, 1].mean()
         target = (y[recent].sum() + 100 * p) / (recent.sum() + 100)
@@ -119,7 +121,9 @@ def finance_fit_predict(train, test):
 
 def forecasts(name, d):
     """對每列建立嚴格在前的偏移量，初訓冷啟動只用既往先驗。"""
-    if name in NATAL:
+    if name == "occupation":
+        p = occupation_forward(d, False)
+    elif name in NATAL:
         p = birth_forward(d)
     elif name == "football":
         p = prob(d.closing)
@@ -153,3 +157,50 @@ def compare(name, d, p):
         res["T0-Geo"] = metrics(y[ok], p[ok], p[ok])
     res["folds"] = {str(k): metrics(y[ix], p[ix]) for k, (_, ix) in enumerate(folds(d))}
     return res
+
+
+def categories(model, x, z, n, k=10):
+    """多項模型未見的職稱仍保留有限機率。Jeffreys 平滑只取決於訓練筆數。"""
+    raw = model.fit.predict_proba(model.transform(x, z))
+    acc = np.full((len(x), k), 0.5)
+    acc[:, model.fit.classes_.astype(int)] += n * raw
+    return acc / acc.sum(axis=1, keepdims=True)
+
+
+def occupation_forward(d, categorical):
+    x, z = ordinary(d)
+    y = d.role.to_numpy() if categorical else d.y.to_numpy()
+    result = np.full((len(d), 10), 0.1) if categorical else np.full(len(d), 0.5)
+    initial = np.flatnonzero(d.fold.to_numpy() < 0)
+    # 初訓列偏移量來自較早世代的三個內窗。最早的冷啟動列維持無資訊先驗。
+    windows = [
+        (initial[a], initial[b]) for a, b in folds(d.iloc[initial], inner=True)
+    ] + list(folds(d))
+    for train, test in windows:
+        model = Population.train(x[train], z[train], y[train], categorical=categorical)
+        if model:
+            result[test] = (
+                categories(model, x[test], z[test], len(train))
+                if categorical
+                else model.predict(x[test], z[test])
+            )
+    return result
+
+
+def categorical_metrics(y, p):
+    y = np.asarray(y, dtype=int)
+    if (p <= 0).any() or not np.allclose(p.sum(axis=1), 1):
+        raise ValueError("多類機率不正規")
+    from .statistics import reliability
+
+    win = p.argmax(axis=1)
+    correct = win == y
+    table = reliability(correct, p.max(axis=1))
+    return dict(
+        n=len(p),
+        logloss=float(-np.log(p[np.arange(len(y)), y]).mean()),
+        brier=float(((np.eye(p.shape[1])[y] - p) ** 2).sum(axis=1).mean()),
+        top1=float(correct.mean()),
+        top1_ece=sum(t["n"] * abs(t["pred"] - t["obs"]) for t in table) / len(y),
+        class_counts=np.bincount(y, minlength=p.shape[1]).tolist(),
+    )

@@ -139,3 +139,25 @@ def test_real_pair_and_market_invariants():
     assert (f.closing.gt(0) & (f.closing + f.closing_draw).lt(1)).all()
     assert (f.home_goals.gt(f.away_goals) == f.y).all()
     assert (f.home != f.away).all()
+
+
+def test_occupation_sampling_and_ambiguous_documents():
+    from qimen_lab.data.occupations import DOMAIN, PLAN, grid, query
+
+    assert len(PLAN["domains"]) == 10 and len(DOMAIN) == sum(
+        map(len, PLAN["domains"].values())
+    )
+    for y in (1920, 1956, 1980):
+        dates = grid(y)
+        assert len(dates) == 12 and date(y, 1, 1) not in dates
+        raw = query(sorted(dates))
+        assert "wdt:P106" in raw and "?bp=11" in raw and "wd:Q1985727" in raw
+        assert all(
+            token not in raw for token in ("?name", "?label", "?text", "?description")
+        )
+
+
+def test_source_retrieval_with_no_consensus():
+    meta = json.loads(Path("reports/baselines/metaculus.json").read_bytes())
+    assert meta["public_history"] <= meta["time_complete"] <= meta["requested"]
+    assert meta["decisive"] <= meta["time_complete"]

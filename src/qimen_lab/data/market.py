@@ -176,5 +176,80 @@ def collect():
     print("完成", len(rows), good)
 
 
+def snapshot():
+    """只讀匿名索引與報價。按時間窗計算內容摘要，不封存題目文字或任何使用者名稱。"""
+    from .common import archive, stable_bytes
+    from collections import defaultdict
+
+    rows = []
+    raw = 0
+    seen = set()
+    locks = {}
+    anchors = defaultdict(set)
+    for day in windows():
+        path = CACHE / "index" / f"{day.date()}.gz"
+        data = json.loads(gzip.decompress(path.read_bytes()))
+        raw += data["n"]
+        verify = []
+        for row in data["rows"]:
+            mid = row["id"]
+            if mid in seen:
+                raise ValueError("合約重複")
+            seen.add(mid)
+            anchors[row["parent"]].add(row["anchor"])
+            p = CACHE / "prices" / str(mid // 10000) / f"{mid}.json"
+            anchor, q = json.loads(p.read_bytes())
+            if anchor != row["anchor"]:
+                raise ValueError("報價鎖定時刻不符")
+            verify.append([mid, anchor, q])
+            if q is None:
+                continue
+            stamp, bucket, v = q
+            if not (
+                row["opened"] <= stamp
+                and 0 <= bucket
+                and stamp + bucket <= anchor < row["settled"]
+                and 0 <= anchor - stamp <= 86400 * MKT["max_quote_age_days"]
+                and 0 <= v <= 1
+            ):
+                raise ValueError("價格觀察跨過預測時間")
+            rows.append(
+                dict(
+                    uid=anonymize("contract", mid),
+                    parent=row["parent"],
+                    created=row["created"],
+                    opened=row["opened"],
+                    ts=anchor,
+                    scheduled=row["scheduled"],
+                    settled=row["settled"],
+                    quote_time=stamp,
+                    resolution=bucket,
+                    quote=v,
+                    y=row["y"],
+                )
+            )
+        locks[str(day.date())] = stable_bytes([data, verify])
+    archive("market", locks)
+    filtered = [r for r in rows if len(anchors[r["parent"]]) == 1]
+    counts = dict(
+        windows=len(locks),
+        raw=raw,
+        candidates=len(seen),
+        without_prior=len(seen) - len(rows),
+        multi_date_parent_rows=len(rows) - len(filtered),
+        valid=len(filtered),
+        event_groups=len(set(r["parent"] for r in filtered)),
+    )
+    return filtered, counts
+
+
+def clean():
+    import pandas as pd
+
+    rows, audit = snapshot()
+    return pd.DataFrame(rows), audit
+
+
 if __name__ == "__main__":
     collect()
+    print(snapshot()[1])
