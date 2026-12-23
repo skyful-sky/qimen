@@ -1,0 +1,23 @@
+{
+  "metrics": {
+    "baziqa": {
+      "matched": 117,
+      "total": 117
+    },
+    "tyme": {
+      "matched": 117,
+      "total": 117
+    },
+    "fate": {
+      "matched": 69,
+      "total": 69
+    },
+    "stated": {
+      "matched": 3,
+      "total": 3
+    }
+  },
+  "full_baziqa": 116,
+  "partial_baziqa": 1,
+  "differences": []
+}
