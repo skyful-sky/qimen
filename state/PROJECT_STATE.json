@@ -1,6 +1,6 @@
 {
   "stage": "Stage 0",
-  "updated_utc": "2026-12-23T10:33:09.851683+00:00",
+  "updated_utc": "2026-12-23T10:39:00.939962+00:00",
   "vault_sealed": true,
   "vault_materialized": false,
   "unseal_count": 0,
@@ -61,7 +61,8 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G0-V1"
+    "G0-V1",
+    "G0-V2"
   ],
   "next": [
     "官網答案來源及人類基線核實",
@@ -79,5 +80,6 @@
     "cpu_quota": 2,
     "base_commit": "ea509caca43b21b65613c9605e3309ac6aa35df1"
   },
-  "organizer_pages_fetched": 30
+  "organizer_pages_fetched": 30,
+  "organizer_cross_source_match": 335
 }
