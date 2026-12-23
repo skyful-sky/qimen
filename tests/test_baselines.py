@@ -81,3 +81,17 @@ def test_balanced_probability_ties_on_skewed_public_sample():
     d = pd.read_parquet(OPEN / "annual.parquet")
     y = d.y.to_numpy()
     assert metrics(y, np.full(len(d), 0.5))["accuracy"] == 0.5
+
+
+def test_occupation_predictions_use_only_public_demography():
+    d = pd.read_parquet(OPEN / "occupation.parquet")
+    fields, _ = ordinary(d)
+    same, _ = ordinary(d.drop(columns=["role", "y", "fold", "uid"]))
+    assert np.array_equal(fields, same)
+    assert d.date.mod(10000).ne(101).all()
+    assert d.role.eq(0).eq(d.y).all()
+    o = pd.read_parquet(OPEN / "offsets/occupation.parquet")
+    assert d.uid.equals(o.uid)
+    probs = o.filter(regex="^role_").to_numpy()
+    assert probs.shape == (len(d), 10)
+    assert (probs > 0).all() and np.allclose(probs.sum(axis=1), 1)

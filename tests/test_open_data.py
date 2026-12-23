@@ -85,6 +85,8 @@ def test_discovery_time_partition():
 
     for name in (
         "wikidata",
+        "annual",
+        "occupation",
         "football",
         "quake",
         "east_asian",

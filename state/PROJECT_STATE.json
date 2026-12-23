@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:17:17.079208+00:00",
+  "updated_utc": "2026-12-23T23:19:56.293055+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -111,6 +111,11 @@
           "confirmation": 14721,
           "discovery": 67013,
           "oot": 12004
+        },
+        "occupation": {
+          "confirmation": 4891,
+          "discovery": 24744,
+          "oot": 4618
         }
       },
       "ece": {
@@ -120,7 +125,8 @@
         "football": 0.011740643593052127,
         "quake": 0.0,
         "fomc": 0.12155180552118947,
-        "annual": 0.000413845155456144
+        "annual": 0.000413845155456144,
+        "occupation": 0.015618587540536454
       },
       "permutations": {
         "ymd": 1000,
@@ -151,14 +157,12 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G1-M",
-    "G1-O",
-    "G1-O-CAT"
+    "G1-M"
   ],
   "next": [
-    "逐年風險集",
-    "歷史合約查價及分割",
-    "第一階段綜合報告"
+    "收齊歷史合約報價",
+    "獨立複核資料切分、保管及統計指標",
+    "第一階段驗收報告"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

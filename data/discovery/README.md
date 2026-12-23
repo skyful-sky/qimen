@@ -16,3 +16,7 @@
 |lag、momentum、volatility|上個交易日報酬及前二十日均值與標準差|決議日開盤前|
 
 資料來源包括 [Wikidata](https://query.wikidata.org/)、[CURA](http://cura.free.fr/gauq/17archg.html)、[東亞公開人物](https://huggingface.co/datasets/shunshi-ai/east-asian-celebrity-bazi)、[英格蘭賽事與市場平均](https://www.football-data.co.uk/englandm.php)、[近期球場](https://github.com/f-a24/england-football-map)、[歷史球場](https://github.com/joepavitt/footballmap)、[USGS](https://earthquake.usgs.gov/fdsnws/event/1/)、[Fed](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)、[FRED](https://fred.stlouisfed.org/series/SP500) 及 [Polymarket](https://docs.polymarket.com/)。各 URL 及下載雜湊見 configs 同名檔。WDQS 清單對去識別、排序後的內容計算雜湊。即時更新的服務若無法重現舊快照，流程會停止並報告差異，不能以新值替換舊實驗。
+
+補充年度檔的 event_year 是觀察年，age 是當年元旦足歲。職稱檔的 role 是依 [職稱清單](../../configs/occupation_plan.json) 順序從 0 到 9 的類別。它與 y 都是結果欄。offsets 目錄只保存發現區以既往資料估算的普通機率，p0 為二元基準，role_ 前綴為多項機率。職稱初訓窗的冷啟動列維持均勻，外窗才計驗證損失。
+
+Polymarket 的 ts 是預定截止前 24 小時，created、opened、scheduled、settled 為建立、可下單、預定截止與實際結算的 UTC 秒。quote_time 和 resolution 為報價桶起點與跨度，quote 是在 ts 之前已可讀的價格。settled 只用於確認訓練資料當時已可取得結果。parent 只限母事件群組。市場沒有可核實的單一現場座標。
