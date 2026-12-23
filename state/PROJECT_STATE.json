@@ -1,6 +1,6 @@
 {
   "stage": "Stage 1",
-  "updated_utc": "2026-12-23T23:19:56.293055+00:00",
+  "updated_utc": "2026-12-23T23:20:30.119562+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -157,7 +157,9 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G1-M"
+    "G1-BL",
+    "G1-M",
+    "G1-U"
   ],
   "next": [
     "收齊歷史合約報價",
