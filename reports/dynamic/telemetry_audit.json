@@ -1,0 +1,1 @@
+{"cells":73,"distance_km_quantiles":[0.38274836743461055,8.198677578599764,13.003238289847435,15.242602681162627],"grounds":106,"hours":60672,"periods":106912,"sources":{"fomc":{"matched":{"kp":57},"n":57},"football":{"matched":{"kp":11020,"weather":11020},"n":12724},"market":{"matched":{},"n":7695},"quake":{"matched":{"kp":25576},"n":25576}}}

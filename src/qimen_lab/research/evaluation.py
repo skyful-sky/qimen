@@ -142,6 +142,10 @@ def evaluate(task, selected, pred, units, trees, *, progress=False):
         residual, trees, task.ordinary[selected], task.sky[selected], perms
     )
     report["models"]["R3-sky"] = comparison(labels, pred["R3-sky"], base, blocks, astro)
+    if "telemetry" in task.extras:
+        from ..dynamic.negative import audit
+
+        audit(task, selected, pred, report, groups, perms)
     del perms
     source = task.designs["standard"]
     freq = np.bincount(source.rows[selected], minlength=len(source.x))

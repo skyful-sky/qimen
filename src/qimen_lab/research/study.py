@@ -194,7 +194,7 @@ def train(task, tr):
     fits["R2-KO"] = {"tag": best, **concise(mo)}
     tree = tree_fit(task.ordinary[tr], task.sky[tr], y, p)
     center, beta = single_terms(task.designs["standard"], tr, y, p)
-    return {
+    model = {
         "choice": best,
         "inner": inner,
         "sparse": fits,
@@ -204,6 +204,17 @@ def train(task, tr):
         "n": len(tr),
         "last_block": int(d.block.max()),
     }
+
+    if task.extras.get("telemetry"):
+        from ..dynamic.telemetry import train_isolated
+
+        base = task.designs["standard"].predict(
+            dense(fits["R2-standard"], len(task.book.rules)), tr, p
+        )
+        model["telemetry"] = train_isolated(
+            task.extras["telemetry"], tr, y, {"T0": p, "R2-standard": base}
+        )
+    return model
 
 
 def predict(task, frozen, te, *, unit=False):
@@ -216,6 +227,14 @@ def predict(task, frozen, te, *, unit=False):
         model = dense(spec, len(task.book.rules))
         pred[key] = v.predict(model, te, p0)
     pred["R3-sky"] = tree_predict(frozen["tree"], task.ordinary[te], task.sky[te], p0)
+    if frozen.get("telemetry"):
+        from ..dynamic.telemetry import isolated_predictions
+
+        pred.update(
+            isolated_predictions(
+                task.extras["telemetry"], frozen["telemetry"], te, pred
+            )
+        )
     delta = None
     if unit:
         source = task.designs["standard"]

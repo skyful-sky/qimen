@@ -1,0 +1,2414 @@
+{
+  "kp": {
+    "url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
+    "utc_start": 630892800,
+    "end": "2026-07-31",
+    "periods": 106912,
+    "sha256": "9b2915f70e6ea4f6cc4c170a3410ed72912c16e6f5052785c5b4304db57ef994",
+    "table_sha256": "5842a9f3c8a4a8766452215f83ba49632a5b18210d162d2a5b211297c2b246f4"
+  },
+  "weather": {
+    "requests": {
+      "grid_0.json": {
+        "params": {
+          "latitude": "50.3873,50.4764,50.7308,50.7353,50.7963,50.8618,50.9058,50.9503,51.0997,51.2484,51.3842,51.3983",
+          "longitude": "-4.1503,-3.52382,-3.5211,-1.8383,-1.064,-0.0833,-1.391,-2.67383,-0.1947,-0.754869,0.5608,-0.0856",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "519031a0843c5b5b5cf3e9fcb8ed9b67404f74ce68d128dec0a3564011bafeba"
+      },
+      "grid_12.json": {
+        "params": {
+          "latitude": "51.4002,51.4051,51.4226,51.4228,51.44,51.4726,51.475,51.4817,51.486,51.4862,51.4864,51.4882",
+          "longitude": "0.0147,-0.281984,-0.9825,-0.2044,-2.6204,-3.2033,-0.2217,-0.1911,-0.0511,-2.5831,0.0364,-0.302621",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "978fbd58abfbdc79d02fd4a4c594c445f9dae1d3ec15e6fd4063e680bfe42c1b"
+      },
+      "grid_24.json": {
+        "params": {
+          "latitude": "51.4908,51.509,51.5386,51.5478,51.5491,51.555,51.5588,51.5644,51.5883,51.6026,51.6048,51.6304",
+          "longitude": "-0.2887,-0.2323,-0.0166,0.159739,0.701572,-0.1083,-0.0136,-1.7706,-2.9878,-0.2918,-0.0664,-0.8006",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "87d05bfcd6954f9db0cdc9a236c2cb0082803b7e2dc86e00a8a9f8596b4874df"
+      },
+      "grid_36.json": {
+        "params": {
+          "latitude": "51.6422,51.6499,51.7166,51.8844,51.9022,51.9061,51.923,52.0087,52.055,52.2158,52.2353,52.4481",
+          "longitude": "-3.9351,-0.4013,-1.2075,-0.4318,-0.2021,-2.0603,0.897,-0.7297,1.1453,0.1538,-0.9333,-1.4956",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "0902ba93c0c9cab02422bf678b82e5d6daa9639cf987a46bf6ddda4ca1591cda"
+      },
+      "grid_48.json": {
+        "params": {
+          "latitude": "52.4758,52.5091,52.5092,52.5642,52.5655,52.5903,52.6204,52.622,52.6886,52.8083,52.9148,52.94",
+          "longitude": "-1.8683,-1.964,-1.8848,-0.2434,-1.9909,-2.1301,-1.1422,1.3092,-2.7493,-1.627,-1.4474,-1.1328",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "7ac3aef7f5c9eaf3cd5d0a688cb77b58397b8fe44f87378a28da1e9ccc305b63"
+      },
+      "grid_60.json": {
+        "params": {
+          "latitude": "52.9483,52.9884,53.0497,53.0645,53.0875,53.1499,53.2185,53.2427,53.2536,53.3701,53.3736,53.4058",
+          "longitude": "-1.135,-2.1751,-2.1925,-3.0009,-2.4358,-1.1994,-0.5427,-2.127,-1.4258,-1.4709,-3.0325,-2.1633",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "e76c49c9f8c4f5aca3458b0ce479bdd0587256a1ea0dc7fc1f373a8fcc11b5c7"
+      },
+      "grid_72.json": {
+        "params": {
+          "latitude": "53.4109,53.4251,53.4279,53.4308,53.4387,53.4631,53.48,53.5017,53.5136,53.5478,53.5526,53.5553",
+          "longitude": "-1.5001,-3.0028,-1.362,-2.9608,-2.96619,-2.2913,-2.1892,-1.133,-2.2767,-2.6556,-1.4665,-2.1286",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "cfc5765d2064f187124cb751627d431179e277c504d004e8db290fe424e56a15"
+      },
+      "grid_84.json": {
+        "params": {
+          "latitude": "53.5703,53.5787,53.5867,53.6208,53.6543,53.7285,53.7461,53.7653,53.7727,53.7778,53.789,53.8047",
+          "longitude": "-0.0464,-2.535,-0.695244,-2.18,-1.7679,-2.489,-0.3678,-2.3708,-2.6883,-1.5722,-2.2302,-3.048",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "07ac8ab7d97c71a6b9ad229a1749c32c51f01bbe8bb711a24d65d943e33a7a22"
+      },
+      "grid_96.json": {
+        "params": {
+          "latitude": "53.8066,53.9165,53.9695,53.9847,54.0675,54.5783,54.6891,54.8955,54.9144,54.9756",
+          "longitude": "-1.7592,-3.0247,-1.08833,-1.0528,-2.84707,-1.2169,-1.21274,-2.91365,-1.3883,-1.6217",
+          "cell_selection": "land",
+          "elevation": "nan,nan,nan,nan,nan,nan,nan,nan,nan,nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2019-07-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "ff2c6b91adea6a42938c4fb0efd31e046a7e87223ba1718c5041c5885f76ca2b"
+      },
+      "era5_000.json": {
+        "params": {
+          "latitude": "50.3873",
+          "longitude": "-4.1503",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "4155c0519209ebcd5a1cd255bff2292142cc6ba350d50e911e5419087ba1f181"
+      },
+      "era5_001.json": {
+        "params": {
+          "latitude": "50.4764",
+          "longitude": "-3.52382",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "f68f18c92420a9b89b82972207551ce4effcdba902108306174e75455e37d609"
+      },
+      "era5_002.json": {
+        "params": {
+          "latitude": "50.7308",
+          "longitude": "-3.5211",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "472973a4f1a33c6979a5609d3fae4f7f1bad935c4acc2634e500807439d51ee8"
+      },
+      "era5_003.json": {
+        "params": {
+          "latitude": "50.7353",
+          "longitude": "-1.8383",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "9e4e90236fe7dc3c16afe05d4c9099d7f4d123846be17c5a0424c19d10586d92"
+      },
+      "era5_004.json": {
+        "params": {
+          "latitude": "50.7963",
+          "longitude": "-1.064",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "175cb165fadfaf4c411f5aa55aa36a519bd0d0dcfad4cf31ac3975fe8d5a1384"
+      },
+      "era5_005.json": {
+        "params": {
+          "latitude": "50.8618",
+          "longitude": "-0.0833",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "5abb437f1c024abc12fa005a862062a9a43f1beea6921548909a4c40429fd165"
+      },
+      "era5_006.json": {
+        "params": {
+          "latitude": "50.9503",
+          "longitude": "-2.67383",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "cc890c40951e64153b59543d542bbc58c01c0caa9dfffbb448c936ccd6157379"
+      },
+      "era5_007.json": {
+        "params": {
+          "latitude": "50.9058",
+          "longitude": "-1.391",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "ac0015a0909ebe9470a7fce48b0b716552019d4dd8351c7a00d652354570181d"
+      },
+      "era5_008.json": {
+        "params": {
+          "latitude": "51.0997",
+          "longitude": "-0.1947",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "fa616b2499dc9530cce33fddb2ab7eac90750c51eec34fcb8d1397dc5b4a3d99"
+      },
+      "era5_009.json": {
+        "params": {
+          "latitude": "51.2484",
+          "longitude": "-0.754869",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "cef6172baa24ab0c14e9492a9660a81ab4b8d97ee726264a10d9ade8697d0e94"
+      },
+      "era5_010.json": {
+        "params": {
+          "latitude": "51.4726",
+          "longitude": "-3.2033",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "81869098ed9f6b5497e63ddf68aebce1ca366506737daef75e5f5d5ac8d9e910"
+      },
+      "era5_011.json": {
+        "params": {
+          "latitude": "51.5883",
+          "longitude": "-2.9878",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "71caeb537791f8ac84a818348f2a920b9b2b231d5d80aea86ea8f68441fd8533"
+      },
+      "era5_012.json": {
+        "params": {
+          "latitude": "51.44",
+          "longitude": "-2.6204",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "2786b3fe870c96180a9de2e8d88da94bdde331508732922b866ea19a87153765"
+      },
+      "era5_013.json": {
+        "params": {
+          "latitude": "51.5644",
+          "longitude": "-1.7706",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "e3f24ba05f4ec0c2801bed15fd1f3aa2d58b219a7cbc808604a714ed22eee651"
+      },
+      "era5_014.json": {
+        "params": {
+          "latitude": "51.4226",
+          "longitude": "-0.9825",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "7867d9ed9fe5dfe993b9fd466ce767056d087f9a3f283bf17bbaae3e24ab61b2"
+      },
+      "era5_015.json": {
+        "params": {
+          "latitude": "51.4051",
+          "longitude": "-0.281984",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "3835823fe4f9a2318723cd178270ac98d7e7e3cdd7c2e619f30fd2736f317018"
+      },
+      "era5_016.json": {
+        "params": {
+          "latitude": "51.3983",
+          "longitude": "-0.0856",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "a08a76547328b55fc825965967e468981880624c7d388005c72a4c0f91b4bd90"
+      },
+      "era5_017.json": {
+        "params": {
+          "latitude": "51.5478",
+          "longitude": "0.159739",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "f53c11a772a3ba21114ec367d2d480e13f26fca37a7e711609bb807866d4f725"
+      },
+      "era5_018.json": {
+        "params": {
+          "latitude": "51.3842",
+          "longitude": "0.5608",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "de90b39909869fa194446c7c8b1d8880c2c965541a51f80ea4474036a674e3e7"
+      },
+      "era5_019.json": {
+        "params": {
+          "latitude": "51.5491",
+          "longitude": "0.701572",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "7d22b2f1eb4985bd8e1855fe143c848ba862d9b79d01cb4cb43f2cddfa388e4b"
+      },
+      "era5_020.json": {
+        "params": {
+          "latitude": "51.6422",
+          "longitude": "-3.9351",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "f35f160830cea753329e5ac43353f7b8c76f531fcd44a41a18598d79205253b8"
+      },
+      "era5_021.json": {
+        "params": {
+          "latitude": "51.7166",
+          "longitude": "-1.2075",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "3784af09e3c4cfb0833278bbb873e1461f97ae8b4205c2d988264f7d0587a360"
+      },
+      "era5_022.json": {
+        "params": {
+          "latitude": "51.6304",
+          "longitude": "-0.8006",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "3e313f9d3a03058ed477be3dbd84eef36a9ba74f055bfdac17295dc94bf96a01"
+      },
+      "era5_023.json": {
+        "params": {
+          "latitude": "51.6499",
+          "longitude": "-0.4013",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "78dde0cf1c5ed0a0cb0471cb49f498e1ec5d754dbe56525b62694a50d3651839"
+      },
+      "era5_024.json": {
+        "params": {
+          "latitude": "51.9061",
+          "longitude": "-2.0603",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "cb1c9827dfeff9add3da4fe9e659d5b3ab0aafe96f15db104d878943c52ca7f0"
+      },
+      "era5_025.json": {
+        "params": {
+          "latitude": "52.0087",
+          "longitude": "-0.7297",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "78376abc9aff6966f66c273e1525a9de89f2b95da00ed8f1a87c1799b58b168d"
+      },
+      "era5_026.json": {
+        "params": {
+          "latitude": "51.8844",
+          "longitude": "-0.4318",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "557a0ba08ac86470f968eb0a09429fa2f9d07cfb7cde383ab4a46ed02ded2d7e"
+      },
+      "era5_027.json": {
+        "params": {
+          "latitude": "51.9022",
+          "longitude": "-0.2021",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "114cf25f238266e3310ec615bab2350fe761046b4205a66e82c731baecbcc767"
+      },
+      "era5_028.json": {
+        "params": {
+          "latitude": "51.923",
+          "longitude": "0.897",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "53887adf9b41ec0bb92c54801898952dbc485e7236d4c9aa77b97a9510321228"
+      },
+      "era5_029.json": {
+        "params": {
+          "latitude": "52.055",
+          "longitude": "1.1453",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "759ce9409c3e40f239f79477d425a6a487a910f9525c12c86911eeeeee98464d"
+      },
+      "era5_030.json": {
+        "params": {
+          "latitude": "52.2353",
+          "longitude": "-0.9333",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "df1ddc3fab6338f601e4d310a2dd646070b972280a01ffbf9a07e6b21ef6724a"
+      },
+      "era5_031.json": {
+        "params": {
+          "latitude": "52.2158",
+          "longitude": "0.1538",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "30f4a7a25d1aa8b4bd68223910fc08baaa291879d1a731a2b83d44d694d7020e"
+      },
+      "era5_032.json": {
+        "params": {
+          "latitude": "52.5903",
+          "longitude": "-2.1301",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "f492ad7e57fbdf3bd758e0276cca6d384f4631b85cdaf63033d75de5891987f2"
+      },
+      "era5_033.json": {
+        "params": {
+          "latitude": "52.5091",
+          "longitude": "-1.964",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "4795bda6b373e186a9788c9c53e8db6028132f100a025981ea9dd3712e740deb"
+      },
+      "era5_034.json": {
+        "params": {
+          "latitude": "52.4758",
+          "longitude": "-1.8683",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "1de439be2d6128e8f33d4410e3e0f04502c59175ed0a2810a643f5c3e7172d08"
+      },
+      "era5_035.json": {
+        "params": {
+          "latitude": "52.4481",
+          "longitude": "-1.4956",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "344c25eed04aa42b80c698addc2c66886737f5e7822fa2f85de785c5bd920685"
+      },
+      "era5_036.json": {
+        "params": {
+          "latitude": "52.6204",
+          "longitude": "-1.1422",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "1ce976ed1d182d1b63338985f0090dba431e1d188097a31f41ac3ff76b5649cf"
+      },
+      "era5_037.json": {
+        "params": {
+          "latitude": "52.5642",
+          "longitude": "-0.2434",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "6d28f1be5af509ef3d617adac3548941a825120637b90af8462f1db7315ed5d8"
+      },
+      "era5_038.json": {
+        "params": {
+          "latitude": "52.622",
+          "longitude": "1.3092",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "206109bef4cdfa64ae08fff0f1213f117845f06a1eccab43b3535943f0b4c632"
+      },
+      "era5_039.json": {
+        "params": {
+          "latitude": "52.6886",
+          "longitude": "-2.7493",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "b1c67e3e5dc8ceabe2f75bf9bffa7ed588e4078a49bce31011edb26f33daa8bf"
+      },
+      "era5_040.json": {
+        "params": {
+          "latitude": "52.8083",
+          "longitude": "-1.627",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "086d9a15e3b3e3c933e0d2823c516463ed84f1df35da0b9712a4ff9c4a31ace5"
+      },
+      "era5_041.json": {
+        "params": {
+          "latitude": "53.0645",
+          "longitude": "-3.0009",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "9cb4b80721a88f58dc2713e73636796fc74e4650be463bf3e269aa9d3b7d4448"
+      },
+      "era5_042.json": {
+        "params": {
+          "latitude": "53.0875",
+          "longitude": "-2.4358",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "67f5f36c28e5e18008aafc1a21bb7ab8b777e59dfdd56cf585f7bdbbeea0052e"
+      },
+      "era5_043.json": {
+        "params": {
+          "latitude": "52.9884",
+          "longitude": "-2.1751",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "bba91275fae47340ae4f5253f65945d8034432e6dce451e7fa9bc9aba36088f0"
+      },
+      "era5_044.json": {
+        "params": {
+          "latitude": "52.9148",
+          "longitude": "-1.4474",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "804a74af338d99667c20c3fc33801e708bdf338a6e83983d4b8fb9cb9d15f483"
+      },
+      "era5_045.json": {
+        "params": {
+          "latitude": "52.94",
+          "longitude": "-1.1328",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "d134147a170af262b8052b74d8693de17c2341ebc2b7d77838f578c2e396ab90"
+      },
+      "era5_046.json": {
+        "params": {
+          "latitude": "53.3736",
+          "longitude": "-3.0325",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "9baae345c6af15ae56a848ae5a76c5cebf2e2edf88ee0468e58977550c20c404"
+      },
+      "era5_047.json": {
+        "params": {
+          "latitude": "53.2427",
+          "longitude": "-2.127",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "911a989a3907bbad8f6ecabf64a6e62bcd280bab5292fe70775238482bdedfbe"
+      },
+      "era5_048.json": {
+        "params": {
+          "latitude": "53.2536",
+          "longitude": "-1.4258",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "1af69cf9e61261d2c16f61748556da8d09c50d342838a9cce497f8ae470d39ad"
+      },
+      "era5_049.json": {
+        "params": {
+          "latitude": "53.1499",
+          "longitude": "-1.1994",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "fae9c462665ab865cc3de611ce9f87b099ac3b5061775c1628f2032e9a02a959"
+      },
+      "era5_050.json": {
+        "params": {
+          "latitude": "53.2185",
+          "longitude": "-0.5427",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "42333788354c3c3ee65fe5ae80ecbb1e972ae2b84473f953c75b461a916e2b04"
+      },
+      "era5_051.json": {
+        "params": {
+          "latitude": "53.4251",
+          "longitude": "-3.0028",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "edc342c6b7ce4f6afaa2e75f5fd73cb77801469fa86acbe0e0bd0ee773cf5d52"
+      },
+      "era5_052.json": {
+        "params": {
+          "latitude": "53.5478",
+          "longitude": "-2.6556",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "6b8c13691fb38266d094dd4de87fafba5291d2ef92bfbe0b41ea3787c3c5781f"
+      },
+      "era5_053.json": {
+        "params": {
+          "latitude": "53.5787",
+          "longitude": "-2.535",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "715f48d92bfb4b223d74613318bee02dfe32e6a280be14e95237aa38613067e7"
+      },
+      "era5_054.json": {
+        "params": {
+          "latitude": "53.4058",
+          "longitude": "-2.1633",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "2622daa24d9fc29060b794adc2895c501b88865737102218b44ed1445b4c6daa"
+      },
+      "era5_055.json": {
+        "params": {
+          "latitude": "53.4109",
+          "longitude": "-1.5001",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "1752cd495fb8d0fbf5ca245520d5dd0c6ea1fb3fb5599d9012ec45eb895e355f"
+      },
+      "era5_056.json": {
+        "params": {
+          "latitude": "53.4279",
+          "longitude": "-1.362",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "aee6f386f4330da928dcaa7cd5a967c56c64743d8943fd048ba29ca33db4bf4d"
+      },
+      "era5_057.json": {
+        "params": {
+          "latitude": "53.5867",
+          "longitude": "-0.695244",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "b7f216e87b7f4c027fa6414b201f92c2c1afd190ddc88959744dc71c4de65df4"
+      },
+      "era5_058.json": {
+        "params": {
+          "latitude": "53.5703",
+          "longitude": "-0.0464",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "d6872f148be515a818dbf9ba75c8d07d9291875c8503289195043067e1f23237"
+      },
+      "era5_059.json": {
+        "params": {
+          "latitude": "53.8047",
+          "longitude": "-3.048",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "b3a6e4ae28ffb3ba605574e16e3f4724ad6a41841e49e2ad9b195ecfe90530f4"
+      },
+      "era5_060.json": {
+        "params": {
+          "latitude": "53.7727",
+          "longitude": "-2.6883",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "09b4cff7bdb298e504b2682526c19255bdb1e327998fd27ab2102c8a41417528"
+      },
+      "era5_061.json": {
+        "params": {
+          "latitude": "53.7285",
+          "longitude": "-2.489",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "2fac9900cd62744cb8e90edc786cbf5ae9bf2a518a8cc6327dbc5471ba222aa8"
+      },
+      "era5_062.json": {
+        "params": {
+          "latitude": "53.7653",
+          "longitude": "-2.3708",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "3298d2e88fc3f3f5f284cd9cb4203f524eada0da91624b011932243ce97347a8"
+      },
+      "era5_063.json": {
+        "params": {
+          "latitude": "53.6543",
+          "longitude": "-1.7679",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "f1e6fc6b714f005a9ad4d0f407c0f28fb17d65fef0dacaf4188eb88429418a11"
+      },
+      "era5_064.json": {
+        "params": {
+          "latitude": "53.7778",
+          "longitude": "-1.5722",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "6889511910b4164c0ff8ceb4c9455d86d35fb5ff9b5ed4c24844e4227313f4a9"
+      },
+      "era5_065.json": {
+        "params": {
+          "latitude": "53.7461",
+          "longitude": "-0.3678",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "105bc66159a5caf893a0fa9d6550d3f70b3c0fa97ac1333214efe1f11861f353"
+      },
+      "era5_066.json": {
+        "params": {
+          "latitude": "53.9165",
+          "longitude": "-3.0247",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "9f1a0c8de6c202879a2e7df03921f5e26737756e243ab348226e0d268f563068"
+      },
+      "era5_067.json": {
+        "params": {
+          "latitude": "54.0675",
+          "longitude": "-2.84707",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "db3ba057348b8323765fce30e38fc76ef72122d2a5e3ba9d71d66c01e65e3c69"
+      },
+      "era5_068.json": {
+        "params": {
+          "latitude": "53.9695",
+          "longitude": "-1.08833",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "ad24942e3b766c02c95656df21d4882031d90dfa0b62c7c5d1dfd1c3147f7ea4"
+      },
+      "era5_069.json": {
+        "params": {
+          "latitude": "54.5783",
+          "longitude": "-1.2169",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "5720222f7a56aa119e04494cca64d6d10f315f5c30ba43ee42ca587c7ddae096"
+      },
+      "era5_070.json": {
+        "params": {
+          "latitude": "54.6891",
+          "longitude": "-1.21274",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "3cb4fecdf273ddbfcc0f5e4a6e952139038be4336880dcb0d8a2e2141a74e84f"
+      },
+      "era5_071.json": {
+        "params": {
+          "latitude": "54.8955",
+          "longitude": "-2.91365",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "4df7eb3756d9f8e0a556197050db614ac1a4d817c13862e7a6669882a70bf8d6"
+      },
+      "era5_072.json": {
+        "params": {
+          "latitude": "54.9144",
+          "longitude": "-1.3883",
+          "cell_selection": "land",
+          "elevation": "nan",
+          "hourly": "pressure_msl,wind_speed_10m,precipitation",
+          "timezone": "UTC",
+          "wind_speed_unit": "ms",
+          "models": "era5",
+          "start_date": "2019-07-30",
+          "end_date": "2026-06-30",
+          "timeformat": "unixtime"
+        },
+        "sha256": "467c354633aeae02d91b91ed17ff764087438528a60b2451d47e19cacd1d3e29"
+      }
+    },
+    "locations": [
+      {
+        "grid": [
+          50.5,
+          -4.25
+        ],
+        "grounds": [
+          [
+            50.3873,
+            -4.1503
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          50.5,
+          -3.5
+        ],
+        "grounds": [
+          [
+            50.4764,
+            -3.52382
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          50.75,
+          -3.5
+        ],
+        "grounds": [
+          [
+            50.7308,
+            -3.5211
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          50.75,
+          -1.75
+        ],
+        "grounds": [
+          [
+            50.7353,
+            -1.8383
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          50.75,
+          -1.0
+        ],
+        "grounds": [
+          [
+            50.7963,
+            -1.064
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          50.75,
+          0.0
+        ],
+        "grounds": [
+          [
+            50.8618,
+            -0.0833
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.0,
+          -2.75
+        ],
+        "grounds": [
+          [
+            50.9503,
+            -2.67383
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.0,
+          -1.5
+        ],
+        "grounds": [
+          [
+            50.9058,
+            -1.391
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.0,
+          -0.25
+        ],
+        "grounds": [
+          [
+            51.0997,
+            -0.1947
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.25,
+          -0.75
+        ],
+        "grounds": [
+          [
+            51.2484,
+            -0.754869
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -3.25
+        ],
+        "grounds": [
+          [
+            51.4726,
+            -3.2033
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -3.0
+        ],
+        "grounds": [
+          [
+            51.5883,
+            -2.9878
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -2.5
+        ],
+        "grounds": [
+          [
+            51.44,
+            -2.6204
+          ],
+          [
+            51.4862,
+            -2.5831
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -1.75
+        ],
+        "grounds": [
+          [
+            51.5644,
+            -1.7706
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -1.0
+        ],
+        "grounds": [
+          [
+            51.4226,
+            -0.9825
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          -0.25
+        ],
+        "grounds": [
+          [
+            51.4051,
+            -0.281984
+          ],
+          [
+            51.4228,
+            -0.2044
+          ],
+          [
+            51.475,
+            -0.2217
+          ],
+          [
+            51.4817,
+            -0.1911
+          ],
+          [
+            51.4882,
+            -0.302621
+          ],
+          [
+            51.4908,
+            -0.2887
+          ],
+          [
+            51.509,
+            -0.2323
+          ],
+          [
+            51.6026,
+            -0.2918
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          0.0
+        ],
+        "grounds": [
+          [
+            51.3983,
+            -0.0856
+          ],
+          [
+            51.4002,
+            0.0147
+          ],
+          [
+            51.486,
+            -0.0511
+          ],
+          [
+            51.4864,
+            0.0364
+          ],
+          [
+            51.5386,
+            -0.0166
+          ],
+          [
+            51.555,
+            -0.1083
+          ],
+          [
+            51.5588,
+            -0.0136
+          ],
+          [
+            51.6048,
+            -0.0664
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          0.25
+        ],
+        "grounds": [
+          [
+            51.5478,
+            0.159739
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          0.5
+        ],
+        "grounds": [
+          [
+            51.3842,
+            0.5608
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.5,
+          0.75
+        ],
+        "grounds": [
+          [
+            51.5491,
+            0.701572
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.75,
+          -4.0
+        ],
+        "grounds": [
+          [
+            51.6422,
+            -3.9351
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.75,
+          -1.25
+        ],
+        "grounds": [
+          [
+            51.7166,
+            -1.2075
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.75,
+          -0.75
+        ],
+        "grounds": [
+          [
+            51.6304,
+            -0.8006
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          51.75,
+          -0.5
+        ],
+        "grounds": [
+          [
+            51.6499,
+            -0.4013
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          -2.0
+        ],
+        "grounds": [
+          [
+            51.9061,
+            -2.0603
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          -0.75
+        ],
+        "grounds": [
+          [
+            52.0087,
+            -0.7297
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          -0.5
+        ],
+        "grounds": [
+          [
+            51.8844,
+            -0.4318
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          -0.25
+        ],
+        "grounds": [
+          [
+            51.9022,
+            -0.2021
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          1.0
+        ],
+        "grounds": [
+          [
+            51.923,
+            0.897
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.0,
+          1.25
+        ],
+        "grounds": [
+          [
+            52.055,
+            1.1453
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.25,
+          -1.0
+        ],
+        "grounds": [
+          [
+            52.2353,
+            -0.9333
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.25,
+          0.25
+        ],
+        "grounds": [
+          [
+            52.2158,
+            0.1538
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -2.25
+        ],
+        "grounds": [
+          [
+            52.5903,
+            -2.1301
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -2.0
+        ],
+        "grounds": [
+          [
+            52.5091,
+            -1.964
+          ],
+          [
+            52.5092,
+            -1.8848
+          ],
+          [
+            52.5655,
+            -1.9909
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -1.75
+        ],
+        "grounds": [
+          [
+            52.4758,
+            -1.8683
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -1.5
+        ],
+        "grounds": [
+          [
+            52.4481,
+            -1.4956
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -1.25
+        ],
+        "grounds": [
+          [
+            52.6204,
+            -1.1422
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          -0.25
+        ],
+        "grounds": [
+          [
+            52.5642,
+            -0.2434
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.5,
+          1.25
+        ],
+        "grounds": [
+          [
+            52.622,
+            1.3092
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.75,
+          -2.75
+        ],
+        "grounds": [
+          [
+            52.6886,
+            -2.7493
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          52.75,
+          -1.75
+        ],
+        "grounds": [
+          [
+            52.8083,
+            -1.627
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.0,
+          -3.0
+        ],
+        "grounds": [
+          [
+            53.0645,
+            -3.0009
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.0,
+          -2.5
+        ],
+        "grounds": [
+          [
+            53.0875,
+            -2.4358
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.0,
+          -2.25
+        ],
+        "grounds": [
+          [
+            52.9884,
+            -2.1751
+          ],
+          [
+            53.0497,
+            -2.1925
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.0,
+          -1.5
+        ],
+        "grounds": [
+          [
+            52.9148,
+            -1.4474
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.0,
+          -1.25
+        ],
+        "grounds": [
+          [
+            52.94,
+            -1.1328
+          ],
+          [
+            52.9483,
+            -1.135
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.25,
+          -3.0
+        ],
+        "grounds": [
+          [
+            53.3736,
+            -3.0325
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.25,
+          -2.25
+        ],
+        "grounds": [
+          [
+            53.2427,
+            -2.127
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.25,
+          -1.5
+        ],
+        "grounds": [
+          [
+            53.2536,
+            -1.4258
+          ],
+          [
+            53.3701,
+            -1.4709
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.25,
+          -1.25
+        ],
+        "grounds": [
+          [
+            53.1499,
+            -1.1994
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.25,
+          -0.5
+        ],
+        "grounds": [
+          [
+            53.2185,
+            -0.5427
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -3.0
+        ],
+        "grounds": [
+          [
+            53.4251,
+            -3.0028
+          ],
+          [
+            53.4308,
+            -2.9608
+          ],
+          [
+            53.4387,
+            -2.96619
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -2.75
+        ],
+        "grounds": [
+          [
+            53.5478,
+            -2.6556
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -2.5
+        ],
+        "grounds": [
+          [
+            53.5787,
+            -2.535
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -2.25
+        ],
+        "grounds": [
+          [
+            53.4058,
+            -2.1633
+          ],
+          [
+            53.4631,
+            -2.2913
+          ],
+          [
+            53.48,
+            -2.1892
+          ],
+          [
+            53.5136,
+            -2.2767
+          ],
+          [
+            53.5553,
+            -2.1286
+          ],
+          [
+            53.6208,
+            -2.18
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -1.5
+        ],
+        "grounds": [
+          [
+            53.4109,
+            -1.5001
+          ],
+          [
+            53.5526,
+            -1.4665
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -1.25
+        ],
+        "grounds": [
+          [
+            53.4279,
+            -1.362
+          ],
+          [
+            53.5017,
+            -1.133
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          -0.75
+        ],
+        "grounds": [
+          [
+            53.5867,
+            -0.695244
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.5,
+          0.0
+        ],
+        "grounds": [
+          [
+            53.5703,
+            -0.0464
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -3.0
+        ],
+        "grounds": [
+          [
+            53.8047,
+            -3.048
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -2.75
+        ],
+        "grounds": [
+          [
+            53.7727,
+            -2.6883
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -2.5
+        ],
+        "grounds": [
+          [
+            53.7285,
+            -2.489
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -2.25
+        ],
+        "grounds": [
+          [
+            53.7653,
+            -2.3708
+          ],
+          [
+            53.789,
+            -2.2302
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -1.75
+        ],
+        "grounds": [
+          [
+            53.6543,
+            -1.7679
+          ],
+          [
+            53.8066,
+            -1.7592
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -1.5
+        ],
+        "grounds": [
+          [
+            53.7778,
+            -1.5722
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          53.75,
+          -0.25
+        ],
+        "grounds": [
+          [
+            53.7461,
+            -0.3678
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          54.0,
+          -3.0
+        ],
+        "grounds": [
+          [
+            53.9165,
+            -3.0247
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          54.0,
+          -2.75
+        ],
+        "grounds": [
+          [
+            54.0675,
+            -2.84707
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          54.0,
+          -1.0
+        ],
+        "grounds": [
+          [
+            53.9695,
+            -1.08833
+          ],
+          [
+            53.9847,
+            -1.0528
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          54.5,
+          -1.25
+        ],
+        "grounds": [
+          [
+            54.5783,
+            -1.2169
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          54.75,
+          -1.25
+        ],
+        "grounds": [
+          [
+            54.6891,
+            -1.21274
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          55.0,
+          -3.0
+        ],
+        "grounds": [
+          [
+            54.8955,
+            -2.91365
+          ]
+        ],
+        "missing": 3
+      },
+      {
+        "grid": [
+          55.0,
+          -1.5
+        ],
+        "grounds": [
+          [
+            54.9144,
+            -1.3883
+          ],
+          [
+            54.9756,
+            -1.6217
+          ]
+        ],
+        "missing": 3
+      }
+    ],
+    "utc_start": 1564444800,
+    "utc_end": 1782860400,
+    "hours": 60672,
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "table_sha256": "782637b1823b777911bbc186c02e5379b740915a9ced28802f15306e6d30af1b"
+  }
+}
