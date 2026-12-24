@@ -1,6 +1,6 @@
 {
   "stage": "Stage 2",
-  "updated_utc": "2026-12-24T04:51:12.242954+00:00",
+  "updated_utc": "2026-12-24T04:54:58.095309+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -164,7 +164,7 @@
     },
     "G2-A": {
       "status": "pending",
-      "predictions_fit": false,
+      "predictions_fit": true,
       "sources": {
         "confirmed": 26289,
         "quoted_segments": 61762,
@@ -228,7 +228,11 @@
         "unit_tests": 2149,
         "effect_tests": 2269
       },
-      "implementation": "樣本外設計及對位測試完成，尚未估計效度表"
+      "implementation": "樣本外設計及對位測試完成，尚未估計效度表",
+      "oof_completed": [
+        "east_asian",
+        "cura"
+      ]
     },
     "G2-B": "pending",
     "G2-C": "pending",
@@ -403,9 +407,9 @@
     "G2A-SKY"
   ],
   "next": [
-    "依預先登記跑發現區四外窗三內窗",
-    "逐項與普通模型、同層置換比較",
-    "先凍結配置再作一次開放時外確認"
+    "完成其餘三個命理任務及整族校正",
+    "核驗乾淨提交後固定所有比較",
+    "逐來源申領開放區時外段"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
