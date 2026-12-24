@@ -105,10 +105,52 @@ def check_commit(stage):
     return m
 
 
+def _claimed(name, part):
+    from ..vault import RECEIPT
+
+    ensure(name in NATAL + DYNAMIC, "來源沒有登記")
+    phase = "natal" if name in NATAL else "dynamic"
+    if part == "oot":
+        expected = STAGES[phase][0]
+        claim = claim_file(phase, name)
+        receipt = ROOT / f"state/oot_{phase}_{name}_pred.json"
+        lock = manifest(phase)
+        digest_name = "freeze_sha256"
+    elif part == "confirmation":
+        expected = "Stage 5"
+        claim = ROOT / f"state/final_{name}.json"
+        receipt = ROOT / RECEIPT
+        lock = ROOT / FROZEN
+        digest_name = "frozen_sha256"
+        ensure((ROOT / CLAIM).is_file(), "終期未申領")
+    else:
+        raise PermissionError("分區無效")
+    state = read_json(ROOT / "state/PROJECT_STATE.json")
+    ensure(
+        state["stage"] == expected
+        and state["vault_sealed"]
+        and state["unseal_count"] == 0
+        and not receipt.exists()
+        and claim.is_file()
+        and not claim.is_symlink(),
+        "沒有本次保留段申領資格",
+    )
+    record = read_json(claim)
+    ensure(
+        record["source"] == name
+        and record["git_sha"] == head()
+        and record[digest_name] == sha256(lock),
+        "申領用途與版本不同",
+    )
+    return record["data_sha256"]
+
+
 def _read(name, part):
     """只在申領成功後於記憶體內核對明文。讀取後立即復原權限。"""
     ensure(part in {"oot", "confirmation"}, "不能改動發現區")
+    expected = _claimed(name, part)
     meta = verify(name)["parts"][part]
+    ensure(expected == meta["sha256"], "申領與原始隔離摘要不同")
     p = path(name, part)
     ensure(
         not p.is_symlink()

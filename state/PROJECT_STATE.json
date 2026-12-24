@@ -1,6 +1,6 @@
 {
   "stage": "Stage 2",
-  "updated_utc": "2026-12-24T04:59:34.437117+00:00",
+  "updated_utc": "2026-12-24T05:04:08.274259+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -230,8 +230,11 @@
       },
       "implementation": "樣本外設計及對位測試完成，尚未估計效度表",
       "oof_completed": [
+        "annual",
+        "cura",
         "east_asian",
-        "cura"
+        "occupation",
+        "wikidata"
       ],
       "grids": {
         "annual": {
@@ -322,6 +325,24 @@
             "varying": 384
           }
         }
+      },
+      "oof_n": {
+        "annual": 39498,
+        "cura": 5733,
+        "east_asian": 970,
+        "occupation": 14420,
+        "wikidata": 50611
+      },
+      "oof_checks": {
+        "recomputed": 1150,
+        "max_difference": 0,
+        "outside_tolerance": 0
+      },
+      "oof_inference": {
+        "family_size": 2269,
+        "passed": 0,
+        "equivalent_model_contrasts": 24,
+        "equivalent_single_tests": 1883
       }
     },
     "G2-B": "pending",
@@ -495,9 +516,9 @@
     "G2A-M-wikidata-UNIT-ZP"
   ],
   "next": [
-    "完成其餘命理外窗與置換",
-    "檢查校正分母及推送凍結",
-    "時外盲推論"
+    "先凍結並推送命理模型、曆法及程式",
+    "開放區時外盲推論",
+    "校正、神煞與天紀對飛星報告"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

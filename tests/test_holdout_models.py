@@ -43,3 +43,22 @@ def test_held_forecast_requires_no_labels():
     # 鎖定模型不因呼叫順序而異。
     q, _ = predict(t, model, np.array([2, 0, 1]))
     assert all(np.allclose(v[[2, 0, 1]], q[k]) for k, v in pred.items())
+
+
+def test_cannot_bypass_claim(tmp_path, monkeypatch):
+    from qimen_lab.research import custody
+    import json
+
+    folder = tmp_path / "state"
+    folder.mkdir()
+    (folder / "PROJECT_STATE.json").write_text(
+        json.dumps({"stage": "Stage 2", "unseal_count": 0, "vault_sealed": True})
+    )
+    monkeypatch.setattr(custody, "ROOT", tmp_path)
+    for source, part in [
+        ("cura", "oot"),
+        ("annual", "confirmation"),
+        ("football", "oot"),
+    ]:
+        with pytest.raises(PermissionError):
+            custody._read(source, part)
