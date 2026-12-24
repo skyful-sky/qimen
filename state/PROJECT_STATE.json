@@ -1,6 +1,6 @@
 {
   "stage": "Stage 3",
-  "updated_utc": "2026-12-24T10:08:51.608605+00:00",
+  "updated_utc": "2026-12-24T10:13:38.571083+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -363,7 +363,7 @@
     },
     "G2-B": {
       "status": "pending",
-      "predictions_fit": false,
+      "predictions_fit": true,
       "engine_n": 242,
       "engine_checks": 13,
       "dynamic_rules": 278,
@@ -405,7 +405,23 @@
           }
         }
       },
-      "registered_batches": 168
+      "registered_batches": 168,
+      "oof_n": {
+        "football": 10459,
+        "market": 6345,
+        "quake": 21028,
+        "fomc": 34
+      },
+      "oof_eligible": [],
+      "oof_selected": {
+        "football": "apparent",
+        "market": "opened",
+        "quake": "minus24",
+        "fomc": "minus24"
+      },
+      "oof_permutations": 1000,
+      "blind_check_n": 84,
+      "feature_rows": 46052
     },
     "G2-C": "pending",
     "G3": "pending",
@@ -582,9 +598,8 @@
     "G2B-M-quake-UNIT-QR"
   ],
   "next": [
-    "四來源四外窗三內窗檢驗及確認推論演練",
-    "凍結模型及全部動態對照並推送",
-    "一次開放區時外確認"
+    "凍結全部動態比較和權重並推送",
+    "開放區時外一次確認及核對收據"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

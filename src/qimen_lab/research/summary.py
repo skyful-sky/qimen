@@ -187,6 +187,9 @@ def ledger_outcomes(stage, both):
             else:
                 a, b = oof["models"][tag], oot["models"][tag]
                 note = "相對飛星" if tag.startswith("H2H") else "相對普通"
+                if tag.startswith("INC-"):
+                    note = "外應相對標準 R2。下列為相對 R2 的增量，母列 bss_vs_track0 另填含外應模型對普通之 BSS"
+                    a = {**a, "bss": oof["models"][design["pairs"][tag][0]]["bss"]}
                 message = f"{note}。開放時外 BSS {b['bss']:+.6f}，置換 p {b['perm_p']:.5g}。{decision(b)}。"
             closures.append((ref, message, a))
     sidecar = path.parent / f"{stage}_rule_outcomes.jsonl"

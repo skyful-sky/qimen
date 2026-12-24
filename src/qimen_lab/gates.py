@@ -140,12 +140,51 @@ def model_stage_evidence(root: Path, state: dict, gate: str) -> bool:
         and not 300 <= len(read("configs/natal_rules.json")["rules"]) <= 500
     ):
         return False
+    if gate == "G2-B":
+        materials = read("configs/telemetry.lock.json")
+        engine = read(folder / "engine_audit.json")
+        if engine["n"] < 200 or engine["matched"] != engine["denominators"]:
+            return False
+        for key, meta in materials.items():
+            if digest(f"data/telemetry/{key}.parquet") != meta["table_sha256"]:
+                return False
+        checks = read(folder / "table_checks.json")
+        for source, detail in checks.items():
+            if (
+                digest(f"data/features/dynamic/{source}.parquet") != detail["sha256"]
+                or detail["verified"] != detail["n"]
+            ):
+                return False
+        if (
+            set(checks) != set(design)
+            or len(read("configs/dynamic_rules.json")["rules"])
+            != evidence["dynamic_rules"]
+        ):
+            return False
     for split in ("oof", "oot"):
         total = 0
         for name in design:
             r = read(folder / f"{name}_{split}.json")
             if r["permutations"] != 1000 or r["baseline"]["n"] <= 0:
                 return False
+            if gate == "G2-B":
+                from .dynamic.telemetry import TYPES
+
+                if r.get("shift", {}).get("permutations") != 1000 or set(
+                    r.get("exposure", {})
+                ) != set(TYPES[name]):
+                    return False
+                if (
+                    split == "oof"
+                    and name in ("football", "quake")
+                    and r["baseline"]["n"] < 10000 * (2 if name == "quake" else 1)
+                ):
+                    return False
+                if (
+                    name == "quake"
+                    and 2 * r["paired"]["R2-standard"]["n"] != r["baseline"]["n"]
+                ):
+                    return False
             if split == "oot":
                 claim = read(f"state/oot_{section}_{name}.json")
                 mark = read(f"state/oot_{section}_{name}_pred.json")
