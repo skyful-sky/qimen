@@ -1,0 +1,41 @@
+{
+  "audit": {
+    "clocks": 9720,
+    "birth_rollover": 1953,
+    "birth_equal": 1953,
+    "interfaces": 1953,
+    "solar_terms": 432,
+    "solar_equal": 432,
+    "luck": 579,
+    "luck_equal": 579,
+    "mingyu": 257224,
+    "observed_natal": 71,
+    "observed_year": 39,
+    "observed_climate": 326,
+    "tianji": 162649,
+    "observed_patterns": 78,
+    "observed_notes": 24
+  },
+  "predicates": 489,
+  "family": {
+    "ZP": 34,
+    "QT": 120,
+    "MP": 28,
+    "DY": 14,
+    "SS": 71,
+    "YS": 50,
+    "TJ": 78,
+    "NT": 24,
+    "SH": 28,
+    "FX": 32,
+    "QM": 10
+  },
+  "unreachable": [
+    "财印夹禄",
+    "马头带剑",
+    "文星暗拱",
+    "金舆扶驾",
+    "财荫夹印",
+    "荫印拱身"
+  ]
+}

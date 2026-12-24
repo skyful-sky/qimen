@@ -3,7 +3,7 @@
 import json
 import re
 
-from ..sources import read_manifest, obtain, check_engine
+from ..sources import check_engine, obtain, read_manifest
 
 
 def extra(root, offline=True):
