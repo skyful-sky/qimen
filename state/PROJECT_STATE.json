@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-24T10:35:20.519393+00:00",
+  "updated_utc": "2026-12-24T10:38:16.811922+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -481,7 +481,8 @@
       "permutations": 1000,
       "equivalent_models": 15,
       "equivalent_rules": 1365,
-      "terminal_family": 6367
+      "terminal_family": 6367,
+      "open_preflight": 6131
     },
     "G3": "pending",
     "G4": "pending"
@@ -546,20 +547,11 @@
     "G2C-Bridge-R4-Stack",
     "G2C-Bridge-T0-NoChart",
     "G2C-Bridge-T0-Rand",
-    "G2C-Bridge-T0-Stat",
-    "G2C-Final-annual",
-    "G2C-Final-cura",
-    "G2C-Final-east_asian",
-    "G2C-Final-fomc",
-    "G2C-Final-football",
-    "G2C-Final-market",
-    "G2C-Final-occupation",
-    "G2C-Final-quake",
-    "G2C-Final-wikidata"
+    "G2C-Bridge-T0-Stat"
   ],
   "next": [
-    "開發區驗證終期評分和真實輸入形狀",
-    "完成凍結、推送及 G2-C 驗收"
+    "選項投影、負控制與四分區評分驗證",
+    "完成硬凍結及 G2-C 推送"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
