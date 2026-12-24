@@ -263,7 +263,17 @@ def crossfit(task, progress=False):
 
 def final_train(task):
     d = task.frame
-    model = train(task, np.arange(len(d)))
+    from .availability import known_at_close
+
+    idx = known_at_close(d)
+    model = train(task, idx)
+    if task.name == "market":
+        model["availability"] = {
+            "cut_utc": int(d.ts.max()),
+            "purged": len(d) - len(idx),
+            "last_settled": int(d.iloc[idx].settled.max()),
+        }
+        d = d.iloc[idx]
     model["baseline"] = baseline_fit(task.name, d)
     if task.name == "occupation":
         model["categories"] = baseline_fit(task.name, d, categorical=True)

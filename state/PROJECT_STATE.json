@@ -1,6 +1,6 @@
 {
   "stage": "Stage 3",
-  "updated_utc": "2026-12-24T05:15:01.686315+00:00",
+  "updated_utc": "2026-12-24T10:04:52.328616+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -363,21 +363,23 @@
     },
     "G2-B": {
       "status": "pending",
-      "predictions_fit": false
+      "predictions_fit": false,
+      "engine_n": 242,
+      "engine_checks": 13,
+      "dynamic_rules": 278,
+      "market_purged_refit": 118
     },
     "G2-C": "pending",
     "G3": "pending",
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G2B-QIMEN",
-    "G2B-SOURCE",
     "G2B-TELEM"
   ],
   "next": [
-    "檢查量測可達性及差分",
-    "編譯動態規則及事前登記",
-    "前推驗證與鎖定後時外確認"
+    "取得無事件標籤的量測索引",
+    "登記四來源的固定模型與消融",
+    "執行動態發現區巢狀檢驗"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

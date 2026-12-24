@@ -82,7 +82,13 @@ def run(stage, name):
                 "市場資訊集不符",
             )
         windows.append([len(x), len(y), int(x.block.max()), int(y.block.min())])
-    validate(model, d)
+    from qimen_lab.research.availability import known_at_close
+
+    validate(model, d.iloc[known_at_close(d)])
+    if name == "market":
+        ensure(
+            model["availability"]["last_settled"] < d.ts.max(), "整窗重擬含未結算結果"
+        )
     k = model["knockoff"]
     ensure(
         set(model["sparse"]["R2-KO"]["at"]) <= set(np.flatnonzero(k["selected"])),

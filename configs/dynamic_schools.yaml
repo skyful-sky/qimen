@@ -1,0 +1,33 @@
+version: 1
+time:
+  hour_and_day_qimen_rollover: zi_start
+  main_liuren_and_najia: midnight
+  alternate_liuren_and_najia: zi_start
+  lunar_day: midnight
+  lunar_leap_month: origin-month
+  term_table: lunar-python
+  term_time: utc_plus_8
+  apparent_small_shift: longitude_and_equation_of_time
+  boundary_minutes: [-15, 0, 15]
+  boundary_weights: [0.25, 0.5, 0.25]
+qimen:
+  primary: chaibu
+  zhirun: futou_9_days
+  maoshan: exact_term_120h_cap_lower
+  yin: lunar_year_branch_1_12_month_day_hour_branch_mod9
+  center: rotate_with_kun
+  minute: kinqimen_gangzhi_ten_minutes
+  day: kinqimen_gpan_three_days_rest
+  day_ref: https://www.shidianguji.com/zh/book/SK1616/chapter/1l9lop9pxtdtg
+  reference: https://zh.wikisource.org/zh-hant/奇門遁甲統宗
+liuren:
+  transitions: [zhongqi, jieqi]
+  noble: 0
+  daytime_branches: 卯辰巳午未申
+meihua:
+  numbers: [mmdd, minute_of_day_plus_one]
+  time: lunar_year_zhi_month_day_hour_zhi
+  direction_if_observed_only: true
+market:
+  refit_cutoff: before_last_discovery_anchor
+  purge_entire_parent: true

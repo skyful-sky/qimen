@@ -1,0 +1,6126 @@
+{
+  "domains": [
+    "主勝",
+    "首項結算為是",
+    "事件時點",
+    "市場上升"
+  ],
+  "rules": [
+    {
+      "rule_id": "QG001",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地戊，主宮指示減客宮指示",
+      "raw_key": "戊戊"
+    },
+    {
+      "rule_id": "QG002",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地己，主宮指示減客宮指示",
+      "raw_key": "戊己"
+    },
+    {
+      "rule_id": "QG003",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地庚，主宮指示減客宮指示",
+      "raw_key": "戊庚"
+    },
+    {
+      "rule_id": "QG004",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地辛，主宮指示減客宮指示",
+      "raw_key": "戊辛"
+    },
+    {
+      "rule_id": "QG005",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地壬，主宮指示減客宮指示",
+      "raw_key": "戊壬"
+    },
+    {
+      "rule_id": "QG006",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地癸，主宮指示減客宮指示",
+      "raw_key": "戊癸"
+    },
+    {
+      "rule_id": "QG007",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地丁，主宮指示減客宮指示",
+      "raw_key": "戊丁"
+    },
+    {
+      "rule_id": "QG008",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QG",
+      "condition": "天戊加地丙，主宮指示減客宮指示",
+      "raw_key": "戊丙"
+    },
+    {
+      "rule_id": "QG009",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天戊加地乙，主宮指示減客宮指示",
+      "raw_key": "戊乙"
+    },
+    {
+      "rule_id": "QG010",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地戊，主宮指示減客宮指示",
+      "raw_key": "己戊"
+    },
+    {
+      "rule_id": "QG011",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地己，主宮指示減客宮指示",
+      "raw_key": "己己"
+    },
+    {
+      "rule_id": "QG012",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地庚，主宮指示減客宮指示",
+      "raw_key": "己庚"
+    },
+    {
+      "rule_id": "QG013",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地辛，主宮指示減客宮指示",
+      "raw_key": "己辛"
+    },
+    {
+      "rule_id": "QG014",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地壬，主宮指示減客宮指示",
+      "raw_key": "己壬"
+    },
+    {
+      "rule_id": "QG015",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地癸，主宮指示減客宮指示",
+      "raw_key": "己癸"
+    },
+    {
+      "rule_id": "QG016",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地丁，主宮指示減客宮指示",
+      "raw_key": "己丁"
+    },
+    {
+      "rule_id": "QG017",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地丙，主宮指示減客宮指示",
+      "raw_key": "己丙"
+    },
+    {
+      "rule_id": "QG018",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天己加地乙，主宮指示減客宮指示",
+      "raw_key": "己乙"
+    },
+    {
+      "rule_id": "QG019",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地戊，主宮指示減客宮指示",
+      "raw_key": "庚戊"
+    },
+    {
+      "rule_id": "QG020",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地己，主宮指示減客宮指示",
+      "raw_key": "庚己"
+    },
+    {
+      "rule_id": "QG021",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天庚加地庚，主宮指示減客宮指示",
+      "raw_key": "庚庚"
+    },
+    {
+      "rule_id": "QG022",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地辛，主宮指示減客宮指示",
+      "raw_key": "庚辛"
+    },
+    {
+      "rule_id": "QG023",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地壬，主宮指示減客宮指示",
+      "raw_key": "庚壬"
+    },
+    {
+      "rule_id": "QG024",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地癸，主宮指示減客宮指示",
+      "raw_key": "庚癸"
+    },
+    {
+      "rule_id": "QG025",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地丁，主宮指示減客宮指示",
+      "raw_key": "庚丁"
+    },
+    {
+      "rule_id": "QG026",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天庚加地丙，主宮指示減客宮指示",
+      "raw_key": "庚丙"
+    },
+    {
+      "rule_id": "QG027",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天庚加地乙，主宮指示減客宮指示",
+      "raw_key": "庚乙"
+    },
+    {
+      "rule_id": "QG028",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地戊，主宮指示減客宮指示",
+      "raw_key": "辛戊"
+    },
+    {
+      "rule_id": "QG029",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地己，主宮指示減客宮指示",
+      "raw_key": "辛己"
+    },
+    {
+      "rule_id": "QG030",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地庚，主宮指示減客宮指示",
+      "raw_key": "辛庚"
+    },
+    {
+      "rule_id": "QG031",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地辛，主宮指示減客宮指示",
+      "raw_key": "辛辛"
+    },
+    {
+      "rule_id": "QG032",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地壬，主宮指示減客宮指示",
+      "raw_key": "辛壬"
+    },
+    {
+      "rule_id": "QG033",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地癸，主宮指示減客宮指示",
+      "raw_key": "辛癸"
+    },
+    {
+      "rule_id": "QG034",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地丁，主宮指示減客宮指示",
+      "raw_key": "辛丁"
+    },
+    {
+      "rule_id": "QG035",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天辛加地丙，主宮指示減客宮指示",
+      "raw_key": "辛丙"
+    },
+    {
+      "rule_id": "QG036",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天辛加地乙，主宮指示減客宮指示",
+      "raw_key": "辛乙"
+    },
+    {
+      "rule_id": "QG037",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地戊，主宮指示減客宮指示",
+      "raw_key": "壬戊"
+    },
+    {
+      "rule_id": "QG038",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地己，主宮指示減客宮指示",
+      "raw_key": "壬己"
+    },
+    {
+      "rule_id": "QG039",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地庚，主宮指示減客宮指示",
+      "raw_key": "壬庚"
+    },
+    {
+      "rule_id": "QG040",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地辛，主宮指示減客宮指示",
+      "raw_key": "壬辛"
+    },
+    {
+      "rule_id": "QG041",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地壬，主宮指示減客宮指示",
+      "raw_key": "壬壬"
+    },
+    {
+      "rule_id": "QG042",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地癸，主宮指示減客宮指示",
+      "raw_key": "壬癸"
+    },
+    {
+      "rule_id": "QG043",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地丁，主宮指示減客宮指示",
+      "raw_key": "壬丁"
+    },
+    {
+      "rule_id": "QG044",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地丙，主宮指示減客宮指示",
+      "raw_key": "壬丙"
+    },
+    {
+      "rule_id": "QG045",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天壬加地乙，主宮指示減客宮指示",
+      "raw_key": "壬乙"
+    },
+    {
+      "rule_id": "QG046",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地戊，主宮指示減客宮指示",
+      "raw_key": "癸戊"
+    },
+    {
+      "rule_id": "QG047",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地己，主宮指示減客宮指示",
+      "raw_key": "癸己"
+    },
+    {
+      "rule_id": "QG048",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地庚，主宮指示減客宮指示",
+      "raw_key": "癸庚"
+    },
+    {
+      "rule_id": "QG049",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地辛，主宮指示減客宮指示",
+      "raw_key": "癸辛"
+    },
+    {
+      "rule_id": "QG050",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地壬，主宮指示減客宮指示",
+      "raw_key": "癸壬"
+    },
+    {
+      "rule_id": "QG051",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地癸，主宮指示減客宮指示",
+      "raw_key": "癸癸"
+    },
+    {
+      "rule_id": "QG052",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天癸加地丁，主宮指示減客宮指示",
+      "raw_key": "癸丁"
+    },
+    {
+      "rule_id": "QG053",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地丙，主宮指示減客宮指示",
+      "raw_key": "癸丙"
+    },
+    {
+      "rule_id": "QG054",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天癸加地乙，主宮指示減客宮指示",
+      "raw_key": "癸乙"
+    },
+    {
+      "rule_id": "QG055",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地戊，主宮指示減客宮指示",
+      "raw_key": "丁戊"
+    },
+    {
+      "rule_id": "QG056",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地己，主宮指示減客宮指示",
+      "raw_key": "丁己"
+    },
+    {
+      "rule_id": "QG057",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地庚，主宮指示減客宮指示",
+      "raw_key": "丁庚"
+    },
+    {
+      "rule_id": "QG058",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地辛，主宮指示減客宮指示",
+      "raw_key": "丁辛"
+    },
+    {
+      "rule_id": "QG059",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地壬，主宮指示減客宮指示",
+      "raw_key": "丁壬"
+    },
+    {
+      "rule_id": "QG060",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天丁加地癸，主宮指示減客宮指示",
+      "raw_key": "丁癸"
+    },
+    {
+      "rule_id": "QG061",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QG",
+      "condition": "天丁加地丁，主宮指示減客宮指示",
+      "raw_key": "丁丁"
+    },
+    {
+      "rule_id": "QG062",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地丙，主宮指示減客宮指示",
+      "raw_key": "丁丙"
+    },
+    {
+      "rule_id": "QG063",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丁加地乙，主宮指示減客宮指示",
+      "raw_key": "丁乙"
+    },
+    {
+      "rule_id": "QG064",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QG",
+      "condition": "天丙加地戊，主宮指示減客宮指示",
+      "raw_key": "丙戊"
+    },
+    {
+      "rule_id": "QG065",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地己，主宮指示減客宮指示",
+      "raw_key": "丙己"
+    },
+    {
+      "rule_id": "QG066",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QG",
+      "condition": "天丙加地庚，主宮指示減客宮指示",
+      "raw_key": "丙庚"
+    },
+    {
+      "rule_id": "QG067",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地辛，主宮指示減客宮指示",
+      "raw_key": "丙辛"
+    },
+    {
+      "rule_id": "QG068",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地壬，主宮指示減客宮指示",
+      "raw_key": "丙壬"
+    },
+    {
+      "rule_id": "QG069",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地癸，主宮指示減客宮指示",
+      "raw_key": "丙癸"
+    },
+    {
+      "rule_id": "QG070",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地丁，主宮指示減客宮指示",
+      "raw_key": "丙丁"
+    },
+    {
+      "rule_id": "QG071",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天丙加地丙，主宮指示減客宮指示",
+      "raw_key": "丙丙"
+    },
+    {
+      "rule_id": "QG072",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天丙加地乙，主宮指示減客宮指示",
+      "raw_key": "丙乙"
+    },
+    {
+      "rule_id": "QG073",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地戊，主宮指示減客宮指示",
+      "raw_key": "乙戊"
+    },
+    {
+      "rule_id": "QG074",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地己，主宮指示減客宮指示",
+      "raw_key": "乙己"
+    },
+    {
+      "rule_id": "QG075",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地庚，主宮指示減客宮指示",
+      "raw_key": "乙庚"
+    },
+    {
+      "rule_id": "QG076",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QG",
+      "condition": "天乙加地辛，主宮指示減客宮指示",
+      "raw_key": "乙辛"
+    },
+    {
+      "rule_id": "QG077",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地壬，主宮指示減客宮指示",
+      "raw_key": "乙壬"
+    },
+    {
+      "rule_id": "QG078",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地癸，主宮指示減客宮指示",
+      "raw_key": "乙癸"
+    },
+    {
+      "rule_id": "QG079",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地丁，主宮指示減客宮指示",
+      "raw_key": "乙丁"
+    },
+    {
+      "rule_id": "QG080",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QG",
+      "condition": "天乙加地丙，主宮指示減客宮指示",
+      "raw_key": "乙丙"
+    },
+    {
+      "rule_id": "QG081",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QG",
+      "condition": "天乙加地乙，主宮指示減客宮指示",
+      "raw_key": "乙乙"
+    },
+    {
+      "rule_id": "QP001",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "門休在主宮減在客宮",
+      "raw_key": "門休"
+    },
+    {
+      "rule_id": "QP002",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "門生在主宮減在客宮",
+      "raw_key": "門生"
+    },
+    {
+      "rule_id": "QP003",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "門傷在主宮減在客宮",
+      "raw_key": "門傷"
+    },
+    {
+      "rule_id": "QP004",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "門杜在主宮減在客宮",
+      "raw_key": "門杜"
+    },
+    {
+      "rule_id": "QP005",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "門景在主宮減在客宮",
+      "raw_key": "門景"
+    },
+    {
+      "rule_id": "QP006",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "門死在主宮減在客宮",
+      "raw_key": "門死"
+    },
+    {
+      "rule_id": "QP007",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "門驚在主宮減在客宮",
+      "raw_key": "門驚"
+    },
+    {
+      "rule_id": "QP008",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "門開在主宮減在客宮",
+      "raw_key": "門開"
+    },
+    {
+      "rule_id": "QP009",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "星蓬在主宮減在客宮",
+      "raw_key": "星蓬"
+    },
+    {
+      "rule_id": "QP010",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "星任在主宮減在客宮",
+      "raw_key": "星任"
+    },
+    {
+      "rule_id": "QP011",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "星沖在主宮減在客宮",
+      "raw_key": "星沖"
+    },
+    {
+      "rule_id": "QP012",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "星輔在主宮減在客宮",
+      "raw_key": "星輔"
+    },
+    {
+      "rule_id": "QP013",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "星英在主宮減在客宮",
+      "raw_key": "星英"
+    },
+    {
+      "rule_id": "QP014",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "星芮在主宮減在客宮",
+      "raw_key": "星芮"
+    },
+    {
+      "rule_id": "QP015",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "星柱在主宮減在客宮",
+      "raw_key": "星柱"
+    },
+    {
+      "rule_id": "QP016",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "星心在主宮減在客宮",
+      "raw_key": "星心"
+    },
+    {
+      "rule_id": "QP017",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "神值符在主宮減在客宮",
+      "raw_key": "神值符"
+    },
+    {
+      "rule_id": "QP018",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "神騰蛇在主宮減在客宮",
+      "raw_key": "神騰蛇"
+    },
+    {
+      "rule_id": "QP019",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "神太陰在主宮減在客宮",
+      "raw_key": "神太陰"
+    },
+    {
+      "rule_id": "QP020",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QP",
+      "condition": "神六合在主宮減在客宮",
+      "raw_key": "神六合"
+    },
+    {
+      "rule_id": "QP021",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "神白虎在主宮減在客宮",
+      "raw_key": "神白虎"
+    },
+    {
+      "rule_id": "QP022",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QP",
+      "condition": "神玄武在主宮減在客宮",
+      "raw_key": "神玄武"
+    },
+    {
+      "rule_id": "QP023",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "神九地在主宮減在客宮",
+      "raw_key": "神九地"
+    },
+    {
+      "rule_id": "QP024",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QP",
+      "condition": "神九天在主宮減在客宮",
+      "raw_key": "神九天"
+    },
+    {
+      "rule_id": "QR001",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "QR",
+      "condition": "主客宮五行比和",
+      "raw_key": "比和"
+    },
+    {
+      "rule_id": "LL001",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LL",
+      "condition": "干上神與支上神比和",
+      "raw_key": "比和"
+    },
+    {
+      "rule_id": "LN001",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世應地支五行比和",
+      "raw_key": "比和"
+    },
+    {
+      "rule_id": "MH001",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "本卦依本卦動爻所在上下卦區分體用，體主用客比和",
+      "raw_key": "本比和"
+    },
+    {
+      "rule_id": "MH002",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "互卦依本卦動爻所在上下卦區分體用，體主用客比和",
+      "raw_key": "互比和"
+    },
+    {
+      "rule_id": "MH003",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "變卦依本卦動爻所在上下卦區分體用，體主用客比和",
+      "raw_key": "變比和"
+    },
+    {
+      "rule_id": "MH004",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "錯卦依本卦動爻所在上下卦區分體用，體主用客比和",
+      "raw_key": "錯比和"
+    },
+    {
+      "rule_id": "MH005",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "綜卦依本卦動爻所在上下卦區分體用，體主用客比和",
+      "raw_key": "綜比和"
+    },
+    {
+      "rule_id": "QR002",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "QR",
+      "condition": "主客宮五行主生客",
+      "raw_key": "主生客"
+    },
+    {
+      "rule_id": "LL002",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LL",
+      "condition": "干上神與支上神主生客",
+      "raw_key": "主生客"
+    },
+    {
+      "rule_id": "LN002",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世應地支五行主生客",
+      "raw_key": "主生客"
+    },
+    {
+      "rule_id": "MH006",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MH",
+      "condition": "本卦依本卦動爻所在上下卦區分體用，體主用客主生客",
+      "raw_key": "本主生客"
+    },
+    {
+      "rule_id": "MH007",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "互卦依本卦動爻所在上下卦區分體用，體主用客主生客",
+      "raw_key": "互主生客"
+    },
+    {
+      "rule_id": "MH008",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MH",
+      "condition": "變卦依本卦動爻所在上下卦區分體用，體主用客主生客",
+      "raw_key": "變主生客"
+    },
+    {
+      "rule_id": "MH009",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "錯卦依本卦動爻所在上下卦區分體用，體主用客主生客",
+      "raw_key": "錯主生客"
+    },
+    {
+      "rule_id": "MH010",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "綜卦依本卦動爻所在上下卦區分體用，體主用客主生客",
+      "raw_key": "綜主生客"
+    },
+    {
+      "rule_id": "QR003",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "QR",
+      "condition": "主客宮五行主克客",
+      "raw_key": "主克客"
+    },
+    {
+      "rule_id": "LL003",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LL",
+      "condition": "干上神與支上神主克客",
+      "raw_key": "主克客"
+    },
+    {
+      "rule_id": "LN003",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世應地支五行主克客",
+      "raw_key": "主克客"
+    },
+    {
+      "rule_id": "MH011",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "本卦依本卦動爻所在上下卦區分體用，體主用客主克客",
+      "raw_key": "本主克客"
+    },
+    {
+      "rule_id": "MH012",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "互卦依本卦動爻所在上下卦區分體用，體主用客主克客",
+      "raw_key": "互主克客"
+    },
+    {
+      "rule_id": "MH013",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "變卦依本卦動爻所在上下卦區分體用，體主用客主克客",
+      "raw_key": "變主克客"
+    },
+    {
+      "rule_id": "MH014",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "錯卦依本卦動爻所在上下卦區分體用，體主用客主克客",
+      "raw_key": "錯主克客"
+    },
+    {
+      "rule_id": "MH015",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "綜卦依本卦動爻所在上下卦區分體用，體主用客主克客",
+      "raw_key": "綜主克客"
+    },
+    {
+      "rule_id": "QR004",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "QR",
+      "condition": "主客宮五行客克主",
+      "raw_key": "客克主"
+    },
+    {
+      "rule_id": "LL004",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LL",
+      "condition": "干上神與支上神客克主",
+      "raw_key": "客克主"
+    },
+    {
+      "rule_id": "LN004",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世應地支五行客克主",
+      "raw_key": "客克主"
+    },
+    {
+      "rule_id": "MH016",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MH",
+      "condition": "本卦依本卦動爻所在上下卦區分體用，體主用客客克主",
+      "raw_key": "本客克主"
+    },
+    {
+      "rule_id": "MH017",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "互卦依本卦動爻所在上下卦區分體用，體主用客客克主",
+      "raw_key": "互客克主"
+    },
+    {
+      "rule_id": "MH018",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MH",
+      "condition": "變卦依本卦動爻所在上下卦區分體用，體主用客客克主",
+      "raw_key": "變客克主"
+    },
+    {
+      "rule_id": "MH019",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "錯卦依本卦動爻所在上下卦區分體用，體主用客客克主",
+      "raw_key": "錯客克主"
+    },
+    {
+      "rule_id": "MH020",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "綜卦依本卦動爻所在上下卦區分體用，體主用客客克主",
+      "raw_key": "綜客克主"
+    },
+    {
+      "rule_id": "QR005",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "QR",
+      "condition": "主客宮五行客生主",
+      "raw_key": "客生主"
+    },
+    {
+      "rule_id": "LL005",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LL",
+      "condition": "干上神與支上神客生主",
+      "raw_key": "客生主"
+    },
+    {
+      "rule_id": "LN005",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世應地支五行客生主",
+      "raw_key": "客生主"
+    },
+    {
+      "rule_id": "MH021",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "本卦依本卦動爻所在上下卦區分體用，體主用客客生主",
+      "raw_key": "本客生主"
+    },
+    {
+      "rule_id": "MH022",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "互卦依本卦動爻所在上下卦區分體用，體主用客客生主",
+      "raw_key": "互客生主"
+    },
+    {
+      "rule_id": "MH023",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MH",
+      "condition": "變卦依本卦動爻所在上下卦區分體用，體主用客客生主",
+      "raw_key": "變客生主"
+    },
+    {
+      "rule_id": "MH024",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "錯卦依本卦動爻所在上下卦區分體用，體主用客客生主",
+      "raw_key": "錯客生主"
+    },
+    {
+      "rule_id": "MH025",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MH",
+      "condition": "綜卦依本卦動爻所在上下卦區分體用，體主用客客生主",
+      "raw_key": "綜客生主"
+    },
+    {
+      "rule_id": "QH001",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "五不遇時，白虎猖狂定義為辛加乙",
+      "raw_key": "五不遇時"
+    },
+    {
+      "rule_id": "QH002",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "白虎猖狂，白虎猖狂定義為辛加乙",
+      "raw_key": "白虎猖狂"
+    },
+    {
+      "rule_id": "QH003",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "星伏吟，白虎猖狂定義為辛加乙",
+      "raw_key": "星伏吟"
+    },
+    {
+      "rule_id": "QH004",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "星反吟，白虎猖狂定義為辛加乙",
+      "raw_key": "星反吟"
+    },
+    {
+      "rule_id": "QH005",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "門伏吟，白虎猖狂定義為辛加乙",
+      "raw_key": "門伏吟"
+    },
+    {
+      "rule_id": "QH006",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "門反吟，白虎猖狂定義為辛加乙",
+      "raw_key": "門反吟"
+    },
+    {
+      "rule_id": "QH007",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "QH",
+      "condition": "主宮死驚傷，白虎猖狂定義為辛加乙",
+      "raw_key": "主宮死驚傷"
+    },
+    {
+      "rule_id": "QH008",
+      "system": "奇門遁甲",
+      "school": "時家轉盤與刻家",
+      "source_ref": "《奇門遁甲統宗》時奇法、十干克應。轉盤見 dynamic/plates.py",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "QH",
+      "condition": "值符同宮白虎格，白虎猖狂定義為辛加乙",
+      "raw_key": "值符同宮白虎格"
+    },
+    {
+      "rule_id": "QD001",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "休門臨日干方減臨日支方",
+      "raw_key": "休門"
+    },
+    {
+      "rule_id": "QD002",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "生門臨日干方減臨日支方",
+      "raw_key": "生門"
+    },
+    {
+      "rule_id": "QD003",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "傷門臨日干方減臨日支方",
+      "raw_key": "傷門"
+    },
+    {
+      "rule_id": "QD004",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QD",
+      "condition": "杜門臨日干方減臨日支方",
+      "raw_key": "杜門"
+    },
+    {
+      "rule_id": "QD005",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QD",
+      "condition": "景門臨日干方減臨日支方",
+      "raw_key": "景門"
+    },
+    {
+      "rule_id": "QD006",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "死門臨日干方減臨日支方",
+      "raw_key": "死門"
+    },
+    {
+      "rule_id": "QD007",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "驚門臨日干方減臨日支方",
+      "raw_key": "驚門"
+    },
+    {
+      "rule_id": "QD008",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "開門臨日干方減臨日支方",
+      "raw_key": "開門"
+    },
+    {
+      "rule_id": "QD009",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "太乙星臨日干方減臨日支方",
+      "raw_key": "太乙"
+    },
+    {
+      "rule_id": "QD010",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "攝提星臨日干方減臨日支方",
+      "raw_key": "攝提"
+    },
+    {
+      "rule_id": "QD011",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "軒轅星臨日干方減臨日支方",
+      "raw_key": "軒轅"
+    },
+    {
+      "rule_id": "QD012",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "招搖星臨日干方減臨日支方",
+      "raw_key": "招搖"
+    },
+    {
+      "rule_id": "QD013",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "QD",
+      "condition": "天符星臨日干方減臨日支方",
+      "raw_key": "天符"
+    },
+    {
+      "rule_id": "QD014",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "青龍星臨日干方減臨日支方",
+      "raw_key": "青龍"
+    },
+    {
+      "rule_id": "QD015",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "QD",
+      "condition": "咸池星臨日干方減臨日支方",
+      "raw_key": "咸池"
+    },
+    {
+      "rule_id": "QD016",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "太陰星臨日干方減臨日支方",
+      "raw_key": "太陰"
+    },
+    {
+      "rule_id": "QD017",
+      "system": "日家奇門",
+      "school": "三日一局",
+      "source_ref": "《遁甲演義》日家奇門、kinqimen.gpan。日干按方位，支按後天卦",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "QD",
+      "condition": "天乙星臨日干方減臨日支方",
+      "raw_key": "天乙"
+    },
+    {
+      "rule_id": "LK001",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之賊克",
+      "raw_key": "賊克"
+    },
+    {
+      "rule_id": "LK002",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之比用",
+      "raw_key": "比用"
+    },
+    {
+      "rule_id": "LK003",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之涉害",
+      "raw_key": "涉害"
+    },
+    {
+      "rule_id": "LK004",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之遙克",
+      "raw_key": "遙克"
+    },
+    {
+      "rule_id": "LK005",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之昴星",
+      "raw_key": "昴星"
+    },
+    {
+      "rule_id": "LK006",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之別責",
+      "raw_key": "別責"
+    },
+    {
+      "rule_id": "LK007",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之八專",
+      "raw_key": "八專"
+    },
+    {
+      "rule_id": "LK008",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之伏吟",
+      "raw_key": "伏吟"
+    },
+    {
+      "rule_id": "LK009",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LK",
+      "condition": "課體屬九宗門之反吟",
+      "raw_key": "反吟"
+    },
+    {
+      "rule_id": "LK010",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LK",
+      "condition": "賊克細分為元首",
+      "raw_key": "元首"
+    },
+    {
+      "rule_id": "LK011",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LK",
+      "condition": "賊克細分為重審",
+      "raw_key": "重審"
+    },
+    {
+      "rule_id": "LL006",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第一課下賊上",
+      "raw_key": "一下賊上"
+    },
+    {
+      "rule_id": "LL007",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第一課上克下",
+      "raw_key": "一上克下"
+    },
+    {
+      "rule_id": "LL008",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第二課下賊上",
+      "raw_key": "二下賊上"
+    },
+    {
+      "rule_id": "LL009",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第二課上克下",
+      "raw_key": "二上克下"
+    },
+    {
+      "rule_id": "LL010",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第三課下賊上",
+      "raw_key": "三下賊上"
+    },
+    {
+      "rule_id": "LL011",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第三課上克下",
+      "raw_key": "三上克下"
+    },
+    {
+      "rule_id": "LL012",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第四課下賊上",
+      "raw_key": "四下賊上"
+    },
+    {
+      "rule_id": "LL013",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "family": "LL",
+      "condition": "第四課上克下",
+      "raw_key": "四上克下"
+    },
+    {
+      "rule_id": "LG001",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將貴臨干上神減臨支上神",
+      "raw_key": "貴"
+    },
+    {
+      "rule_id": "LT001",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將貴",
+      "raw_key": "初貴"
+    },
+    {
+      "rule_id": "LT002",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將貴",
+      "raw_key": "中貴"
+    },
+    {
+      "rule_id": "LT003",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將貴",
+      "raw_key": "末貴"
+    },
+    {
+      "rule_id": "LG002",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將蛇臨干上神減臨支上神",
+      "raw_key": "蛇"
+    },
+    {
+      "rule_id": "LT004",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將蛇",
+      "raw_key": "初蛇"
+    },
+    {
+      "rule_id": "LT005",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將蛇",
+      "raw_key": "中蛇"
+    },
+    {
+      "rule_id": "LT006",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將蛇",
+      "raw_key": "末蛇"
+    },
+    {
+      "rule_id": "LG003",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將雀臨干上神減臨支上神",
+      "raw_key": "雀"
+    },
+    {
+      "rule_id": "LT007",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將雀",
+      "raw_key": "初雀"
+    },
+    {
+      "rule_id": "LT008",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將雀",
+      "raw_key": "中雀"
+    },
+    {
+      "rule_id": "LT009",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將雀",
+      "raw_key": "末雀"
+    },
+    {
+      "rule_id": "LG004",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將合臨干上神減臨支上神",
+      "raw_key": "合"
+    },
+    {
+      "rule_id": "LT010",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將合",
+      "raw_key": "初合"
+    },
+    {
+      "rule_id": "LT011",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將合",
+      "raw_key": "中合"
+    },
+    {
+      "rule_id": "LT012",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將合",
+      "raw_key": "末合"
+    },
+    {
+      "rule_id": "LG005",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將勾臨干上神減臨支上神",
+      "raw_key": "勾"
+    },
+    {
+      "rule_id": "LT013",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將勾",
+      "raw_key": "初勾"
+    },
+    {
+      "rule_id": "LT014",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將勾",
+      "raw_key": "中勾"
+    },
+    {
+      "rule_id": "LT015",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將勾",
+      "raw_key": "末勾"
+    },
+    {
+      "rule_id": "LG006",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將龍臨干上神減臨支上神",
+      "raw_key": "龍"
+    },
+    {
+      "rule_id": "LT016",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將龍",
+      "raw_key": "初龍"
+    },
+    {
+      "rule_id": "LT017",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將龍",
+      "raw_key": "中龍"
+    },
+    {
+      "rule_id": "LT018",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將龍",
+      "raw_key": "末龍"
+    },
+    {
+      "rule_id": "LG007",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將空臨干上神減臨支上神",
+      "raw_key": "空"
+    },
+    {
+      "rule_id": "LT019",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將空",
+      "raw_key": "初空"
+    },
+    {
+      "rule_id": "LT020",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將空",
+      "raw_key": "中空"
+    },
+    {
+      "rule_id": "LT021",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將空",
+      "raw_key": "末空"
+    },
+    {
+      "rule_id": "LG008",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將虎臨干上神減臨支上神",
+      "raw_key": "虎"
+    },
+    {
+      "rule_id": "LT022",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將虎",
+      "raw_key": "初虎"
+    },
+    {
+      "rule_id": "LT023",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將虎",
+      "raw_key": "中虎"
+    },
+    {
+      "rule_id": "LT024",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將虎",
+      "raw_key": "末虎"
+    },
+    {
+      "rule_id": "LG009",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將常臨干上神減臨支上神",
+      "raw_key": "常"
+    },
+    {
+      "rule_id": "LT025",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將常",
+      "raw_key": "初常"
+    },
+    {
+      "rule_id": "LT026",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將常",
+      "raw_key": "中常"
+    },
+    {
+      "rule_id": "LT027",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將常",
+      "raw_key": "末常"
+    },
+    {
+      "rule_id": "LG010",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "family": "LG",
+      "condition": "天將玄臨干上神減臨支上神",
+      "raw_key": "玄"
+    },
+    {
+      "rule_id": "LT028",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將玄",
+      "raw_key": "初玄"
+    },
+    {
+      "rule_id": "LT029",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將玄",
+      "raw_key": "中玄"
+    },
+    {
+      "rule_id": "LT030",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將玄",
+      "raw_key": "末玄"
+    },
+    {
+      "rule_id": "LG011",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將陰臨干上神減臨支上神",
+      "raw_key": "陰"
+    },
+    {
+      "rule_id": "LT031",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將陰",
+      "raw_key": "初陰"
+    },
+    {
+      "rule_id": "LT032",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將陰",
+      "raw_key": "中陰"
+    },
+    {
+      "rule_id": "LT033",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將陰",
+      "raw_key": "末陰"
+    },
+    {
+      "rule_id": "LG012",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "family": "LG",
+      "condition": "天將后臨干上神減臨支上神",
+      "raw_key": "后"
+    },
+    {
+      "rule_id": "LT034",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳乘天將后",
+      "raw_key": "初后"
+    },
+    {
+      "rule_id": "LT035",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "中傳乘天將后",
+      "raw_key": "中后"
+    },
+    {
+      "rule_id": "LT036",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "末傳乘天將后",
+      "raw_key": "末后"
+    },
+    {
+      "rule_id": "LT037",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初末沖",
+      "raw_key": "初末沖"
+    },
+    {
+      "rule_id": "LT038",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "三傳遞生",
+      "raw_key": "三傳遞生"
+    },
+    {
+      "rule_id": "LT039",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "三傳遞克",
+      "raw_key": "三傳遞克"
+    },
+    {
+      "rule_id": "LT040",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳空亡",
+      "raw_key": "初傳空亡"
+    },
+    {
+      "rule_id": "LT041",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LT",
+      "condition": "初傳克干",
+      "raw_key": "初傳克干"
+    },
+    {
+      "rule_id": "LT042",
+      "system": "大六壬",
+      "school": "中氣月將與節換對照",
+      "source_ref": "《大六壬大全》四課三傳及天將，九宗門依鎖定 kinliuren",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LT",
+      "condition": "初傳生干",
+      "raw_key": "初傳生干"
+    },
+    {
+      "rule_id": "MS001",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MS",
+      "condition": "月令旺，體卦減用卦",
+      "raw_key": "旺"
+    },
+    {
+      "rule_id": "MS002",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "MS",
+      "condition": "月令相，體卦減用卦",
+      "raw_key": "相"
+    },
+    {
+      "rule_id": "MS003",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "月令休，體卦減用卦",
+      "raw_key": "休"
+    },
+    {
+      "rule_id": "MS004",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MS",
+      "condition": "月令囚，體卦減用卦",
+      "raw_key": "囚"
+    },
+    {
+      "rule_id": "MS005",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "MS",
+      "condition": "月令死，體卦減用卦",
+      "raw_key": "死"
+    },
+    {
+      "rule_id": "MS006",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第1爻",
+      "raw_key": "1"
+    },
+    {
+      "rule_id": "MS007",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第2爻",
+      "raw_key": "2"
+    },
+    {
+      "rule_id": "MS008",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第3爻",
+      "raw_key": "3"
+    },
+    {
+      "rule_id": "MS009",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第4爻",
+      "raw_key": "4"
+    },
+    {
+      "rule_id": "MS010",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第5爻",
+      "raw_key": "5"
+    },
+    {
+      "rule_id": "MS011",
+      "system": "梅花易數",
+      "school": "時間與對照數字",
+      "source_ref": "《梅花易數》年月日時起例、體用生剋及卦氣旺衰",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "MS",
+      "condition": "動爻在第6爻",
+      "raw_key": "6"
+    },
+    {
+      "rule_id": "LY001",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨兄弟",
+      "raw_key": "兄弟"
+    },
+    {
+      "rule_id": "LY002",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "動爻變出兄弟",
+      "raw_key": "變兄弟"
+    },
+    {
+      "rule_id": "LY003",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨子孫",
+      "raw_key": "子孫"
+    },
+    {
+      "rule_id": "LY004",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LY",
+      "condition": "動爻變出子孫",
+      "raw_key": "變子孫"
+    },
+    {
+      "rule_id": "LY005",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨妻財",
+      "raw_key": "妻財"
+    },
+    {
+      "rule_id": "LY006",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LY",
+      "condition": "動爻變出妻財",
+      "raw_key": "變妻財"
+    },
+    {
+      "rule_id": "LY007",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨官鬼",
+      "raw_key": "官鬼"
+    },
+    {
+      "rule_id": "LY008",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "動爻變出官鬼",
+      "raw_key": "變官鬼"
+    },
+    {
+      "rule_id": "LY009",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨父母",
+      "raw_key": "父母"
+    },
+    {
+      "rule_id": "LY010",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LY",
+      "condition": "動爻變出父母",
+      "raw_key": "變父母"
+    },
+    {
+      "rule_id": "LY011",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨青龍",
+      "raw_key": "青龍"
+    },
+    {
+      "rule_id": "LY012",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨朱雀",
+      "raw_key": "朱雀"
+    },
+    {
+      "rule_id": "LY013",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨勾陳",
+      "raw_key": "勾陳"
+    },
+    {
+      "rule_id": "LY014",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨螣蛇",
+      "raw_key": "螣蛇"
+    },
+    {
+      "rule_id": "LY015",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨白虎",
+      "raw_key": "白虎"
+    },
+    {
+      "rule_id": "LY016",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LY",
+      "condition": "世爻減應爻臨玄武",
+      "raw_key": "玄武"
+    },
+    {
+      "rule_id": "LN006",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 0,
+      "polarities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻動",
+      "raw_key": "動"
+    },
+    {
+      "rule_id": "LN007",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻月破",
+      "raw_key": "月破"
+    },
+    {
+      "rule_id": "LN008",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻日沖",
+      "raw_key": "日沖"
+    },
+    {
+      "rule_id": "LN009",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻旬空",
+      "raw_key": "旬空"
+    },
+    {
+      "rule_id": "LN010",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻得令",
+      "raw_key": "得令"
+    },
+    {
+      "rule_id": "LN011",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻月生",
+      "raw_key": "月生"
+    },
+    {
+      "rule_id": "LN012",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": 1,
+      "polarities": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻化回頭生",
+      "raw_key": "化回頭生"
+    },
+    {
+      "rule_id": "LN013",
+      "system": "六爻納甲",
+      "school": "京房八宮",
+      "source_ref": "《增刪卜易》八宮、世應、六親、六神。時間卦單爻變的比較假說",
+      "target_domain": [
+        "主勝",
+        "首項結算為是",
+        "事件時點",
+        "市場上升"
+      ],
+      "default_polarity": -1,
+      "polarities": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "family": "LN",
+      "condition": "世爻減應爻化回頭克",
+      "raw_key": "化回頭克"
+    }
+  ]
+}
