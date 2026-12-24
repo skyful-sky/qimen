@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-24T10:23:26.458523+00:00",
+  "updated_utc": "2026-12-24T10:25:09.120110+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -3115,9 +3115,9 @@
     "G2C-wikidata-RF048"
   ],
   "next": [
-    "核對候選版本後作時間向前融合",
-    "檢查跨年代及多重校正",
-    "完成盲評與硬凍結"
+    "九來源前推融合與同層置換",
+    "對照選擇性和事後可解釋率",
+    "鎖定終期推論程式"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
