@@ -1,6 +1,6 @@
 {
   "stage": "Stage 3",
-  "updated_utc": "2026-12-24T10:13:38.571083+00:00",
+  "updated_utc": "2026-12-24T10:14:25.327497+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -421,7 +421,15 @@
       },
       "oof_permutations": 1000,
       "blind_check_n": 84,
-      "feature_rows": 46052
+      "feature_rows": 46052,
+      "freeze_sha256": "8826b22f34024ac775be8c4162db9c347736211f6ab6e644850b68ceefc376a1",
+      "family_size": 1228,
+      "deploy_before_fusion": {
+        "fomc": "T0",
+        "football": "T0",
+        "market": "T0",
+        "quake": "T0"
+      }
     },
     "G2-C": "pending",
     "G3": "pending",
@@ -598,8 +606,9 @@
     "G2B-M-quake-UNIT-QR"
   ],
   "next": [
-    "凍結全部動態比較和權重並推送",
-    "開放區時外一次確認及核對收據"
+    "開放區四份時外確認",
+    "核對預測摘要與兩段比較表",
+    "第三階段報告及驗收"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
