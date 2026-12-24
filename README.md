@@ -3,6 +3,7 @@
 從真實公開資料檢驗傳統術數，將排盤一致性、預測增益、證據不足與統計等效分開處理。以一般人口模型或即時市場機率為基準，先登記研究設計，再看樣本外結果。所有說明以繁體中文撰寫。
 
 - [目前進度](PROGRESS.md) · [機器可讀狀態](state/PROJECT_STATE.json) · [研究規約](AGENTS.md)
+- [命理消融、天紀與飛星、神煞排名](reports/stage2_natal_ablation_and_shensha_ranking.md) · [命理特徵表](data/features/README.md)
 - [一般統計基準與同盤一致性](reports/stage1_track0_and_ceiling.md)
 - [排盤與競賽來源稽核](reports/stage0_engine_and_vault_audit.md) · [資料欄位及來源](data/discovery/README.md)
 - [公開抽樣規則](configs/zone1_design.json) · [時間向前與推斷方案](configs/validation_plan.json) · [實驗登記](experiments/forking_paths_ledger.jsonl)
