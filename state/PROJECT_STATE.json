@@ -1,6 +1,6 @@
 {
   "stage": "Stage 2",
-  "updated_utc": "2026-12-24T04:54:58.095309+00:00",
+  "updated_utc": "2026-12-24T04:59:34.437117+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -232,7 +232,97 @@
       "oof_completed": [
         "east_asian",
         "cura"
-      ]
+      ],
+      "grids": {
+        "annual": {
+          "standard": {
+            "keys": 8291,
+            "changed": 0,
+            "points": 99528,
+            "varying": 446
+          },
+          "leap": {
+            "keys": 8291,
+            "changed": 1027,
+            "points": 99528,
+            "varying": 446
+          }
+        },
+        "cura": {
+          "standard": {
+            "keys": 9720,
+            "changed": 0,
+            "points": 19440,
+            "varying": 416
+          },
+          "apparent": {
+            "keys": 9720,
+            "changed": 2104,
+            "points": 19440,
+            "varying": 416
+          },
+          "zi": {
+            "keys": 9720,
+            "changed": 281,
+            "points": 19440,
+            "varying": 416
+          },
+          "boundary": {
+            "keys": 9720,
+            "changed": 2671,
+            "points": 58320,
+            "varying": 416
+          },
+          "leap": {
+            "keys": 9720,
+            "changed": 155,
+            "points": 19440,
+            "varying": 416
+          }
+        },
+        "east_asian": {
+          "standard": {
+            "keys": 1564,
+            "changed": 0,
+            "points": 18768,
+            "varying": 378
+          },
+          "leap": {
+            "keys": 1564,
+            "changed": 25,
+            "points": 18768,
+            "varying": 378
+          }
+        },
+        "occupation": {
+          "standard": {
+            "keys": 1139,
+            "changed": 0,
+            "points": 13824,
+            "varying": 383
+          },
+          "leap": {
+            "keys": 1139,
+            "changed": 367,
+            "points": 13824,
+            "varying": 383
+          }
+        },
+        "wikidata": {
+          "standard": {
+            "keys": 8583,
+            "changed": 0,
+            "points": 103044,
+            "varying": 384
+          },
+          "leap": {
+            "keys": 8583,
+            "changed": 1350,
+            "points": 103044,
+            "varying": 384
+          }
+        }
+      }
     },
     "G2-B": "pending",
     "G2-C": "pending",
@@ -240,7 +330,6 @@
     "G4": "pending"
   },
   "active_hypotheses": [
-    "G2A-GRID",
     "G2A-M-annual-H2H-Tianji",
     "G2A-M-annual-H2H-classic",
     "G2A-M-annual-R1-Feixing",
@@ -403,13 +492,12 @@
     "G2A-M-wikidata-UNIT-SH",
     "G2A-M-wikidata-UNIT-SS",
     "G2A-M-wikidata-UNIT-TJ",
-    "G2A-M-wikidata-UNIT-ZP",
-    "G2A-SKY"
+    "G2A-M-wikidata-UNIT-ZP"
   ],
   "next": [
-    "完成其餘三個命理任務及整族校正",
-    "核驗乾淨提交後固定所有比較",
-    "逐來源申領開放區時外段"
+    "完成其餘命理外窗與置換",
+    "檢查校正分母及推送凍結",
+    "時外盲推論"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

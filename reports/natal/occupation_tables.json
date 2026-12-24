@@ -1,0 +1,20 @@
+{
+  "occupation_atlas.parquet": {
+    "rows": 1139,
+    "columns": 489,
+    "sha256": "de0e10ac544202b87af6e87bd84c84f31718883d1cb25a497219c51cb56b5599",
+    "distributed": true
+  },
+  "occupation_sky.parquet": {
+    "rows": 1139,
+    "columns": 119,
+    "sha256": "d74209199a4eeda6a65201575c4c6b02d6b92c2119562425c63d1b78e12fe12c",
+    "distributed": true
+  },
+  "occupation_index.parquet": {
+    "rows": 24744,
+    "columns": 1,
+    "sha256": "e8a877f1d7696aab03ff7204f46b4f64a6e6892edc97ef4f516b058dfd04af36",
+    "distributed": true
+  }
+}

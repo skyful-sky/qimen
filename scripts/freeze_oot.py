@@ -102,6 +102,7 @@ def freeze(stage):
             ("configs/", "src/qimen_lab/", "experiments/", "models/", "scripts/")
         )
         or name.startswith(f"reports/{stage}/")
+        or name in ("package.json", "package-lock.json", "pyproject.toml")
     }
     write_once(
         manifest(stage),

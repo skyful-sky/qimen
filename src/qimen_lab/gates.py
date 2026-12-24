@@ -55,6 +55,8 @@ def next_stage_allowed(root: Path, gate: str, evidence: dict) -> bool:
                 return False
     if gate == "G1" and not first_stage_evidence(root, state):
         return False
+    if gate in ("G2-A", "G2-B") and not model_stage_evidence(root, state, gate):
+        return False
     return synced(root)
 
 
@@ -105,3 +107,84 @@ def first_stage_evidence(root: Path, state: dict) -> bool:
     ledger = read_events(root / "experiments/forking_paths_ledger.jsonl")
     ids = [e["exp_id"] for e in ledger if e["exp_id"].startswith("G1-")]
     return len(set(ids)) >= 14 and all(ids.count(i) == 2 for i in set(ids))
+
+
+def model_stage_evidence(root: Path, state: dict, gate: str) -> bool:
+    """只讀摘要，核對事前清單、時外申領、模型與實際檢定數。"""
+    import hashlib
+    from qimen_lab.ledger import read_events
+
+    if (
+        gate not in ("G2-A", "G2-B")
+        or not state.get("vault_sealed")
+        or state.get("unseal_count") != 0
+    ):
+        return False
+    section, trial = ("natal", "G2A") if gate == "G2-A" else ("dynamic", "G2B")
+    evidence = state["gates"][gate]
+
+    def read(name):
+        return json.loads((root / name).read_bytes())
+
+    def digest(path):
+        return hashlib.sha256((root / path).read_bytes()).hexdigest()
+
+    folder = Path("reports") / section
+    frozen = f"configs/{section}_oot_freeze.json"
+    if not (root / frozen).is_file() or digest(frozen) != evidence.get("freeze_sha256"):
+        return False
+    config = read(frozen)
+    design = read(f"configs/{section}_trials.json")
+    if set(config["datasets"]) != set(design) or (
+        gate == "G2-A"
+        and not 300 <= len(read("configs/natal_rules.json")["rules"]) <= 500
+    ):
+        return False
+    for split in ("oof", "oot"):
+        total = 0
+        for name in design:
+            r = read(folder / f"{name}_{split}.json")
+            if r["permutations"] != 1000 or r["baseline"]["n"] <= 0:
+                return False
+            if split == "oot":
+                claim = read(f"state/oot_{section}_{name}.json")
+                mark = read(f"state/oot_{section}_{name}_pred.json")
+                meta = read(f"data/discovery/manifests/{name}.json")["parts"]["oot"]
+                if not (
+                    claim["freeze_sha256"]
+                    == r["freeze_sha256"]
+                    == digest(frozen)
+                    == mark["freeze_sha256"]
+                    and claim["data_sha256"] == meta["sha256"]
+                    and mark["prediction_sha256"] == r["prediction_sha256"]
+                    and r["baseline"]["n"]
+                    == mark["n"]
+                    == meta["rows"] * (2 if name == "quake" else 1)
+                ):
+                    return False
+            if set(r["models"]) != {
+                k for k in design[name]["trials"] if not k.startswith("UNIT-")
+            }:
+                return False
+            if set(r["rules"]) != {
+                v for g in design[name]["units"].values() for v in g
+            }:
+                return False
+            total += len(r["models"]) + len(r["rules"])
+            path = f"models/{section}/{name}.json"
+            if digest(path) != config["files"].get(path):
+                return False
+        if total != evidence.get("family_size") or total != config["family_size"]:
+            return False
+        for kind in ("models", "rules"):
+            p = root / folder / f"{kind}_{split}.tsv"
+            if not p.is_file() or not {"holm", "bh", "tost_holm", "perm_p"}.issubset(
+                p.read_text().splitlines()[0].split("\t")
+            ):
+                return False
+    ids = [
+        e["exp_id"]
+        for e in read_events(root / "experiments/forking_paths_ledger.jsonl")
+        if e["exp_id"].startswith(trial + "-")
+    ]
+    return bool(ids) and all(ids.count(i) == 2 for i in set(ids))

@@ -1,0 +1,20 @@
+{
+  "annual_atlas.parquet": {
+    "rows": 8291,
+    "columns": 489,
+    "sha256": "7f3cda57316ce09f16e2679b8f9424a7f0b1b3ba74283dbb7f892b869b4a9c4b",
+    "distributed": true
+  },
+  "annual_sky.parquet": {
+    "rows": 8291,
+    "columns": 119,
+    "sha256": "267754e14000987bea0abcfb01a263295cdc09f9a9953668e2e613bb51be15b8",
+    "distributed": true
+  },
+  "annual_index.parquet": {
+    "rows": 67013,
+    "columns": 1,
+    "sha256": "14a6bca9845f91e80627e4ec630a92a953caed122cf5a4c66abde1c72cd86f4e",
+    "distributed": true
+  }
+}

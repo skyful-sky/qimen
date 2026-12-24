@@ -70,6 +70,9 @@ def check_commit(stage):
     )
     required = {
         "experiments/forking_paths_ledger.jsonl",
+        "package.json",
+        "package-lock.json",
+        "pyproject.toml",
         "configs/school_params.yaml",
         "configs/learning_plan.json",
         "src/qimen_lab/research/custody.py",
@@ -85,7 +88,17 @@ def check_commit(stage):
             and not p.is_symlink()
             and p.resolve().is_relative_to(ROOT)
             and p.parts[len(ROOT.parts)]
-            in ("src", "scripts", "configs", "models", "experiments", "reports")
+            in (
+                "src",
+                "scripts",
+                "configs",
+                "models",
+                "experiments",
+                "reports",
+                "package-lock.json",
+                "package.json",
+                "pyproject.toml",
+            )
             and sha256(p) == ref,
             "凍結版本不符",
         )
