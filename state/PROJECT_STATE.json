@@ -1,6 +1,6 @@
 {
   "stage": "Stage 2",
-  "updated_utc": "2026-12-24T05:04:08.274259+00:00",
+  "updated_utc": "2026-12-24T05:04:48.713681+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -343,7 +343,10 @@
         "passed": 0,
         "equivalent_model_contrasts": 24,
         "equivalent_single_tests": 1883
-      }
+      },
+      "freeze_sha256": "f2483056ab5defd69475d52ef4ef987e8b7f3a7ab9a82f540d0ff89f210af9f5",
+      "family_size": 2269,
+      "development_revision": "fdf3cbe7f2a00665aa6836df3aff8662712e3b52"
     },
     "G2-B": "pending",
     "G2-C": "pending",
@@ -516,9 +519,8 @@
     "G2A-M-wikidata-UNIT-ZP"
   ],
   "next": [
-    "先凍結並推送命理模型、曆法及程式",
-    "開放區時外盲推論",
-    "校正、神煞與天紀對飛星報告"
+    "按凍結版本一次確認命理時外段",
+    "核對時外摘要與天紀、飛星及神煞報告"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

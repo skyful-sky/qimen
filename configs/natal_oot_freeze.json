@@ -1,0 +1,297 @@
+{
+  "datasets": {
+    "annual": {
+      "deploy_before_fusion": "T0",
+      "inner_choice": "no-SS",
+      "model": "models/natal/annual.json",
+      "n": 39498,
+      "search_closed": "預登記方案已用盡",
+      "trials": [
+        {
+          "qualifies": false,
+          "stale": 1,
+          "tag": "leap"
+        },
+        {
+          "qualifies": false,
+          "stale": 2,
+          "tag": "no-SS"
+        },
+        {
+          "qualifies": false,
+          "stale": 3,
+          "tag": "no-aux"
+        }
+      ]
+    },
+    "cura": {
+      "deploy_before_fusion": "T0",
+      "inner_choice": "boundary",
+      "model": "models/natal/cura.json",
+      "n": 5733,
+      "search_closed": "達五次界限",
+      "trials": [
+        {
+          "qualifies": false,
+          "stale": 1,
+          "tag": "apparent"
+        },
+        {
+          "qualifies": false,
+          "stale": 2,
+          "tag": "zi"
+        },
+        {
+          "qualifies": false,
+          "stale": 3,
+          "tag": "boundary"
+        },
+        {
+          "qualifies": false,
+          "stale": 4,
+          "tag": "leap"
+        },
+        {
+          "qualifies": false,
+          "stale": 5,
+          "tag": "no-SS"
+        }
+      ]
+    },
+    "east_asian": {
+      "deploy_before_fusion": "T0",
+      "inner_choice": "no-SS",
+      "model": "models/natal/east_asian.json",
+      "n": 970,
+      "search_closed": "預登記方案已用盡",
+      "trials": [
+        {
+          "qualifies": false,
+          "stale": 1,
+          "tag": "leap"
+        },
+        {
+          "qualifies": false,
+          "stale": 2,
+          "tag": "no-SS"
+        },
+        {
+          "qualifies": false,
+          "stale": 3,
+          "tag": "no-aux"
+        }
+      ]
+    },
+    "occupation": {
+      "deploy_before_fusion": "T0",
+      "inner_choice": "no-SS",
+      "model": "models/natal/occupation.json",
+      "n": 14420,
+      "search_closed": "預登記方案已用盡",
+      "trials": [
+        {
+          "qualifies": false,
+          "stale": 1,
+          "tag": "leap"
+        },
+        {
+          "qualifies": false,
+          "stale": 2,
+          "tag": "no-SS"
+        },
+        {
+          "qualifies": false,
+          "stale": 3,
+          "tag": "no-aux"
+        }
+      ]
+    },
+    "wikidata": {
+      "deploy_before_fusion": "T0",
+      "inner_choice": "no-SS",
+      "model": "models/natal/wikidata.json",
+      "n": 50611,
+      "search_closed": "預登記方案已用盡",
+      "trials": [
+        {
+          "qualifies": false,
+          "stale": 1,
+          "tag": "leap"
+        },
+        {
+          "qualifies": false,
+          "stale": 2,
+          "tag": "no-SS"
+        },
+        {
+          "qualifies": false,
+          "stale": 3,
+          "tag": "no-aux"
+        }
+      ]
+    }
+  },
+  "family_size": 2269,
+  "files": {
+    "configs/annual_plan.json": "414a3d06f5a12dff4b31b04f532e2285793edfa7f1a9016f78da7efc688de776",
+    "configs/cura.sha256.json": "87209cf955d3e74d1cd21ee0afb0dd1b774e229032c888cf20e607c68388d655",
+    "configs/east_asian.sha256.json": "413771a67790c6edb0830a80968bd22b664c8ad657a22a0effba573049a760ae",
+    "configs/fomc.sha256.json": "6eff4c91e61c1a362072b3e97d6215fb3957d608a6e64b90cb970c32535fae58",
+    "configs/football.sha256.json": "14054746c8133efa1a4494eee97a31a402979cc57f9527e97db6a99f66346e48",
+    "configs/g0_protocol.json": "2496c8f921d858cb4cfef90efb0e37d00aca77f4a405b6b9a8d6c75f5fe06dfb",
+    "configs/learning_plan.json": "2ee3967bdbab74e98ccb5a6454cc88c5e87a1c597fa203b3999e4ba87d9d4359",
+    "configs/market.sha256.json": "75b1fa15572bc50e95dc80ffa5a2ef69c8bad29b01054ac243da9ac2de280b4a",
+    "configs/market_sample.json": "6614316c10e931804d7a7061ebd77e0f4653760b51464b98efe5432831f4514f",
+    "configs/metaculus.sha256.json": "a1c5fa414532a03b6e2e3ecf7432332711b3650d8a181be614b04bac76f5f3d7",
+    "configs/natal_design.json": "825f568068a646c8e451b9d9d02276ad2ebd5ba2d9a583995fac8e178b3e07f1",
+    "configs/natal_rules.json": "209d9c3be49b8906d947157b27eb14fc1f3295feec5a2b02b25f18d8af7951a7",
+    "configs/natal_sources.lock.json": "2528d497615163348081c6c6b8bb9afd99230631f50093a463b489794108ae92",
+    "configs/natal_trials.json": "4cb0f94dfff99011b06b1d543e69cc5edace99aa0518dab8beae78bc129b3b9e",
+    "configs/negative_controls.json": "18b354d8e64c6e1d0a322662d78958eb71f56060f806f1a2f20aa436a6206a1d",
+    "configs/occupation.sha256.json": "8a98be68ac5b997508c4be885f1f7667affdd3de0749dc65d9c7c7a43c9c6308",
+    "configs/occupation_plan.json": "f8b07e64f6f4e11f7fe3b62dbf80c4cf511c91bfebb13e30c3c85a8800d0bf71",
+    "configs/official_policy.json": "dd550e1c632ca6fa2173cc48b3fcb6b5d036bcd42f13cca14fc8d033179942cf",
+    "configs/option_schema.tsv": "57271e9698d341b821b2e726a45e496a5a41ab19b2b2e4116aad3fdc90101dae",
+    "configs/organizer.lock.json": "82edd4870b0b3282d08a3d54350249921806dc3e5bebdbaa8c199f3d83db30e1",
+    "configs/parser_protocol.json": "842547eeb0577c6aae428af00a75b7594a0ae8ee285d937081fdaa79ea69a997",
+    "configs/python312.constraints.txt": "931eafd0e8676756872e08a3fe7be3e465f8b32d8ae3375da40ffec5f40dab32",
+    "configs/quake.sha256.json": "d6b235646fbb8dd26fe5fb3fb38003e31c194b83c2b655a845b12e40f545903c",
+    "configs/school_params.yaml": "72b3d027d5d10b6da75206aa51a1192278c7a7a34cd84b3fc5daa167e6f0d8aa",
+    "configs/sources.lock.json": "f23f621144f46f44498ddb148fe394314ffd7b1e2431082c09257cc6cced648c",
+    "configs/statements.sha256.json": "3141f4f54884aaa2868b5d9ac97410c6b5c74e546e8e629e29f198daf85fcf71",
+    "configs/tianji_conditions.json": "504115332dbdeca6306efbd27878174882a0ce5366b45600328a67c3dc71f1c0",
+    "configs/validation_plan.json": "7d7baf212ae7e53d7d253e0b3e02f6d07d23fadae465099913130b095b6308ec",
+    "configs/venues.sha256.json": "f8e37a45c3a3a7f3c278b562f4131b17f63d5662f9e7ea40335ebf741102247b",
+    "configs/wikidata.sha256.json": "3b8f0dfca882fc988ba094931f0ceb58ca6355d74603eb3d31b5f93675a7fd76",
+    "configs/zone1_design.json": "4fb66ef1a041b14416f8c9537f5082dc656d1410d21ac7378feed3ca3b7cdb9a",
+    "experiments/forking_paths_ledger.jsonl": "4eb5a42e21615cc094ae72a9ebeff81729513b8ccd71c3cd8930f474d4de4aec",
+    "models/natal/annual.json": "6599ade99743d8d549474f2a69efe74e07317ada678337d436316a55753ad6d8",
+    "models/natal/cura.json": "fcab6234f549cfc9f6a9c01f8f55eac3a40b7cca1b7a612a8e714fddb6cd4ac6",
+    "models/natal/east_asian.json": "9e4df21a02415bb56b3e269cfb9c10b5be7810a7aa3c9137c879eac520fe07e1",
+    "models/natal/occupation.json": "bc26325a9501ff425282b91f0b01f0a4d9fdaac7c126bc30df873774c7417300",
+    "models/natal/wikidata.json": "1ca379a1ff206b31c716bf13076c6ec9da4d768a876aa73716ebf5328776e66e",
+    "package-lock.json": "e6404e7a9103d2751c1088cf58e9e579076428e6dc20df6885f666909d31736d",
+    "package.json": "0210726aedf8277833e21142f2707c2dca8bbcd49f70aa21cc08ff684ee5502e",
+    "pyproject.toml": "2a155752dcbcd22df4f489e06ef8b835d5dcdd26b091c6f30a816dde3e6ea9f0",
+    "reports/natal/annual_features.json": "c6338e5271d5c94a1621d70c278721ed08b4c3c18f620f1df95180359fd88896",
+    "reports/natal/annual_inner.json": "1cfddb84aeb77164ae662130fa84b59d9f951902556db615d41055b3a7a4709f",
+    "reports/natal/annual_oof.json": "56d7aab6e24e158c242be28ccf38997f2f32113c7f4b9cc83998613df668ad19",
+    "reports/natal/annual_tables.json": "673a78bc8a6f538d070ebbf93b69a439647b491493e34a8baa1ec197931ca45e",
+    "reports/natal/cura_features.json": "12d0fd6358f8d79335c09aa10867c5fb13a4831b210ca836971c6c3a4c247830",
+    "reports/natal/cura_inner.json": "df644d14d0ae6996c3d604a2dd6d09b0570b224fdf3432d16570ad04755172b9",
+    "reports/natal/cura_oof.json": "cfb00b02786243c8d0fdfdea8c540a6990a3e17c2e182466f2e5dda14e929aa9",
+    "reports/natal/cura_tables.json": "5efdee24312ae420db00339cec5c384be46792ea212c951f691d7fad1697163b",
+    "reports/natal/east_asian_features.json": "55cdbb86be1d1d6a5b15da8b7da2bb7e10fa26ba25859afc0176b2597daa427e",
+    "reports/natal/east_asian_inner.json": "d2fe244615432af55c0590908595a471919da79fd995933b907d473a4c3b814d",
+    "reports/natal/east_asian_oof.json": "b812a69965537becf7a66d3ab7aae6e2556e0a587a4f2f295627967e73002ab5",
+    "reports/natal/east_asian_tables.json": "467a56c53c7320bf9ce54499afcf1782099cfb1798458802ee36eab30d519065",
+    "reports/natal/fit_checks.json": "8d6e659f71c7b8501ee05f7d58db2b798b33c288e8ae1734f04883929e733dee",
+    "reports/natal/forecast_checks.json": "979d4ea5267ba06f999fadf32a35d23b8b5ac1822665f17a2472ab08d6d29c1b",
+    "reports/natal/occupation_features.json": "8a637bdea05ae11698c1d289cf400370e3bcb6e9ea0675b4ec7167cfe488b5e1",
+    "reports/natal/occupation_inner.json": "e347b84c8fa7fef70354e967598b763451201889fb44fa3a69e2f30e1a737a5c",
+    "reports/natal/occupation_oof.json": "552cedb41202c13da09dc62c5c02a9ba9e0c4aeab239a0c3355e55dcf717be49",
+    "reports/natal/occupation_tables.json": "f36a0f4cb3af99d9eb4432ac867ab85a13947dbb1bed44f3d4d795a357d3718a",
+    "reports/natal/wikidata_features.json": "8b7a05a5525352c3a7e359f45e926ed97f8da2f7734b54dd60620776a8abfbea",
+    "reports/natal/wikidata_inner.json": "c1156d0598076fed0b66967715706669b6d6cddfdd3f0121cd21d395ff5d8bbc",
+    "reports/natal/wikidata_oof.json": "3964d3e18d5a1357d1b2b9cd09beee44a22232e29d6f574daffb40764f80de2a",
+    "reports/natal/wikidata_tables.json": "85bb315a722edee44c6f5c03173865fb963c9a098e6b02857697c52ef5662d72",
+    "scripts/advance_stage.py": "58c0229bbe9afe720807d5cce3dba759c9814b9d82808c20172bae6edf2acf0c",
+    "scripts/audit_controls.py": "f5e7fe74b8630c5ad398eb11969584fc30630f050823b04f2c44417701a65a71",
+    "scripts/audit_liuren.py": "4d55b6a6608efb4f8ac935e7730f6ff58e7729b28ad8d705860773edc35a530f",
+    "scripts/audit_natal_keys.py": "9d4fc70bf95bbb7b9a9e654a4d32e9144e071a142e79dfb0d16d03055a287d66",
+    "scripts/audit_natal_sources.py": "11379a19aff05f9ec890e3e0644ecd6b9820858317cbf71a401eef80c6704f70",
+    "scripts/audit_parser.py": "85e7edb24cfe8d4c267921d0f861ebe49a67dfc0db3fb94c07bbbf4814848820",
+    "scripts/audit_pillars.py": "54fd1a3c56104cb433fbe2c3ec03e6e3b67593d5b2314f38d11e29727f8af6a2",
+    "scripts/audit_qimen.py": "71c5927ba72818f44d86665266b2e0c2b308ee0c1ec817aca58ca305d17b931f",
+    "scripts/audit_references.py": "b0a7bef154f4d2244f46a781ed6acf1b829cd7db988125cbfabe54b49cc5224e",
+    "scripts/audit_repository.py": "fa01df82b8815980a29098dc6314fb7544f9f358e828cb3086a3a12341b06491",
+    "scripts/audit_tianji.py": "c1723adc00bb31a2708b27293abe84a56bd9ac6e89cb82341fa033ac40ce1adb",
+    "scripts/audit_ziwei.py": "d2beb7bcd7c26dfc7ee9be47b2b5a6a077b9de8d44eaf7c3dec851a7762cc69f",
+    "scripts/bootstrap_baselines.py": "1ee63d533f974d5d8b6fdfc604c9daa04ec9464102c7d72dab73ac70cf27e294",
+    "scripts/build_natal.py": "9a793a29c450f8d4e0b61ce4a79a3e03edca9de0333743875ba4afc21671c126",
+    "scripts/check_natal_inference.py": "30ebf00bae05f7f8e4c61cca9697d865a36d69a409924839c566f153f337a9ba",
+    "scripts/compile_natal_rules.py": "701c083beaf3e7922bdd0503f379b9c54a252e7ab04a89fba47ea3dab1a01789",
+    "scripts/confirm_oot.py": "65516da39e19048fa6555d6eb998dd4895b085994cab4df072a827f3af24c290",
+    "scripts/fetch_data.py": "cc45e27b147b1c9e9514ec155cb8e25d167d98b83624365497bbba97acb83dd4",
+    "scripts/freeze_oot.py": "a905fa818b658b5d09857be053b21fc28171936bd13e010fe7cd2971687cf412",
+    "scripts/natal_bazi_cache.py": "419fc1f1c45a70d5a86c2e8b0530f170714aa7ac52b79864eda0ff9edfd4bf44",
+    "scripts/natal_cache.py": "3b253e2d1e0806e9a8ad7a5c017630cf8f26bdf36d777d35760a6d29332d1fb8",
+    "scripts/natal_features.py": "df738f3296aa4488204051cbe697a06c0bbeaca2653bcf819fc9924ce644fc25",
+    "scripts/natal_memo.ts": "3840f745f61eba91ded4b55c7afc1903ad6690b7ce92d989ae8e89a3a6ae2452",
+    "scripts/natal_mingyu.ts": "f234a44be73bcf711ab76536f0739b49c07f563a1c62025b7d063b043bf1a304",
+    "scripts/natal_tianji.ts": "02e01081499d7e7e9d2ea9798d03c8bf4e6b1c4166069c1447fb1ba3f87039d7",
+    "scripts/prepare_discovery.py": "ada72dfde6f675c494478b6f36fcab1708e8e5bc52688edaf1312d56159c6475",
+    "scripts/register_natal.py": "7dd5887d8d09d402fb645d852ce4a86835484c4b3d5a8a49943cae81c11e3226",
+    "scripts/report_natal.py": "e2203a4489bbc79922b98137a97a865e128a15fcd23cab65e0a92eef15cd086b",
+    "scripts/report_stage1.py": "9a3e178bbd90e6e9b89f61bcb6c22dc9b41350c491bbc5cdc21f5da35368a100",
+    "scripts/run_baselines.py": "b2fff41d5c09360ccdf7e7d275e2e3779776a08f658992dd60a4e95be321b16a",
+    "scripts/run_discovery.py": "3d5672124123688bdfed73e463e01b6fd49403a2064d14898f42fd445ccd6026",
+    "scripts/seal_contest.py": "0008d9b39b89f3ce3c6fc9a54bade9d83037a44d0a1ea3a88403b320f6e545a5",
+    "scripts/seal_discovery.py": "a18db5515abffe187669c2e2dba9ac9379ea6d71633aa7caa880e4404cef1b25",
+    "scripts/tianji.ts": "a3bbdd57823dd6dc13ba460943361780b0d02ca3e5df9f3bde3aaea5981e965e",
+    "scripts/unseal_vault_once.py": "5ff23f67bf8e72d5f18c8949d92dc8bd9eff302a7413ace6179bce80f1aa4de0",
+    "scripts/verify_discovery_fit.py": "3992240fe1786fd214e8a336188512691ac16ef209248a8bf475b941a45907fd",
+    "scripts/verify_natal_tables.py": "4c722d816309c56679abb1ee0ea4ab0a3e9749e24d691b1f36a7b9aab15576ab",
+    "scripts/verify_public.py": "37c18dc43318a065f3805e696758357f6a312bea08a01fe7f734a921f452cb6b",
+    "src/qimen_lab/__init__.py": "146d36b6524e8786281762d993c23bbd667700fb73a217bb88cce98a594e2213",
+    "src/qimen_lab/bridge.py": "2eb58ef091bf63f24d93611fd302bd02caa2111adb34e78b3f4ac2d498fe5e5b",
+    "src/qimen_lab/calendar.py": "709cb3ce3da86c7db9da99f60308b3cba32548df0185a0609d14041d4d2ba61e",
+    "src/qimen_lab/contest.py": "1596781d5cfb33b2f2d483cb81a2dc077c5bc8632ccecaf4a7287f427ed5527b",
+    "src/qimen_lab/data/__init__.py": "2da87808ac969c947cb5983f652b2a21986666223f7dcdf53ea010b7ef89f797",
+    "src/qimen_lab/data/common.py": "e932c1649cbb5a9be977876ef00332e1a8145e15c06ff6a200a7da63f5e609a0",
+    "src/qimen_lab/data/custody.py": "b4b7eb254ee11b0158bc1d98cbf63ed02bcd87ea382652b57a2d6100a5af4208",
+    "src/qimen_lab/data/dynamic.py": "9788d0f1d87a811eb44e142f9ddf41a28c28dbbc38bb8575db4e194568ba592e",
+    "src/qimen_lab/data/feeds.py": "1265e558c98414bd41c8efdd605ad2007fce6c64534f2d111daf05e61bee5c70",
+    "src/qimen_lab/data/fomc.py": "7eb472df117a294fc6176a90357306e1f48efd6edaad292c8dae7934febda4cd",
+    "src/qimen_lab/data/market.py": "b293b24a54c9940e6424012cfcecd9706b3663f813c7e7d4cd97b80e9153c2bd",
+    "src/qimen_lab/data/metaculus.py": "1f4abbe0d6d4b6b4439a01de7123e084b8f519a90e60c47b9229c38e23ce9cad",
+    "src/qimen_lab/data/natal.py": "9a96d65b0735edc4f59b6aad90bfdba6add3756c8e2e903023dc733d0492ee94",
+    "src/qimen_lab/data/occupations.py": "c2345cc3599ce452ef5a477be23c72cbb70944b7495f078ff837c084be3c569a",
+    "src/qimen_lab/data/reproduce.py": "5f0f7b2bfd684b0e29b3344656cd03cfa2de6b4be7305ae0d5e53e18234668c7",
+    "src/qimen_lab/data/splits.py": "303cc8834ea7fcabcf94bf36c6cfdc217602713baaaadfb5cc2800aa39e6ab01",
+    "src/qimen_lab/data/wikidata.py": "a59f4ffce3c12249784d9b68baf5e6b95f03d9e2f059ef3ff96318b9f4174c29",
+    "src/qimen_lab/gates.py": "6f10ca8ffa65a9c3f08556f266c32211a0ef044222a89a773621734b261d506c",
+    "src/qimen_lab/ledger.py": "4d7d5e56482e8196b6e34a7ccfb091c6d1287576f426ee3077722796c05b16ab",
+    "src/qimen_lab/liuren.py": "73940bab94b166e7b065f58e45ae9a3c11151e0022835c723b9da54837548f8b",
+    "src/qimen_lab/liuyao.py": "ba44adcf4be995ba69b18838527f9330e20c003c92be50d7dc0a72d0a08eb9b7",
+    "src/qimen_lab/meihua.py": "fd0c7c1a7c6d547705afa7f5bc1652e33cefabf01856d27de9e1f6870a1bc97f",
+    "src/qimen_lab/natal/__init__.py": "6145f074b690d718c34d2e358cb4a434c4e8338b108cf652a128fb7c067499e8",
+    "src/qimen_lab/natal/almanac.py": "c153aaf47b001a049507fa3d22d993fde7294f3082853b6743a2896e564ac513",
+    "src/qimen_lab/natal/bazi.py": "706b5fdbda1b605f8d49d4b328598cb42944eebcac5137d7b8ebc27d1a384fc4",
+    "src/qimen_lab/natal/catalog.py": "7e2056485be7aed18b3d6d21b789ac0f578b29ab3868f1f13b2182c7cdf4ddb4",
+    "src/qimen_lab/natal/luck.py": "181c7c93a78848f371e17534041c52abf51d59dc6c66d3a8a6eb819a64851e62",
+    "src/qimen_lab/natal/matrix.py": "5dd7a93455f398f54f821c223479fa86773d1a643f1f8c686b5d5b8d400a1960",
+    "src/qimen_lab/natal/moments.py": "fbeab532f7d376b3f984d779f8b90cea6dd9210e3d46741b80533067ea5a920e",
+    "src/qimen_lab/natal/native.py": "0c8561e05426d5a1010093b33108b9faf4e95d729dc3ffbd68a6411645551f86",
+    "src/qimen_lab/natal/notes.py": "5fa8fb845129a0d9217bcd88e09aa5ec060a59d3ffda3c91bc50dc35436ee3a8",
+    "src/qimen_lab/natal/qimen_features.py": "7a2616de0137817d5a6c0a8ee6c3297df42da77542bf59306976be9e21ef6649",
+    "src/qimen_lab/natal/sources.py": "7d7b9de611eeb45203552bb292372c24359ca5c1ea3e5216d2473d7e7c2ead05",
+    "src/qimen_lab/natal/ziwei_features.py": "96ef7c2056f7e6beca6ddbfa06d3ebb2f44e8e6aaa61df3fb3ac4ba3dd7039ad",
+    "src/qimen_lab/official_keys.py": "8c6553c134573864b614c9309bb2f832a7616cfdd84d5c929791860a1617a453",
+    "src/qimen_lab/option_filter.py": "01d93b5b73501ec8c5a4fd3309f79c68cc1809cdea441084033bb6fb0d711d6a",
+    "src/qimen_lab/organizer.py": "05062b4056372400e85b8dbf276f520954435e1e445a6b6a8e071f9e9b98a561",
+    "src/qimen_lab/qimen.py": "115868bbdd06ff788edf5f4d6bb0610715b1c19caf11b437e1c75af7bdc8cb7c",
+    "src/qimen_lab/references.py": "73e1767de711988556baaa9bdfcc6bb19451db7a8aa4776de5aa53d1b12924a3",
+    "src/qimen_lab/research/__init__.py": "48c6030aaae8fe7c5d24ca453d4e92183f334c8c988227edc758729ddb39233b",
+    "src/qimen_lab/research/astronomy.py": "f5a47258ef3688763eeb8582469b13d69af6ecfafa0487cc3d0ee878a5084592",
+    "src/qimen_lab/research/baseline.py": "a852a34cafb77acd4d344fb2e082d79f1a079b3f4aaa8379873038d20f96baee",
+    "src/qimen_lab/research/charts.py": "4edc3ff11fb18f4fbeff513998205f2b3e1a122b7a0b2f4d19673d04ca2b9e61",
+    "src/qimen_lab/research/confirmation.py": "051f63bb585ad70e3f4ed8681fe8b91afe67a3e9883bedbaf6a537051f850840",
+    "src/qimen_lab/research/controls.py": "fe8a8920f21961c8c1ed8a06a39fb9c188e270b5603b273619ee4dd2975ca844",
+    "src/qimen_lab/research/custody.py": "66b865cda9ffc28773dbeaecf08885dce41f4af12af44eb22eb1842199eab581",
+    "src/qimen_lab/research/evaluation.py": "48423cb06b73a388425bfc1f630ab4f9762a46094a6ddd783693db110fa49b9f",
+    "src/qimen_lab/research/execution.py": "6996a407e389df56229708d59df6ce9f0d773acd6441acb516ce08e187ce2657",
+    "src/qimen_lab/research/models.py": "d9d48375f92989fe9ecf2cd2930e941f5cec0e5ea7d7d26d311cc16d7d5c3f9a",
+    "src/qimen_lab/research/sparse.py": "8ccfbc5cd9b34866cf6b642f7d0b79bd6a430435e0d43140499026be46ce7f15",
+    "src/qimen_lab/research/statistics.py": "0708d5d70fc822b3fedde55dcdb4a92c5e8539b4a12b312ddc9f76373b4e377a",
+    "src/qimen_lab/research/study.py": "610110303418684b492f74f02f5fc286a5e83419ce3256fdcf280ce4736087de",
+    "src/qimen_lab/research/summary.py": "a2ce9780bdec059713c948cb735dafca27fbd4b753c1a8518615e2e0cc9ebc20",
+    "src/qimen_lab/rules.py": "5c0ae64b51fb50f1f31f433b1cfb9e04df49f24cb6baafebc61a669c91173866",
+    "src/qimen_lab/semantics.py": "3f831202ac04a93bcbbb65d5dd29692711513632570a12e1e44b7388082593d0",
+    "src/qimen_lab/sources.py": "bd46417592d1f2875096d3c2d4e4922df42e947ac78cc577050995f8f6bfe9cf",
+    "src/qimen_lab/vault.py": "e824657a13ea96ebef35224451bc222116d123cca3e39e9be36fce2839bf4967",
+    "src/qimen_lab/ziwei.py": "d928b579115ed7c5343b77ec41e722af2dc24438a8bbb22b19d6fd572a4e5cac"
+  },
+  "phase": "natal",
+  "train_git_sha": "fdf3cbe7f2a00665aa6836df3aff8662712e3b52"
+}
