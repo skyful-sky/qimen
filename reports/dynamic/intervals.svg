@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="1276" viewBox="0 0 984 1276" role="img">
+<title>動態任務對普通基準的 Brier 技能</title><desc>橫線為未校正的時間群組 95% 區間。各來源採不同橫軸範圍。橘色為時外確認，藍色為發現區折外。</desc>
+<rect width="100%" height="100%" fill="#f5f7f6"/>
+<g font-family="system-ui,sans-serif" fill="#153041">
+<text x="28" y="37" font-size="22" font-weight="700">動態任務對普通基準的 Brier 技能</text>
+<text x="28" y="67" font-size="14">橫線為 95% 區間。各來源分開定標，數值右移表示改善。</text>
+<circle cx="744" cy="34" r="6" fill="#547293"/><text x="758" y="40" font-size="16">折外</text>
+<circle cx="846" cy="34" r="6" fill="#a4451a"/><text x="860" y="40" font-size="16">時外</text>
+<rect x="16" y="86" width="952" height="271" rx="10" fill="#ffffff"/>
+<text x="31" y="114" font-size="17" font-weight="600">足球主勝</text>
+<text x="800" y="114" font-size="13">折外</text><text x="891" y="114" font-size="13">時外</text>
+<path d="M250.0 128v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="250.0" y="117" font-size="12">-0.0110</text>
+<path d="M370.0 128v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="370.0" y="117" font-size="12">-0.0055</text>
+<path d="M490.0 128v192" stroke="#80929a"/>
+<text text-anchor="middle" x="490.0" y="117" font-size="12">+0.0000</text>
+<path d="M610.0 128v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="610.0" y="117" font-size="12">+0.0055</text>
+<path d="M730.0 128v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="730.0" y="117" font-size="12">+0.0110</text>
+<text x="32" y="151" font-size="15">標準偏移</text>
+<path d="M383.6 139H472.3" stroke="#547293" stroke-width="2.5"/>
+<circle cx="428.0" cy="139" r="4" fill="#547293"><title>標準偏移 -0.002843，-0.004875 至 -0.000810</title></circle>
+<text x="845" y="151" font-size="14" text-anchor="end" fill="#547293">-0.00284</text>
+<path d="M267.1 153H425.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="346.1" cy="153" r="4" fill="#a4451a"><title>標準偏移 -0.006598，-0.010217 至 -0.002978</title></circle>
+<text x="938" y="151" font-size="14" text-anchor="end" fill="#a4451a">-0.00660</text>
+<text x="32" y="199" font-size="15">內窗選擇</text>
+<path d="M401.7 187H495.8" stroke="#547293" stroke-width="2.5"/>
+<circle cx="448.8" cy="187" r="4" fill="#547293"><title>內窗選擇 -0.001890，-0.004045 至 +0.000265</title></circle>
+<text x="845" y="199" font-size="14" text-anchor="end" fill="#547293">-0.00189</text>
+<path d="M273.9 201H442.9" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="358.4" cy="201" r="4" fill="#a4451a"><title>內窗選擇 -0.006032，-0.009906 至 -0.002158</title></circle>
+<text x="938" y="199" font-size="14" text-anchor="end" fill="#a4451a">-0.00603</text>
+<text x="32" y="247" font-size="15">替身剪枝</text>
+<path d="M490.0 235H490.0" stroke="#547293" stroke-width="2.5"/>
+<circle cx="490.0" cy="235" r="4" fill="#547293"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="845" y="247" font-size="14" text-anchor="end" fill="#547293">+0.00000</text>
+<path d="M490.0 249H490.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="490.0" cy="249" r="4" fill="#a4451a"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="938" y="247" font-size="14" text-anchor="end" fill="#a4451a">+0.00000</text>
+<text x="32" y="295" font-size="15">物理星曆</text>
+<path d="M405.6 283H492.9" stroke="#547293" stroke-width="2.5"/>
+<circle cx="449.2" cy="283" r="4" fill="#547293"><title>物理星曆 -0.001868，-0.003870 至 +0.000133</title></circle>
+<text x="845" y="295" font-size="14" text-anchor="end" fill="#547293">-0.00187</text>
+<path d="M398.4 297H563.9" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="481.2" cy="297" r="4" fill="#a4451a"><title>物理星曆 -0.000406，-0.004197 至 +0.003386</title></circle>
+<text x="938" y="295" font-size="14" text-anchor="end" fill="#a4451a">-0.00041</text>
+<rect x="16" y="369" width="952" height="271" rx="10" fill="#ffffff"/>
+<text x="31" y="397" font-size="17" font-weight="600">市場首項結算為是</text>
+<text x="800" y="397" font-size="13">折外</text><text x="891" y="397" font-size="13">時外</text>
+<path d="M250.0 411v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="250.0" y="400" font-size="12">-0.0990</text>
+<path d="M370.0 411v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="370.0" y="400" font-size="12">-0.0495</text>
+<path d="M490.0 411v192" stroke="#80929a"/>
+<text text-anchor="middle" x="490.0" y="400" font-size="12">+0.0000</text>
+<path d="M610.0 411v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="610.0" y="400" font-size="12">+0.0495</text>
+<path d="M730.0 411v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="730.0" y="400" font-size="12">+0.0990</text>
+<text x="32" y="434" font-size="15">標準偏移</text>
+<path d="M444.8 422H495.2" stroke="#547293" stroke-width="2.5"/>
+<circle cx="470.0" cy="422" r="4" fill="#547293"><title>標準偏移 -0.008243，-0.018627 至 +0.002142</title></circle>
+<text x="845" y="434" font-size="14" text-anchor="end" fill="#547293">-0.00824</text>
+<path d="M398.3 436H611.1" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="504.7" cy="436" r="4" fill="#a4451a"><title>標準偏移 +0.006044，-0.037846 至 +0.049934</title></circle>
+<text x="938" y="434" font-size="14" text-anchor="end" fill="#a4451a">+0.00604</text>
+<text x="32" y="482" font-size="15">內窗選擇</text>
+<path d="M440.5 470H487.6" stroke="#547293" stroke-width="2.5"/>
+<circle cx="464.1" cy="470" r="4" fill="#547293"><title>內窗選擇 -0.010694，-0.020416 至 -0.000971</title></circle>
+<text x="845" y="482" font-size="14" text-anchor="end" fill="#547293">-0.01069</text>
+<path d="M350.3 484H485.6" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="417.9" cy="484" r="4" fill="#a4451a"><title>內窗選擇 -0.029722，-0.057625 至 -0.001819</title></circle>
+<text x="938" y="482" font-size="14" text-anchor="end" fill="#a4451a">-0.02972</text>
+<text x="32" y="530" font-size="15">替身剪枝</text>
+<path d="M490.0 518H490.0" stroke="#547293" stroke-width="2.5"/>
+<circle cx="490.0" cy="518" r="4" fill="#547293"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="845" y="530" font-size="14" text-anchor="end" fill="#547293">+0.00000</text>
+<path d="M403.8 532H495.1" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="449.5" cy="532" r="4" fill="#a4451a"><title>替身剪枝 -0.016719，-0.035554 至 +0.002116</title></circle>
+<text x="938" y="530" font-size="14" text-anchor="end" fill="#a4451a">-0.01672</text>
+<text x="32" y="578" font-size="15">物理星曆</text>
+<path d="M460.0 566H616.3" stroke="#547293" stroke-width="2.5"/>
+<circle cx="538.1" cy="566" r="4" fill="#547293"><title>物理星曆 +0.019861，-0.012359 至 +0.052080</title></circle>
+<text x="845" y="578" font-size="14" text-anchor="end" fill="#547293">+0.01986</text>
+<path d="M455.6 580H728.3" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="592.0" cy="580" r="4" fill="#a4451a"><title>物理星曆 +0.042063，-0.014190 至 +0.098316</title></circle>
+<text x="938" y="578" font-size="14" text-anchor="end" fill="#a4451a">+0.04206</text>
+<rect x="16" y="652" width="952" height="271" rx="10" fill="#ffffff"/>
+<text x="31" y="680" font-size="17" font-weight="600">地震配對時點</text>
+<text x="800" y="680" font-size="13">折外</text><text x="891" y="680" font-size="13">時外</text>
+<path d="M250.0 694v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="250.0" y="683" font-size="12">-0.0060</text>
+<path d="M370.0 694v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="370.0" y="683" font-size="12">-0.0030</text>
+<path d="M490.0 694v192" stroke="#80929a"/>
+<text text-anchor="middle" x="490.0" y="683" font-size="12">+0.0000</text>
+<path d="M610.0 694v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="610.0" y="683" font-size="12">+0.0030</text>
+<path d="M730.0 694v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="730.0" y="683" font-size="12">+0.0060</text>
+<text x="32" y="717" font-size="15">標準偏移</text>
+<path d="M295.3 705H446.6" stroke="#547293" stroke-width="2.5"/>
+<circle cx="371.0" cy="705" r="4" fill="#547293"><title>標準偏移 -0.002976，-0.004867 至 -0.001085</title></circle>
+<text x="845" y="717" font-size="14" text-anchor="end" fill="#547293">-0.00298</text>
+<path d="M410.8 719H609.8" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="510.3" cy="719" r="4" fill="#a4451a"><title>標準偏移 +0.000507，-0.001981 至 +0.002995</title></circle>
+<text x="938" y="717" font-size="14" text-anchor="end" fill="#a4451a">+0.00051</text>
+<text x="32" y="765" font-size="15">內窗選擇</text>
+<path d="M326.4 753H479.4" stroke="#547293" stroke-width="2.5"/>
+<circle cx="402.9" cy="753" r="4" fill="#547293"><title>內窗選擇 -0.002177，-0.004090 至 -0.000265</title></circle>
+<text x="845" y="765" font-size="14" text-anchor="end" fill="#547293">-0.00218</text>
+<path d="M256.6 767H512.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="384.3" cy="767" r="4" fill="#a4451a"><title>內窗選擇 -0.002643，-0.005836 至 +0.000551</title></circle>
+<text x="938" y="765" font-size="14" text-anchor="end" fill="#a4451a">-0.00264</text>
+<text x="32" y="813" font-size="15">替身剪枝</text>
+<path d="M490.0 801H490.0" stroke="#547293" stroke-width="2.5"/>
+<circle cx="490.0" cy="801" r="4" fill="#547293"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="845" y="813" font-size="14" text-anchor="end" fill="#547293">+0.00000</text>
+<path d="M490.0 815H490.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="490.0" cy="815" r="4" fill="#a4451a"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="938" y="813" font-size="14" text-anchor="end" fill="#a4451a">+0.00000</text>
+<text x="32" y="861" font-size="15">物理星曆</text>
+<path d="M406.5 849H537.8" stroke="#547293" stroke-width="2.5"/>
+<circle cx="472.2" cy="849" r="4" fill="#547293"><title>物理星曆 -0.000446，-0.002087 至 +0.001195</title></circle>
+<text x="845" y="861" font-size="14" text-anchor="end" fill="#547293">-0.00045</text>
+<path d="M333.0 863H481.7" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="407.3" cy="863" r="4" fill="#a4451a"><title>物理星曆 -0.002067，-0.003926 至 -0.000208</title></circle>
+<text x="938" y="861" font-size="14" text-anchor="end" fill="#a4451a">-0.00207</text>
+<rect x="16" y="935" width="952" height="271" rx="10" fill="#ffffff"/>
+<text x="31" y="963" font-size="17" font-weight="600">FOMC 當日上升</text>
+<text x="800" y="963" font-size="13">折外</text><text x="891" y="963" font-size="13">時外</text>
+<path d="M250.0 977v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="250.0" y="966" font-size="12">-1.4120</text>
+<path d="M370.0 977v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="370.0" y="966" font-size="12">-0.7060</text>
+<path d="M490.0 977v192" stroke="#80929a"/>
+<text text-anchor="middle" x="490.0" y="966" font-size="12">+0.0000</text>
+<path d="M610.0 977v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="610.0" y="966" font-size="12">+0.7060</text>
+<path d="M730.0 977v192" stroke="#e2e8e8"/>
+<text text-anchor="middle" x="730.0" y="966" font-size="12">+1.4120</text>
+<text x="32" y="1000" font-size="15">標準偏移</text>
+<path d="M460.5 988H549.1" stroke="#547293" stroke-width="2.5"/>
+<circle cx="504.8" cy="988" r="4" fill="#547293"><title>標準偏移 +0.087229，-0.173288 至 +0.347745</title></circle>
+<text x="845" y="1000" font-size="14" text-anchor="end" fill="#547293">+0.08723</text>
+<path d="M343.7 1002H485.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="414.4" cy="1002" r="4" fill="#a4451a"><title>標準偏移 -0.444910，-0.860522 至 -0.029297</title></circle>
+<text x="938" y="1000" font-size="14" text-anchor="end" fill="#a4451a">-0.44491</text>
+<text x="32" y="1048" font-size="15">內窗選擇</text>
+<path d="M427.7 1036H521.4" stroke="#547293" stroke-width="2.5"/>
+<circle cx="474.5" cy="1036" r="4" fill="#547293"><title>內窗選擇 -0.090900，-0.366524 至 +0.184724</title></circle>
+<text x="845" y="1048" font-size="14" text-anchor="end" fill="#547293">-0.09090</text>
+<path d="M250.1 1050H477.8" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="364.0" cy="1050" r="4" fill="#a4451a"><title>內窗選擇 -0.741533，-1.411359 至 -0.071707</title></circle>
+<text x="938" y="1048" font-size="14" text-anchor="end" fill="#a4451a">-0.74153</text>
+<text x="32" y="1096" font-size="15">替身剪枝</text>
+<path d="M490.0 1084H490.0" stroke="#547293" stroke-width="2.5"/>
+<circle cx="490.0" cy="1084" r="4" fill="#547293"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="845" y="1096" font-size="14" text-anchor="end" fill="#547293">+0.00000</text>
+<path d="M490.0 1098H490.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="490.0" cy="1098" r="4" fill="#a4451a"><title>替身剪枝 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="938" y="1096" font-size="14" text-anchor="end" fill="#a4451a">+0.00000</text>
+<text x="32" y="1144" font-size="15">物理星曆</text>
+<path d="M490.0 1132H490.0" stroke="#547293" stroke-width="2.5"/>
+<circle cx="490.0" cy="1132" r="4" fill="#547293"><title>物理星曆 +0.000000，-0.000000 至 +0.000000</title></circle>
+<text x="845" y="1144" font-size="14" text-anchor="end" fill="#547293">+0.00000</text>
+<path d="M490.0 1146H490.0" stroke="#a4451a" stroke-width="2.5"/>
+<circle cx="490.0" cy="1146" r="4" fill="#a4451a"><title>物理星曆 +0.000000，+0.000000 至 +0.000000</title></circle>
+<text x="938" y="1144" font-size="14" text-anchor="end" fill="#a4451a">+0.00000</text>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "data_sha256": "7bcd16f65c8eb5c1c68240706eb70562ca3750b5a76a450d7a5957831925e647",
+  "freeze_sha256": "8826b22f34024ac775be8c4162db9c347736211f6ab6e644850b68ceefc376a1",
+  "git_sha": "1dcef7a846f132f5393170118d9c3df2970ed42b",
+  "rows": 10,
+  "source": "fomc",
+  "timestamp_utc": "2026-12-24T10:15:40.541826+00:00"
+}
