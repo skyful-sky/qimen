@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-24T10:20:26.457282+00:00",
+  "updated_utc": "2026-12-24T10:22:09.904390+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -528,9 +528,9 @@
     "G2C-wikidata-R4-Stack"
   ],
   "next": [
-    "只在訓練初段提取並逐條登記交互",
-    "以較早折外預測擬合融合及檢驗選擇性",
-    "建立一次終期評分器及硬凍結"
+    "提取初段殘差候選",
+    "逐條登記及推送",
+    "驗證區評估和融合"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
