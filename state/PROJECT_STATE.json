@@ -1,6 +1,6 @@
 {
-  "stage": "Stage 2",
-  "updated_utc": "2026-12-24T05:12:53.158231+00:00",
+  "stage": "Stage 3",
+  "updated_utc": "2026-12-24T05:15:01.686315+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -361,16 +361,23 @@
       "oot_equiv_rules": 1569,
       "report": "reports/stage2_natal_ablation_and_shensha_ranking.md"
     },
-    "G2-B": "pending",
+    "G2-B": {
+      "status": "pending",
+      "predictions_fit": false
+    },
     "G2-C": "pending",
     "G3": "pending",
     "G4": "pending"
   },
-  "active_hypotheses": [],
+  "active_hypotheses": [
+    "G2B-QIMEN",
+    "G2B-SOURCE",
+    "G2B-TELEM"
+  ],
   "next": [
-    "通過並推送後進入第三階段",
-    "登記動態錨點、排局與客觀環境量測",
-    "動態前推比較"
+    "檢查量測可達性及差分",
+    "編譯動態規則及事前登記",
+    "前推驗證與鎖定後時外確認"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -387,7 +394,8 @@
   "organizer_cross_source_match": 335,
   "pushed_gates": {
     "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93",
-    "G1": "9741b08fe9ce1d0984d89b7d5793df2d819990c6"
+    "G1": "9741b08fe9ce1d0984d89b7d5793df2d819990c6",
+    "G2-A": "ba8c431ccdd0774e88425efcad83d181b618f4d9"
   },
   "discovery_sealed": true,
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655"
