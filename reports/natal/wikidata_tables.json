@@ -1,0 +1,20 @@
+{
+  "wikidata_atlas.parquet": {
+    "rows": 8583,
+    "columns": 489,
+    "sha256": "30f5ca15cd14dbb8c37923d089d897104e7fa3ae54e6d189bfebfc538a255def",
+    "distributed": true
+  },
+  "wikidata_sky.parquet": {
+    "rows": 8583,
+    "columns": 119,
+    "sha256": "dd070ee8abeae882a209d70863188719f0e8df70b50b6030f1013d01ad28c1b7",
+    "distributed": true
+  },
+  "wikidata_index.parquet": {
+    "rows": 86299,
+    "columns": 1,
+    "sha256": "722bf1a0bd0cbd39afd973b5234c912d80d30849973210846fd0160a5c6bf46f",
+    "distributed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "cura_atlas.parquet": {
+    "rows": 9720,
+    "columns": 489,
+    "sha256": "2bace1b12a4f8ee58f60b7b34bebfdfb58425bdaf56e539e6df2c408a9f52100",
+    "distributed": false
+  },
+  "cura_sky.parquet": {
+    "rows": 9720,
+    "columns": 121,
+    "sha256": "c81ebdee534424a759e05fdabf0637932da80ed8d2d8c93781636d2e51514314",
+    "distributed": false
+  },
+  "cura_index.parquet": {
+    "rows": 9720,
+    "columns": 1,
+    "sha256": "6c85ebd2c9698dc0b605239abe58422eee071ed3669762f477875300425e61f7",
+    "distributed": false
+  }
+}

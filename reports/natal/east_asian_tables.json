@@ -1,0 +1,20 @@
+{
+  "east_asian_atlas.parquet": {
+    "rows": 1564,
+    "columns": 489,
+    "sha256": "27399fceeea9986f7e879adf78c5e2dbdb9d8effbc3966461d14fd2c4a75c2ff",
+    "distributed": true
+  },
+  "east_asian_sky.parquet": {
+    "rows": 1564,
+    "columns": 119,
+    "sha256": "3261c28215fde2cf4b76b85f357ecf8c0786ca30d00b9fe5894f86fd8225d733",
+    "distributed": true
+  },
+  "east_asian_index.parquet": {
+    "rows": 1634,
+    "columns": 1,
+    "sha256": "251c9e9c835be45bfe2d6c1908fe48fc069e254ba630d28baf6ab788d43e1361",
+    "distributed": true
+  }
+}
