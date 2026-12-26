@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T04:31:08.657537+00:00",
+  "updated_utc": "2026-12-26T06:57:24.786797+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -497,7 +497,19 @@
         "ziwei": 432,
         "bazi": 168,
         "planned_family": 18441,
-        "study_batches": 1167
+        "study_batches": 1167,
+        "manifest_sha256": "31b362465ef8d313715628f949479c323e4cdf39afa77d1103c5a7385067d812",
+        "source_people": 274769,
+        "assignments": 117870,
+        "eligible_tasks": 30,
+        "excluded": [
+          "wealth_up",
+          "when_country_move",
+          "when_health"
+        ],
+        "charts": 138240,
+        "scalar_checks": 1920,
+        "estimable_family": 16578
       }
     },
     "G3": "pending",
@@ -1675,9 +1687,9 @@
     "G45-which_position-UNIT-TY"
   ],
   "next": [
-    "確認多領域資格與時窗",
-    "實作雙體系全宮、歲運旺弱交互",
-    "預先登記模型、驗證、硬凍結後推送並停止"
+    "依登記名冊執行新領域四外三內驗證",
+    "鎖定及推送時外模型後單次驗證 Zone 1",
+    "完成盲化轉移和 G2-C 凍結推送後停下"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

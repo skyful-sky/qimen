@@ -1,0 +1,39 @@
+{
+  "charts": 138240,
+  "days": 5760,
+  "width": 188,
+  "scalar_verified": 1920,
+  "rules": 600,
+  "families": {
+    "TP": 48,
+    "TN": 48,
+    "TL": 48,
+    "TY": 48,
+    "FP": 48,
+    "FN": 48,
+    "FL": 48,
+    "FY": 48,
+    "FS": 48,
+    "BU": 6,
+    "BA": 14,
+    "BY": 66,
+    "BL": 66,
+    "BC": 16
+  },
+  "triggered": 580,
+  "discrepancies": {
+    "houses": 0,
+    "decade": 0,
+    "natal": 0,
+    "aids": 0,
+    "sha": 0,
+    "major": 0,
+    "body": 0,
+    "limit_hua": 138238,
+    "annual_hua": 137000
+  },
+  "bytes": 1128957,
+  "bytes_raw": 25989120,
+  "sha256": "dc94a4fad32b35a8d76cd1ab447736068493478dd5b8a88908b0317d7f071c41",
+  "table_sha256": "bb74b08fb691be1bc7ddd8dcf691c8aac94c3306ca4187b82094c54c22692d7b"
+}
