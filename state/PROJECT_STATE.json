@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T09:31:35.621482+00:00",
+  "updated_utc": "2026-12-26T09:36:53.360689+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -514,7 +514,7 @@
         "placebo_draws_per_control": 1000,
         "interface_batches": 50,
         "planned_terminal_routes": 16,
-        "oot_claims": 0,
+        "oot_claims": 30,
         "oof_task_rows": 120968,
         "oof_movable": 23133,
         "oof_immobile_tasks": 3,
@@ -562,7 +562,87 @@
           "top_changes": 16
         },
         "oot_lock_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
-        "oot_train_commit": "9018a2afdb743b872f88261e3922e70b344b0d61"
+        "oot_train_commit": "9018a2afdb743b872f88261e3922e70b344b0d61",
+        "oot_revision": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+        "oot_task_rows": 28396,
+        "splits": {
+          "oof": {
+            "calibrated": 22,
+            "immobile": 3,
+            "models": {
+              "equivalent": 80,
+              "identical": 170,
+              "n": 618,
+              "nominal": 100,
+              "passed": 0
+            },
+            "movable": 23133,
+            "rules": {
+              "equivalent": 14053,
+              "identical": 1067,
+              "n": 15960,
+              "nominal": 4614,
+              "passed": 0
+            },
+            "single_class": 0
+          },
+          "oot": {
+            "calibrated": 18,
+            "immobile": 4,
+            "models": {
+              "equivalent": 29,
+              "identical": 200,
+              "n": 618,
+              "nominal": 128,
+              "passed": 0
+            },
+            "movable": 2454,
+            "rules": {
+              "equivalent": 8603,
+              "identical": 1036,
+              "n": 15960,
+              "nominal": 6056,
+              "passed": 0
+            },
+            "single_class": 1
+          }
+        },
+        "deploy": {
+          "accidental": "T0",
+          "acute_cause": "T0",
+          "degree_doctor": "T0",
+          "degree_high": "T0",
+          "divorced": "T0",
+          "medical_record": "T0",
+          "parent": "T0",
+          "spouse": "T0",
+          "when_acute_fatal": "T0",
+          "when_award": "T0",
+          "when_birth_child": "T0",
+          "when_conviction": "T0",
+          "when_divorce": "T0",
+          "when_enrolment": "T0",
+          "when_fatal_accident": "T0",
+          "when_graduate": "T0",
+          "when_marriage": "T0",
+          "when_position": "T0",
+          "which_acute_fatal": "T0",
+          "which_award": "T0",
+          "which_birth_child": "T0",
+          "which_conviction": "T0",
+          "which_country_move": "T0",
+          "which_divorce": "T0",
+          "which_enrolment": "T0",
+          "which_fatal_accident": "T0",
+          "which_graduate": "T0",
+          "which_health": "T0",
+          "which_marriage": "T0",
+          "which_position": "T0"
+        },
+        "hypotheses_passed": 0,
+        "selected_knockoff": 56,
+        "stop_at_five": 24,
+        "search_total": 144
       },
       "terminal_reserved": 1863,
       "mcq_comparisons": 300
@@ -1792,9 +1872,8 @@
     "G45-which_position-UNIT-TY"
   ],
   "next": [
-    "以已推送版本單次驗證新增開放時外段",
-    "重核 18,441 項分母、合併報告與實驗結案",
-    "G2-C 全體硬凍結並推送後立即停下"
+    "完成多領域報告、登記鏈結案、推送凍結前證據",
+    "硬凍結 G2-C，驗證並推送 origin/main 後立即停下"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

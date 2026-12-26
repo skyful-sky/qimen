@@ -1,0 +1,11 @@
+{
+  "data_sha256": "25503b583e207c7fe7a049af90a60155a7ec1c1970e18519522d3556cdde8759",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:32:56.614276+00:00",
+  "prediction_sha256": "7e33beffa7ae30f25bf87dca8674a04a144f15a57fccbe10ab52efa6d0133e23",
+  "rows": 225,
+  "source": "medical_record",
+  "utc": "2026-12-26T09:32:56.093065+00:00"
+}

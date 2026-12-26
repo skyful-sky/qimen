@@ -1,0 +1,27 @@
+{
+  "receipt": {
+    "tasks": 30,
+    "revision": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+    "estimable": 16578,
+    "reserved": 1863,
+    "oof": 120968,
+    "oot": 28396,
+    "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705"
+  },
+  "independent": [
+    {
+      "partition": "oof",
+      "measured": 16578,
+      "reserved": 1863,
+      "models": 618,
+      "rules": 15960
+    },
+    {
+      "partition": "oot",
+      "measured": 16578,
+      "reserved": 1863,
+      "models": 618,
+      "rules": 15960
+    }
+  ]
+}

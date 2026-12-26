@@ -124,7 +124,8 @@ def streak(name, models):
 def summary(results, receipt):
     meta = metadata()
     out = dict(
-        **receipt,
+        task_count=receipt["tasks"],
+        **{k: v for k, v in receipt.items() if k != "tasks"},
         denominator=total(),
         permutations=TH["permutations"],
         missing={

@@ -1,0 +1,11 @@
+{
+  "data_sha256": "a2d4081ed274207c67a3bcef64d7233b4d9bf9bbbad442eab35a58627983d44a",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:32:54.971175+00:00",
+  "prediction_sha256": "257665c6c155be9f08665f4af3e26e6888b8a6aebfc914a287e7fdd1cf9657e1",
+  "rows": 14,
+  "source": "divorced",
+  "utc": "2026-12-26T09:32:54.911570+00:00"
+}

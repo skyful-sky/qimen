@@ -1,0 +1,11 @@
+{
+  "data_sha256": "ce7360f0dbab9e4c785a83d13841f299bd3f0d61cf4e0b45434f1c7cd6658fdf",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:33:25.635188+00:00",
+  "prediction_sha256": "abc7eb1ea5840d4af3de0e8e8a41fa22f0de8f2d506565e0d1aaf28af108d1e4",
+  "rows": 40,
+  "source": "when_fatal_accident",
+  "utc": "2026-12-26T09:33:25.394137+00:00"
+}

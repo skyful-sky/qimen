@@ -1,0 +1,9 @@
+{
+  "data_sha256": "ea52a97e61516fe419f3d6c964ad4b675b32ddeda296f400b8b01289300bc631",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "rows": 1800,
+  "source": "which_conviction",
+  "utc": "2026-12-26T09:33:52.494624+00:00"
+}

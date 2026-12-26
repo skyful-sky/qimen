@@ -1,0 +1,11 @@
+{
+  "data_sha256": "47277818f201c7f7a444de2c8d72e074d127112737f682d2734de48e2639bed8",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:34:20.135583+00:00",
+  "prediction_sha256": "05eb2e8abfa4c98e7bfcf7c81b19d3ee06eaf32848a1d0ff8c7c8b80f31964dc",
+  "rows": 1800,
+  "source": "which_health",
+  "utc": "2026-12-26T09:34:18.887381+00:00"
+}

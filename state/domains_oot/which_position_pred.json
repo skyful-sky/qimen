@@ -1,0 +1,11 @@
+{
+  "data_sha256": "005eca25339c686b4424cc54027a424cbe1775e759b2cd491e8c80f675aab95a",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:34:28.548252+00:00",
+  "prediction_sha256": "221ff8bd972f3f63adbd0a2c2349152f3aefb1e4e0cd464141d3fa3b081f626b",
+  "rows": 1800,
+  "source": "which_position",
+  "utc": "2026-12-26T09:34:27.764756+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "data_sha256": "6407499433b324b8aac2e8d4b41b3ed67ed25ecca49c4746880687f82b976ebe",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:33:15.077030+00:00",
+  "prediction_sha256": "ee3f066c750adf2b5a410d314bbb0ce3bb43192d603936592b76cade122fb5e7",
+  "rows": 40,
+  "source": "when_birth_child",
+  "utc": "2026-12-26T09:33:14.761415+00:00"
+}

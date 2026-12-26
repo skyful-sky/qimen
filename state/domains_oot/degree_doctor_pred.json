@@ -1,0 +1,11 @@
+{
+  "data_sha256": "6d67c771f4c19b4f32574070776cb25819c55efdc178d85b7d2e5b44a7dcec60",
+  "freeze_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+  "git_sha": "849dc65ef906747c59cfb4c604bb86aac96acce4",
+  "part": "oot",
+  "predicted_utc": "2026-12-26T09:32:51.497284+00:00",
+  "prediction_sha256": "47553bf95e15fc1b59ba4dd5046a4469375e4f0bf0352a3df6bd6f488bdcf72f",
+  "rows": 398,
+  "source": "degree_doctor",
+  "utc": "2026-12-26T09:32:49.527966+00:00"
+}
