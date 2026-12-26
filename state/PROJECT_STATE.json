@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T04:25:22.857424+00:00",
+  "updated_utc": "2026-12-26T04:28:56.850864+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -492,7 +492,10 @@
         "guard_blocked": 92,
         "guard_total": 92,
         "grid_size": 5760,
-        "planned_chart_comparisons": 138240
+        "planned_chart_comparisons": 138240,
+        "domain_columns": 600,
+        "ziwei": 432,
+        "bazi": 168
       }
     },
     "G3": "pending",
