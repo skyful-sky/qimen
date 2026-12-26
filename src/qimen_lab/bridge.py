@@ -1,12 +1,13 @@
 """開放事件機率到多選一機率。詞彙層與推論層之間僅傳無識別的 Atom。"""
 
 from __future__ import annotations
-from dataclasses import dataclass
+
 import math
+from dataclasses import dataclass
 from typing import Callable, Sequence
 
-from .semantics import Atom, parse_option, surface_scores
 from .option_filter import minimize
+from .semantics import Atom, bind_stem, parse_option, surface_scores
 
 
 @dataclass(frozen=True)
@@ -23,13 +24,15 @@ class Projection:
     reason: str
 
 
-def prepare(options: Sequence[str]) -> Question:
-    """拒收題本及其他欄位。任一選項觸及個案背景時全題均勻。"""
+def prepare(options: Sequence[str], stem: str | None = None) -> Question:
+    """題幹與選項先全部通過同一白名單，再解析。任一側觸及禁詞則整題均勻。"""
     if not 2 <= len(options) <= 12 or isinstance(options, (str, bytes, dict)):
         raise ValueError("須提供逐一分隔的選項")
     try:
+        context = minimize(stem) if stem is not None else ""
         tokens = tuple(minimize(v) for v in options)
-        return Question(tuple(parse_option(v) for v in tokens), surface_scores(tokens))
+        parsed = tuple(parse_option(v) for v in tokens)
+        return Question(bind_stem(context, tokens, parsed), surface_scores(tokens))
     except ValueError:
         return Question(tuple(() for _ in options), tuple(0.0 for _ in options), True)
 

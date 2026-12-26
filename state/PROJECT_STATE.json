@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T04:10:48.286688+00:00",
+  "updated_utc": "2026-12-26T04:15:21.811994+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -486,7 +486,11 @@
       "expansion": {
         "status": "pending",
         "scope": "Zone 1",
-        "contest_material_read": false
+        "contest_material_read": false,
+        "stem_complete": 196,
+        "stem_total": 196,
+        "guard_blocked": 92,
+        "guard_total": 92
       }
     },
     "G3": "pending",
@@ -494,13 +498,12 @@
   },
   "active_hypotheses": [
     "G45-RULE",
-    "G45-STEM",
     "G45-WD"
   ],
   "next": [
-    "同一白名單淨化題幹，驗證年份與事件綁定",
-    "Wikidata 多領域及缺漏稽核",
-    "全宮四化與歲運喜忌，預先登記、折外統計、覆蓋與閘門"
+    "確認多領域資格與時窗",
+    "實作雙體系全宮、歲運旺弱交互",
+    "預先登記模型、驗證、硬凍結後推送並停止"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -524,5 +527,6 @@
   "discovery_sealed": true,
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655",
   "substage": "Stage 4.5",
-  "unseal_hold": true
+  "unseal_hold": true,
+  "stop_after": "G2-C"
 }

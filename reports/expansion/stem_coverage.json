@@ -1,0 +1,43 @@
+{
+  "scope": "非競賽模板。分母為整題全部選項及所有原子欄位均正確。非事件模型覆蓋或命中率。",
+  "templates": {
+    "事件綁年份": {
+      "n": 72,
+      "without": 0,
+      "with_stem": 72,
+      "strict": 72
+    },
+    "年份綁事件": {
+      "n": 72,
+      "without": 0,
+      "with_stem": 72,
+      "strict": 72
+    },
+    "歲數": {
+      "n": 24,
+      "without": 0,
+      "with_stem": 24,
+      "strict": 24
+    },
+    "否定": {
+      "n": 24,
+      "without": 0,
+      "with_stem": 24,
+      "strict": 24
+    },
+    "明示區間": {
+      "n": 4,
+      "without": 0,
+      "with_stem": 4,
+      "strict": 4
+    }
+  },
+  "total": {
+    "n": 196,
+    "without": 0,
+    "with_stem": 196,
+    "strict": 196
+  },
+  "prohibited": 92,
+  "blocked": 92
+}

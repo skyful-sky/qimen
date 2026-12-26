@@ -17,7 +17,8 @@ from qimen_lab.terminal.transfer import M, S, move, subject, translate
 
 
 def test_strict_option_support_and_no_synthetic_clock():
-    assert list(signature(options_only).parameters) == ["options"]
+    assert list(signature(options_only).parameters) == ["options", "stem"]
+    assert signature(options_only).parameters["stem"].kind.name == "KEYWORD_ONLY"
     d = load("annual").iloc[0]
     stamp = asdate(int(d.date)).isoformat()
     c = subject(dict(datetime=stamp, gender="", source_clock=stamp))
