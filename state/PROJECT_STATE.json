@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T06:57:24.786797+00:00",
+  "updated_utc": "2026-12-26T07:00:46.842296+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -509,7 +509,9 @@
         ],
         "charts": 138240,
         "scalar_checks": 1920,
-        "estimable_family": 16578
+        "estimable_family": 16578,
+        "training_program": "d9914df86badaf21a3ffda27be20961d6b4abad7d2cb8f86a47165a3deb0295f",
+        "placebo_draws_per_control": 1000
       }
     },
     "G3": "pending",
@@ -1687,7 +1689,7 @@
     "G45-which_position-UNIT-TY"
   ],
   "next": [
-    "依登記名冊執行新領域四外三內驗證",
+    "依固定程式完成發現區估計與重建",
     "鎖定及推送時外模型後單次驗證 Zone 1",
     "完成盲化轉移和 G2-C 凍結推送後停下"
   ],
