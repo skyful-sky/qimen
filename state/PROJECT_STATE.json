@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T04:15:21.811994+00:00",
+  "updated_utc": "2026-12-26T04:22:13.078460+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -490,7 +490,9 @@
         "stem_complete": 196,
         "stem_total": 196,
         "guard_blocked": 92,
-        "guard_total": 92
+        "guard_total": 92,
+        "grid_size": 5760,
+        "planned_chart_comparisons": 138240
       }
     },
     "G3": "pending",
