@@ -207,6 +207,10 @@ def estimate(cases, requested):
             u = a[..., None]
         for i, (sid, year) in enumerate(needed):
             result[sid, name, year] = u[:, i]
+    from ..expansion.transfer import estimate_life
+
+    result.update(estimate_life(cases, requested))
+    ensure(set(requested) == set(result), "跨來源事件未完整對位")
     return result
 
 

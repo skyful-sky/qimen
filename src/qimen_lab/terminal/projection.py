@@ -42,6 +42,11 @@ def events(parsed: Parsed, person):
         return None, "至少一項未辨識"
     if not parsed.complete:
         return None, "內容不完整或涉及親屬"
+    from ..expansion.transfer import mapping
+
+    linked = mapping(parsed, person)
+    if linked is not None:
+        return linked, "完整投影"
     options = []
     for atoms in semantic.statements:
         seen = {}
@@ -68,6 +73,11 @@ def probabilities(sid, surface, mapping, estimates):
         for j, atoms in enumerate(mapping):
             for (name, year, i), sign in atoms:
                 p = estimates[sid, name, year][..., i]
+                if name.startswith("when_"):
+                    # 互斥年份的條件先驗。恰有一個候選年為真時，共同的補機率乘積消去。
+                    ensure(sign == 1, "年份選項需為正向")
+                    scores[:, :, j] += np.log(p) - np.log1p(-p)
+                    continue
                 base = p[0, 0]
                 ordinary = np.log(base) if sign == 1 else np.log1p(-base)
                 ratio = (np.log(p) if sign == 1 else np.log1p(-p)) - ordinary
@@ -98,7 +108,15 @@ def project_all(items, parsed, people, commit):
         len(items) == len(parsed) and len({x.qid for x in items}) == len(items),
         "題目未對位",
     )
+    ensure(
+        all(
+            i.k == len(q.semantic.surface) == len(q.semantic.statements)
+            for i, q in zip(items, parsed, strict=True)
+        ),
+        "選項欄數錯誤",
+    )
     cases = {v["subject_id"]: subject(v) for v in people}
+    ensure(len(cases) == len(people), "人物鍵重複")
     ensure(all(i.sid in cases for i in items), "缺少匿名鍵")
     mappings = []
     needed = set()
@@ -139,6 +157,12 @@ def project_all(items, parsed, people, commit):
             series=M,
             positions=S,
             prediction_sha256=h.hexdigest(),
+            parsed=int(valid.sum()),
+            mapped=sum(m is not None for m in mappings),
+            changes=int(
+                (np.max(abs(p[3:, :, 0] - p[0, :, 0]), axis=(0, 2)) > 1e-12).sum()
+            ),
+            top_changes=int(np.any(first[3:] != first[0], axis=0).sum()),
         )
     )
     return Forecast(items, p, first, reasons, valid, np.array(exact))

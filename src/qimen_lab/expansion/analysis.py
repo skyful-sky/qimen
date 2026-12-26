@@ -322,6 +322,39 @@ def close():
 
     finish("G45-WD", f"分派 {metadata()['assignments']} 人，30 項可估，3 項缺額")
     finish("G45-RULE", "600 欄，138240 日格盤及 1920 組標量核算通過")
+    from ..research.custody import read_json
+    from .coverage import CHECK, SCHEMA
+    from .transfer import LIFE
+
+    primary = read_json(SCHEMA)["primary"]
+    proof = read_json(CHECK)
+    templates = read_json(REPORT / "transfer_templates.json")["total"]
+    shapes = read_json(REPORT / "terminal_checks.json")
+    ensure(proof["methods"] == LIFE and shapes["total"] == 24572, "介面證據不完整")
+    finish(
+        "G45-MAP",
+        f"開放區 {primary['mapped']}/{primary['n']}，非競賽模板 {templates['matched']}/{templates['n']}，無實際競賽資料",
+    )
+    for label in LIFE:
+        finish(
+            "G2C-Bridge-" + label, "轉移機率、互斥條件及位移形狀通過，競賽成績待授權"
+        )
+    for name, v in registered().items():
+        entry = shapes["checks"][name]
+        ensure(
+            entry["count"]
+            == sum(len(a) for a in v["units"].values())
+            + len(v["pairs"])
+            + len(v["predictions"]),
+            "終期接口檢定數不同",
+        )
+        if name in stats["missing"]:
+            ensure(not entry["n"] and entry["stamp"] is None, "缺額不可預測")
+            decision = "樣本不足，終期保留檢定名額"
+        else:
+            ensure(len(entry["stamp"]) == 64, "重建憑證有缺")
+            decision = "發現區盲推論形狀通過，終期留待授權"
+        finish("G2C-Final-" + name, decision)
     for uid, *_ in entries():
         name, tag = uid.removeprefix("G45-").split("-", 1)
         if name in stats["missing"]:

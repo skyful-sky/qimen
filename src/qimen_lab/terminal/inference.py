@@ -6,8 +6,7 @@ import numpy as np
 from scipy.stats import binomtest
 from scipy.stats import t as student
 
-from ..research.evaluation import with_adjustment
-from ..research.statistics import adjust, costs, prob
+from ..research.statistics import costs, prob
 from ..vault import ensure
 from . import PLAN
 
@@ -113,7 +112,7 @@ def binary_pairs(y, pred, groups, pairs):
     return comparisons
 
 
-def adjust_all(sources, panels):
+def adjust_all(sources, panels, life):
     """主要推斷含所有方法、對比及逐項檢定。命中率也按完整分母保守校正。"""
     ensure(
         set(sources) == set(PLAN["sources"]) and set(panels) == set(PLAN["strata"]),
@@ -131,11 +130,34 @@ def adjust_all(sources, panels):
             set(panel["models"]) == set(PLAN["models"][1:]) and not panel["rules"],
             "選項比較不完整",
         )
+    from ..expansion.analysis import adjust_family
+    from ..expansion.partition import active, metadata
+    from ..expansion.protocol import registered
+
+    ensure(
+        set(life) == set(registered()) == set(PLAN["life_tests"]), "新增終期名冊不完整"
+    )
+    datasets = metadata()["datasets"]
+    allowed = set(active())
+    missing = 0
     rows = {**sources, **panels}
-    count = with_adjustment(rows)
-    ensure(count == PLAN["terminal_tests"] + PLAN["mcq_tests"], "多重比較分母不正確")
-    items = [r for x in rows.values() for r in x["models"].values()]
-    exact_p = [r["mcnemar"]["p"] for r in items] + [1.0] * (count - len(items))
-    for v, r in zip(adjust(exact_p)[: len(items)], items, strict=True):
-        r["mcnemar"]["holm"] = float(v)
-    return count
+    for name, spec in registered().items():
+        n = datasets[name]["parts"]["confirmation"]["rows"]
+        block = life[name]
+        if name not in allowed or not n:
+            ensure(block is None, "未通過切分門檻或空段不可評分")
+            missing += PLAN["life_tests"][name]
+            continue
+        ensure(
+            block
+            and block["n"] == n
+            and block["source"] == name
+            and set(block["models"]) == set(spec["predictions"]) | set(spec["pairs"])
+            and set(block["rules"]) == {k for g in spec["units"].values() for k in g},
+            "新增終期任務對位錯誤",
+        )
+        rows["life/" + name] = block
+    size = PLAN["terminal_tests"] + PLAN["mcq_tests"]
+    observed = adjust_family(rows, size)
+    ensure(observed + missing == size, "多重比較分母不正確")
+    return dict(denominator=size, observed=observed, missing=missing)

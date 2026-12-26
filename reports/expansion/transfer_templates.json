@@ -1,0 +1,41 @@
+{
+  "scope": "非競賽題幹依賴模板。資格以 1970 年首個抽樣日格為準，不生成任何結局。",
+  "templates": {
+    "事件綁年份": {
+      "n": 72,
+      "parsed": 72,
+      "matched": 18,
+      "without": 0
+    },
+    "年份綁事件": {
+      "n": 72,
+      "parsed": 72,
+      "matched": 21,
+      "without": 0
+    },
+    "歲數": {
+      "n": 24,
+      "parsed": 24,
+      "matched": 0,
+      "without": 0
+    },
+    "否定": {
+      "n": 24,
+      "parsed": 24,
+      "matched": 0,
+      "without": 0
+    },
+    "明示區間": {
+      "n": 4,
+      "parsed": 4,
+      "matched": 1,
+      "without": 0
+    }
+  },
+  "total": {
+    "n": 196,
+    "parsed": 196,
+    "matched": 40,
+    "without": 0
+  }
+}

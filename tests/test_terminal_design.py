@@ -29,8 +29,15 @@ def test_terminal_coverage_no_fishing():
         assert set(spec["models"]) == early["models"].keys() | later["models"].keys()
         assert spec["rules"] == len(early["rules"]) + len(later["rules"])
         counts += len(spec["models"]) + spec["rules"]
-    assert counts == PLAN["terminal_tests"] == 6131
-    assert (len(PLAN["models"]) - 1) * len(PLAN["strata"]) == PLAN["mcq_tests"] == 236
+    from qimen_lab.expansion.protocol import registered, count
+
+    assert counts == PLAN["original"]["terminal_tests"] == 6131
+    assert PLAN["original"]["mcq_tests"] == (PLAN["original"]["models"] - 1) * 4 == 236
+    assert PLAN["life_tests"] == {k: count(v) for k, v in registered().items()}
+    assert {"G2C-Final-" + k for k in PLAN["life_tests"]} <= log
+    assert PLAN["terminal_tests"] == counts + sum(PLAN["life_tests"].values()) == 24572
+    assert (len(PLAN["models"]) - 1) * len(PLAN["strata"]) == PLAN["mcq_tests"] == 300
+    assert len(set(PLAN["models"])) == 76
 
 
 def test_real_grouped_resampling_and_paired_inference():
