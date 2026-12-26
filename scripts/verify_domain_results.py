@@ -17,7 +17,8 @@ from qimen_lab.expansion.analysis import (
     summary,
 )
 from qimen_lab.expansion.partition import active, metadata
-from qimen_lab.expansion.protocol import REPORT, registered, total
+from qimen_lab.expansion.protocol import LEDGER, REPORT, entries, registered, total
+from qimen_lab.ledger import FIELDS, read_events
 from qimen_lab.research.custody import read_json
 from qimen_lab.vault import ensure
 
@@ -71,13 +72,66 @@ def independent_checks(part, panels):
         ensure(s["n"] == r["n"] and s["movable"] <= s["n"], "樣本分母不同")
         if s["movable"] == 0:
             ensure(r["cohort_p"] == 1, "不可交換分區出現誤判")
-    return dict(
-        partition=part,
-        measured=len(tests),
-        reserved=size - len(tests),
-        models=sum(len(r["models"]) for r in panels.values()),
-        rules=sum(len(r["rules"]) for r in panels.values()),
-    )
+    return {
+        "partition": part,
+        "measured": len(tests),
+        "reserved": size - len(tests),
+        "models": sum(len(r["models"]) for r in panels.values()),
+        "rules": sum(len(r["rules"]) for r in panels.values()),
+    }
+
+
+def check_logged(results, stats):
+    """檢查全部預登記批次。成對對照的 BSS 欄仍以普通基準為分母。"""
+    records = {}
+    for row in read_events(LEDGER):
+        if row["track"] == "G45-Eval":
+            records.setdefault(row["exp_id"], []).append(row)
+    for uid, track, desc, split, _, _ in entries():
+        reg, closed = records.pop(uid)
+        ensure(
+            reg["event"] == "register"
+            and closed["event"] == "close"
+            and reg["timestamp_utc"] <= closed["timestamp_utc"]
+            and closed["decision"]
+            and all(
+                (r["track"], r["hypothesis"], r["split_used"]) == (track, desc, split)
+                for r in (reg, closed)
+            ),
+            "多領域登記或結案有異",
+        )
+        name, tag = uid.removeprefix("G45-").split("-", 1)
+        expected = dict.fromkeys(FIELDS[:-1])
+        if name in stats["missing"]:
+            ensure("未執行" in closed["decision"], "缺額不應評分")
+        else:
+            a = results["oof"][name]
+            if tag == "T0-Stat":
+                expected.update(
+                    oof_brier=a["baseline"]["brier"],
+                    oof_logloss=a["baseline"]["logloss"],
+                    bss_vs_track0=0.0,
+                )
+            elif tag.startswith("UNIT-"):
+                keys = registered()[name]["units"][tag[5:]]
+                ensure(
+                    all(set(keys) <= set(results[k][name]["rules"]) for k in SECTIONS),
+                    "批次中有未納入統計表的規則",
+                )
+            elif tag != "T0-Placebo":
+                v = a["models"][tag]
+                target = registered()[name]["pairs"].get(tag, [tag])[0]
+                expected.update(
+                    oof_brier=v["brier"],
+                    oof_logloss=v["logloss"],
+                    bss_vs_track0=a["models"][target]["bss"],
+                    raw_p=v["p"],
+                    fdr_q=v["bh"],
+                )
+        ensure(
+            all(closed[k] == v for k, v in expected.items()), "實驗鏈數值與統計表不同"
+        )
+    ensure(not records, "多餘結案")
 
 
 def verify():
@@ -112,7 +166,8 @@ def verify():
         == {k for k, v in metadata()["datasets"].items() if v["excluded"]},
         "缺額有變",
     )
-    return dict(receipt=receipt, independent=audit)
+    check_logged(results, stats)
+    return {"receipt": receipt, "independent": audit}
 
 
 if __name__ == "__main__":

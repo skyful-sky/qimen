@@ -41,6 +41,11 @@ def append_many(path: Path, entries):
     """逐列串接雜湊。先驗證整批，再以同一追加寫入，避免半批重複登記。"""
     import os
 
+    if (
+        path.name == "forking_paths_ledger.jsonl"
+        and (path.parent.parent / "configs/frozen_models_manifest.json").exists()
+    ):
+        raise PermissionError("硬凍結後禁止追加實驗")
     lock = path.with_suffix(".lock")
     with lock.open("x"):
         pass

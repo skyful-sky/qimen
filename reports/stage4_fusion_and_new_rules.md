@@ -70,3 +70,9 @@
 [方案](../configs/fusion_plan.json) · [條件](../configs/interaction_rules.json) · [模型與校正](fusion/models.tsv) · [逐條件穩定性](fusion/rules.tsv) · [各覆蓋率](fusion/coverage.tsv) · [分流派方向](fusion/specificity.tsv) · [重算檢查](fusion/checks.json) · [部署策略](../configs/production_routes.json)
 
 凍結版本以 [模型清單](../configs/frozen_models_manifest.json) 為準。終期不依賽題或已見答案修正條件、模型、語意或先驗。
+
+## 第 4.5 階段補充與凍結範圍
+
+原九來源結論維持不變。新增的 [生命事件與題幹轉移稽核](stage4_5_domain_and_stem_bridge.md) 包括 30 個可估任務、3 個缺額、兩組各 1,000 次負控制，並將新增的 18,441 個終期位置與 16 條逐日投影路線加入事前清單。新任務沒有通過兩段增益驗收者，[取用設定](../configs/domain_production.json) 全數維持一般基準。詳見 [逐領域表](expansion/audit_tables.md)。
+
+G2-C 鎖定全部原始及新增比較方法、先驗、權重、規則、語義處理、程式、已公開證據及登記鏈。沒有讀取競賽題目、命例、正解或任何終期結果。維持暫停，須取得另一次明示授權才能轉入第 5 階段。

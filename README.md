@@ -8,9 +8,19 @@
 - [排盤與競賽來源稽核](reports/stage0_engine_and_vault_audit.md) · [資料欄位及來源](data/discovery/README.md)
 - [公開抽樣規則](configs/zone1_design.json) · [時間向前與推斷方案](configs/validation_plan.json) · [實驗登記](experiments/forking_paths_ledger.jsonl)
 
+## 第 4.5 階段與 G2-C
+
+新增 30 個可評估生命事件任務，3 個因樣本不足保留缺額。折外 120,968 筆、開放時外 28,396 筆任務觀測中，沒有新增規則、流派或組合模型通過完整的優勢及負控制門檻。生產選擇維持普通統計基準。題幹依賴模板的事件模型支援為 40/196，開放資料固定詞組按人去重為 50,379/51,674。兩者均不代表競賽覆蓋率。
+
+- [多領域結果與限制](reports/stage4_5_domain_and_stem_bridge.md) · [各任務指標及消融](reports/expansion/audit_tables.md)
+- [多系統融合及殘差規則](reports/stage4_fusion_and_new_rules.md) · [動態時刻與外應](reports/stage3_horary_timestamp_benchmark.md)
+- [時外預鎖](configs/domains_oot_freeze.json) · [G2-C 硬凍結清單](configs/frozen_models_manifest.json) · [未來終期預案](configs/terminal_plan.json)
+
+本輪在 G2-C 硬凍結並推送後停下。競賽及開放資料終期持續封存。未啟動第 5、6 階段。研究結果不可作醫療、法律、投資或其他個人決策依據。
+
 ## 本機檢查
 
-請使用 Git 複製倉庫，實驗紀錄鏈需要可驗證的提交編號。研究環境為 Linux、Python 3.12、Node.js 24。以下指令在倉庫根目錄執行。測試只在本機運行。
+請使用完整 Git 歷史複製倉庫，實驗紀錄鏈及硬凍結核驗需要可驗證的提交編號。研究環境為 Linux、Python 3.12、Node.js 24。以下指令在倉庫根目錄執行。測試只在本機運行。
 
 ~~~bash
 python3.12 -m venv .venv
@@ -36,6 +46,10 @@ python -m pytest -q
 ~~~bash
 python scripts/fetch_data.py --offline --discovery
 python scripts/verify_public.py
+python scripts/verify_domains_oot.py
+python scripts/verify_domain_results.py
+python scripts/render_domain_tables.py --check
+python scripts/verify_final_freeze.py
 python scripts/audit_repository.py
 ~~~
 

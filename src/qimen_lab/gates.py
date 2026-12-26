@@ -33,8 +33,15 @@ def next_stage_allowed(root: Path, gate: str, evidence: dict) -> bool:
         or not (root / "reports" / REPORTS[gate]).is_file()
     ):
         return False
-    if gate == "G2-C" and state.get("unseal_hold", False):
-        return False
+    if gate == "G2-C":
+        if state.get("unseal_hold") is not False:
+            return False
+        from .final_freeze import verify
+
+        try:
+            verify(root, require_hold=False)
+        except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError):
+            return False
     if gate == "G0":
         if not (
             state["vault_materialized"]
