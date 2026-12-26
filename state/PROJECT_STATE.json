@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T09:50:19.588857+00:00",
+  "updated_utc": "2026-12-26T09:52:24.336008+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -458,7 +458,7 @@
       "report": "reports/stage3_horary_timestamp_benchmark.md"
     },
     "G2-C": {
-      "status": "pending",
+      "status": "passed",
       "preregistered_batches": 59,
       "mining_sources": 8,
       "dual_observations": 0,
@@ -649,14 +649,17 @@
       "terminal_reserved": 1863,
       "mcq_comparisons": 300,
       "ledger_registered": 4306,
-      "ledger_closed": 4306
+      "ledger_closed": 4306,
+      "input_git_sha": "8f77351467c695b842dae5dd2edd7141113b6414",
+      "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+      "frozen_files": 645
     },
     "G3": "pending",
     "G4": "pending"
   },
   "active_hypotheses": [],
   "next": [
-    "核驗並硬凍結 G2-C，推送至 origin/main 後立即停下。未有明確授權不得解除暫停。"
+    "停在 G2-C。等待使用者明確確認解除暫停，禁止自行進入第 5、6 階段。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -681,5 +684,6 @@
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655",
   "substage": "Stage 4.5",
   "unseal_hold": true,
-  "stop_after": "G2-C"
+  "stop_after": "G2-C",
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227"
 }
