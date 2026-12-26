@@ -1,6 +1,6 @@
 {
   "stage": "Stage 4",
-  "updated_utc": "2026-12-26T09:30:45.515060+00:00",
+  "updated_utc": "2026-12-26T09:31:35.621482+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -560,7 +560,9 @@
           "mapped": 17,
           "changes": 17,
           "top_changes": 16
-        }
+        },
+        "oot_lock_sha256": "aa5652985f01a5c68fb063c4784eff50d5d24eb57cabcebb699762aa61a74705",
+        "oot_train_commit": "9018a2afdb743b872f88261e3922e70b344b0d61"
       },
       "terminal_reserved": 1863,
       "mcq_comparisons": 300
@@ -1790,9 +1792,9 @@
     "G45-which_position-UNIT-TY"
   ],
   "next": [
-    "推送新增來源的開放時外預鎖清單",
-    "單次驗證 Zone 1 時外與校正檢定",
-    "結案、硬凍結 G2-C 並推送後停下"
+    "以已推送版本單次驗證新增開放時外段",
+    "重核 18,441 項分母、合併報告與實驗結案",
+    "G2-C 全體硬凍結並推送後立即停下"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
