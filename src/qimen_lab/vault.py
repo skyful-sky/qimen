@@ -52,6 +52,7 @@ def preflight(root: Path):
     state = json.loads((root / "state/PROJECT_STATE.json").read_bytes())
     ensure(
         state["stage"] == "Stage 5"
+        and not state.get("unseal_hold", False)
         and state["vault_materialized"]
         and state["vault_sealed"]
         and state["unseal_count"] == 0,
