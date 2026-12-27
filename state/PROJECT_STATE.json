@@ -1,6 +1,6 @@
 {
-  "stage": "Stage 4",
-  "updated_utc": "2026-12-26T09:52:24.336008+00:00",
+  "stage": "Stage 5",
+  "updated_utc": "2026-12-27T04:03:43.208180+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -654,12 +654,17 @@
       "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
       "frozen_files": 645
     },
-    "G3": "pending",
+    "G3": {
+      "status": "pending",
+      "authorization_sha256": "5956476bd2a640617da4e4928989ae5ff0c25674d4dd378ed5d5e6e00a6745c5",
+      "planned": 24872
+    },
     "G4": "pending"
   },
   "active_hypotheses": [],
   "next": [
-    "停在 G2-C。等待使用者明確確認解除暫停，禁止自行進入第 5、6 階段。"
+    "以凍結入口申領一次，稽核四分區與外部終期，完成 G3 白皮書。",
+    "推送 G3 後才進入第 6 階段。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -678,12 +683,13 @@
     "G0": "6dc3abe58bc3dcb0f9505555cd6b051cc6e06a93",
     "G1": "9741b08fe9ce1d0984d89b7d5793df2d819990c6",
     "G2-A": "ba8c431ccdd0774e88425efcad83d181b618f4d9",
-    "G2-B": "4f0a7009b7f515f38bd9a80b63f274188474c61b"
+    "G2-B": "4f0a7009b7f515f38bd9a80b63f274188474c61b",
+    "G2-C": "7815826c249c6eec38eebcdecca7289f6f1b35f4"
   },
   "discovery_sealed": true,
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655",
-  "substage": "Stage 4.5",
-  "unseal_hold": true,
-  "stop_after": "G2-C",
+  "substage": "Stage 5",
+  "unseal_hold": false,
+  "stop_after": "G4",
   "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227"
 }

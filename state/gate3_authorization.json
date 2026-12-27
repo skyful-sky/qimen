@@ -1,0 +1,10 @@
+{
+  "allow_claims": 1,
+  "authority": "使用者已明確核准指定凍結摘要，授權單次終期與後續前瞻階段。",
+  "authorized_utc": "2026-12-27T04:03:43.208180+00:00",
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "gate": "G2-C",
+  "prior_count": 0,
+  "prior_hold": true,
+  "revision": "7815826c249c6eec38eebcdecca7289f6f1b35f4"
+}
