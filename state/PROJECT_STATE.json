@@ -1,6 +1,6 @@
 {
   "stage": "Stage 6",
-  "updated_utc": "2026-12-27T09:20:53.606151+00:00",
+  "updated_utc": "2026-12-27T09:24:50.995701+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -771,7 +771,7 @@
       }
     },
     "G4": {
-      "status": "pending",
+      "status": "passed",
       "protocol_sha256": "a5a24504a0f53bb01184abbea0418b0aadb911c307422cdcbcdbfeae95eebe57",
       "production": "T0",
       "parity": {
@@ -806,12 +806,24 @@
       "evidence_sha256": "5f9d8c05b8f9f0939c9c7c170f2b49988c39ccb059f9c7f52b34ac710e85bb66",
       "workflow_id": 470119839,
       "workflow_state": "active",
-      "implementation_commit": "d56e68073900f8ea04ad73c401cadd36accbdb43"
+      "implementation_commit": "d56e68073900f8ea04ad73c401cadd36accbdb43",
+      "initial_commit": "b4210b21e20aaa876ff11aaad7064d4bc5d2e49e",
+      "readiness_sha256": "33d9154de896d71cc0c47b40e2f2b5171f2f6c62609ad0cea0c80052965137c0",
+      "runner_execution_observed": false,
+      "workflows": 1,
+      "push_runs": 0,
+      "public_events": {
+        "epl": 10,
+        "polymarket": 12,
+        "metaculus": 0,
+        "football": 0
+      },
+      "settled_at_publication": 0
     }
   },
   "active_hypotheses": [],
   "next": [
-    "核實首批上游存證、公開覆核及 G4 驗收報告。"
+    "G4 驗收報告及測試推送後核對 origin/main，更新全部階段完成狀態。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

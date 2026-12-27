@@ -428,3 +428,7 @@ G3 已核驗並推送，驗收提交 `5d4ba99e17abfbce907399acc1ed91299cf9575e`�
 工作流已推送至 d56e68073900f8ea04ad73c401cadd36accbdb43，GitHub 回報 470119839 為 active，該提交無 push 執行。相同乾淨版本於 2026-12-27 09:20:10 UTC 以純標準函式庫完成 3.237 秒的即時乾跑，09:20:21 UTC 重新讀取當時的真實未結算事件並寫入，[正式批次](predictions/prospective/20261227T092021Z.jsonl)含 12 個不同母題的二元市場與 10 場英超。全部待核，沒有將未來結果記成未命中。正式寫入及複查耗時 3.129 秒。
 
 首批檔案 SHA-256 為 3077d4ede106195ff48a6bfa55bcceecf4a94f35a5a14060891c5cde9c1753b3，鏈尾 b4412922318404ab9aa0c9d25a5666e7a1603b998669de92d73bcb6af6494005。已另行離線驗證。乾跑摘要和正式存證見 [執行記錄](reports/gate4_initial_batch.json)，兩次抓取之間的候選變動均保留。
+
+## Stage 6　G4 前瞻驗收
+
+[上線驗收報告](reports/gate4_readiness.md)列出效度邊界、取樣時間、來源限制、結算及公開重核命令。首批於 b4210b21e20aaa876ff11aaad7064d4bc5d2e49e 推送。從 GitHub 核對首批、白皮書、G3 收據及工作流的 Git 物件均一致。獨立驗算首批每行雜湊、22 個鍵及母題、報價與時距。全新公開複本可重建終期彙總、圖表和前瞻帳目。工作流清單回報共 1 個，狀態 active。管理員權限端點 GET /repos/skyful-sky/qimen/actions/permissions 回傳 HTTP 403 Resource not accessible by integration，未更動管理設定。未發動 GitHub 執行，首次代管排程的實際執行、寫入能力及耗時仍未觀察。此門檻只驗收就緒與真實首批，不代表已有前瞻技能成績。

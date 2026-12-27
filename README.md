@@ -11,10 +11,23 @@
 | 檢查 | 結果 |
 |---|---|
 | 全球算命師大賽 | 金組 101/345，保守金組 87/306，銀組 41/195，全集 142/540。解析 13 題，嚴格映射 0 題，術數機率改變 0 題。得分來自詞面或均勻回退，無法估計映射子集表現 |
-| 外部終期 | 原九來源 49,404 列，30 項生命任務 26,208 列。同人、同事跨任務可重疊。35 項任務每一列都可以同時找到正反兩種方向的解釋 |
+| 外部終期 | 原九來源 49,404 列，30 項生命任務 26,208 列。同一人或事件可跨任務重複。35 項任務每一列都可以同時找到正反兩種方向的解釋 |
 | 24,872 個登記位置 | 實測 23,009 項。10,955 項通過 ±0.002 BSS 等效，2,410 項同值，9,644 項未定。另 1,863 個資料不足位置保留在校正分母 |
 
 [全部模型及區間](reports/terminal/models.md) · [逐屆原始分與跳水分](reports/terminal/editions.tsv) · [雙向解釋](reports/terminal/directions.md) · [神煞與規則](reports/terminal/rules.md) · [共識覆蓋曲線](reports/terminal/selective.md) · [完整檢定索引](reports/terminal/family.parquet)
+
+## 前瞻盲測
+
+[目前榜單](predictions/PROSPECTIVE_LEADERBOARD.md) · [首批存證](predictions/prospective/20261227T092021Z.jsonl) · [上線驗收](reports/gate4_readiness.md) · [工作流](.github/workflows/prospective_oracle.yml)
+
+2026 年 12 月 27 日 09:20:21 UTC 發表第一批 22 筆，涵蓋 10 場英超和 12 個不同母題的二元市場。每筆均提前 72 至 168 小時鎖定當時可見機率。生產機率等於 T0，術數增量全部棄權。未結算時不計分。提前報價的校準和歷史終期分開報告。
+
+每週二、五 UTC 02:37 批次核對公開賽程、Polymarket、Metaculus 與主辦方公告。只有新增預測或結算才發表。首行連接 G3 收據，批次間延續 SHA-256 鏈。只需 Linux、Python 3.12 和系統時區資料即可重核，第二個指令會連線試算，但不寫檔。
+
+~~~bash
+python -I -S -B scripts/prospective_predict_and_score.py --verify
+python -I -S -B scripts/prospective_predict_and_score.py --dry-run
+~~~
 
 ## 研究路徑
 
