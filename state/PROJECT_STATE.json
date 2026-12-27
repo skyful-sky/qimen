@@ -1,6 +1,6 @@
 {
   "stage": "Stage 6",
-  "updated_utc": "2026-12-27T09:19:25.593474+00:00",
+  "updated_utc": "2026-12-27T09:20:53.606151+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -792,12 +792,26 @@
         "batch_and_verify_s": 3.797,
         "replay_dry_s": 3.151,
         "replay_new": 0
-      }
+      },
+      "first_batch": {
+        "name": "20261227T092021Z.jsonl",
+        "new": 22,
+        "resolved": 0,
+        "sha256": "3077d4ede106195ff48a6bfa55bcceecf4a94f35a5a14060891c5cde9c1753b3",
+        "tip": "b4412922318404ab9aa0c9d25a5666e7a1603b998669de92d73bcb6af6494005"
+      },
+      "first_issued_utc": "2026-12-27T09:20:21Z",
+      "dry_run_s": 3.237,
+      "write_s": 3.129,
+      "evidence_sha256": "5f9d8c05b8f9f0939c9c7c170f2b49988c39ccb059f9c7f52b34ac710e85bb66",
+      "workflow_id": 470119839,
+      "workflow_state": "active",
+      "implementation_commit": "d56e68073900f8ea04ad73c401cadd36accbdb43"
     }
   },
   "active_hypotheses": [],
   "next": [
-    "確認遠端工作流可用後，從已推送版本即時乾跑並發表首批前瞻存證。"
+    "核實首批上游存證、公開覆核及 G4 驗收報告。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

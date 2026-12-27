@@ -1,0 +1,247 @@
+{
+  "code_commit": "d56e68073900f8ea04ad73c401cadd36accbdb43",
+  "dry_run": {
+    "主辦方": {
+      "candidates": [],
+      "home_blocks": 57,
+      "recent_posts": 0
+    },
+    "來源": {
+      "epl": [
+        200,
+        45
+      ],
+      "football": [
+        200,
+        96
+      ],
+      "hkjfma": [
+        200,
+        null
+      ],
+      "metaculus": [
+        200,
+        94
+      ],
+      "polymarket": [
+        200,
+        100
+      ],
+      "posts": [
+        200,
+        0
+      ],
+      "schedule/20261230": [
+        200,
+        7
+      ],
+      "schedule/20261231": [
+        200,
+        0
+      ],
+      "schedule/20270101": [
+        200,
+        1
+      ],
+      "schedule/20270102": [
+        200,
+        7
+      ],
+      "schedule/20270103": [
+        200,
+        2
+      ]
+    },
+    "原批數": 0,
+    "取樣時間": "2026-12-27T09:20:10Z",
+    "可用候選": {
+      "epl": 15,
+      "football": 0,
+      "metaculus": 0,
+      "polymarket": 43
+    },
+    "寫入": false,
+    "批數": 1,
+    "本批": {
+      "name": "20261227T092010Z.jsonl",
+      "new": 22,
+      "resolved": 0,
+      "sha256": "53ab83cc777c9606ac8853d26902070e4c2ef355464680b1f124b0f8eeefcba7",
+      "tip": "d42370bbf05c4d199bb9e937d7a9481c632996b4b28d7656a26dd06a648048f6"
+    },
+    "模式": "dry-run",
+    "統計": {
+      "epl": {
+        "issued": 10,
+        "pending": 10,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "football": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "metaculus": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "polymarket": {
+        "issued": 12,
+        "pending": 12,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      }
+    },
+    "耗秒": 3.237,
+    "鏈尾": "d42370bbf05c4d199bb9e937d7a9481c632996b4b28d7656a26dd06a648048f6"
+  },
+  "publication": {
+    "主辦方": {
+      "candidates": [],
+      "home_blocks": 57,
+      "recent_posts": 0
+    },
+    "來源": {
+      "epl": [
+        200,
+        45
+      ],
+      "football": [
+        200,
+        96
+      ],
+      "hkjfma": [
+        200,
+        null
+      ],
+      "metaculus": [
+        200,
+        94
+      ],
+      "polymarket": [
+        200,
+        100
+      ],
+      "posts": [
+        200,
+        0
+      ],
+      "schedule/20261230": [
+        200,
+        7
+      ],
+      "schedule/20261231": [
+        200,
+        0
+      ],
+      "schedule/20270101": [
+        200,
+        1
+      ],
+      "schedule/20270102": [
+        200,
+        7
+      ],
+      "schedule/20270103": [
+        200,
+        2
+      ]
+    },
+    "原批數": 0,
+    "取樣時間": "2026-12-27T09:20:21Z",
+    "可用候選": {
+      "epl": 15,
+      "football": 0,
+      "metaculus": 0,
+      "polymarket": 42
+    },
+    "寫入": true,
+    "批數": 1,
+    "本批": {
+      "name": "20261227T092021Z.jsonl",
+      "new": 22,
+      "resolved": 0,
+      "sha256": "3077d4ede106195ff48a6bfa55bcceecf4a94f35a5a14060891c5cde9c1753b3",
+      "tip": "b4412922318404ab9aa0c9d25a5666e7a1603b998669de92d73bcb6af6494005"
+    },
+    "模式": "write",
+    "統計": {
+      "epl": {
+        "issued": 10,
+        "pending": 10,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "football": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "metaculus": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "polymarket": {
+        "issued": 12,
+        "pending": 12,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      }
+    },
+    "耗秒": 3.129,
+    "鏈尾": "b4412922318404ab9aa0c9d25a5666e7a1603b998669de92d73bcb6af6494005"
+  },
+  "verification": {
+    "原批數": 1,
+    "寫入": false,
+    "批數": 1,
+    "模式": "verify",
+    "統計": {
+      "epl": {
+        "issued": 10,
+        "pending": 10,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "football": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "metaculus": {
+        "issued": 0,
+        "pending": 0,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      },
+      "polymarket": {
+        "issued": 12,
+        "pending": 12,
+        "scored": 0,
+        "strong": 0,
+        "void": 0
+      }
+    },
+    "耗秒": 0.165,
+    "鏈尾": "b4412922318404ab9aa0c9d25a5666e7a1603b998669de92d73bcb6af6494005"
+  }
+}
