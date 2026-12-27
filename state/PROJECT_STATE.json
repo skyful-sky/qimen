@@ -1,6 +1,6 @@
 {
   "stage": "Stage 5",
-  "updated_utc": "2026-12-27T04:18:13.298685+00:00",
+  "updated_utc": "2026-12-27T04:32:52.654654+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -655,7 +655,7 @@
       "frozen_files": 645
     },
     "G3": {
-      "status": "pending",
+      "status": "passed",
       "authorization_sha256": "5956476bd2a640617da4e4928989ae5ff0c25674d4dd378ed5d5e6e00a6745c5",
       "planned": 24872,
       "measurement_sha256": "607e56f34be611047c58aaa76cfe475528501297180d8360546c694b04e9b180",
@@ -750,14 +750,31 @@
       "claim_sha256": "b943579dedf382a68640987fd10303f6f732ddec09118543e380d193498c12ce",
       "executed": 1,
       "receipt_utc": "2026-12-27T04:18:04.552603+00:00",
-      "independent_sha256": "9a1a0c0f031a342064cf727dfeaf953a9b5d71a80278546e0838fc35d6f45bed"
+      "independent_sha256": "9a1a0c0f031a342064cf727dfeaf953a9b5d71a80278546e0838fc35d6f45bed",
+      "white_paper_sha256": "a1a9fb45942992c763f7c2195724784ea56b87b7d18a2bf8249c1165404bfa38",
+      "exhibits_sha256": {
+        "family.parquet": "246a62691995f4a03bf05e2a2d012d7bf99744c1d1da33dd96fe3af3e0765ff2",
+        "paired.svg": "4d213f0157adf658e377314596a00974d96a65e5c6ab9f2493ae1a47a8932be7",
+        "models.md": "14aab3108e67fa3bf76bad8aa9774d9ee5ef40b6aca118a20bcb0e670992eddf",
+        "editions.tsv": "cd05504b204436a6a2f434f8489f8ad98c1a515e36add4a7dea75d703a001a4e",
+        "rules.md": "ccba286c7cee53784dd81a28e91fd1b2b36b8149a1f00c878aec611ef0f4d5b6",
+        "directions.md": "f638b86be81d65595486b189853cb721a585f264b5b47788927dc8098f85bb3c",
+        "selective.md": "49aa4e19a60f753e0ba19f0297775fa52001b90eecc1ce54275fe8cc4b8bc788"
+      },
+      "empirical": {
+        "passed": 0,
+        "tost_equivalent": 10955,
+        "identical": 2410,
+        "inconclusive": 9644,
+        "unmeasured": 1863,
+        "all_rows_two_directions": 35
+      }
     },
     "G4": "pending"
   },
   "active_hypotheses": [],
   "next": [
-    "只使用公開終期彙總完成白皮書與 G3 驗收，禁止再次解封或改動任何凍結輸入。",
-    "待 G3 通過及推送後啟動第 6 階段。"
+    "G3 驗收提交通過測試與推送核對後，啟動第 6 階段。不得重啟終期評分。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

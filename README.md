@@ -1,22 +1,28 @@
 # 奇門實證研究
 
-從真實公開資料檢驗傳統術數，將排盤一致性、預測增益、證據不足與統計等效分開處理。以一般人口模型或即時市場機率為基準，先登記研究設計，再看樣本外結果。所有說明以繁體中文撰寫。
+[終期實證白皮書](reports/FINAL_EMPIRICAL_WHITE_PAPER.md) · [正式收據](reports/gate3_vault_receipt.json) · [研究進度](PROGRESS.md) · [機器可讀狀態](state/PROJECT_STATE.json)
 
-- [目前進度](PROGRESS.md) · [機器可讀狀態](state/PROJECT_STATE.json) · [研究規約](AGENTS.md)
-- [命理消融、天紀與飛星、神煞排名](reports/stage2_natal_ablation_and_shensha_ranking.md) · [命理特徵表](data/features/README.md)
-- [一般統計基準與同盤一致性](reports/stage1_track0_and_ceiling.md)
-- [排盤與競賽來源稽核](reports/stage0_engine_and_vault_audit.md) · [資料欄位及來源](data/discovery/README.md)
-- [公開抽樣規則](configs/zone1_design.json) · [時間向前與推斷方案](configs/validation_plan.json) · [實驗登記](experiments/forking_paths_ledger.jsonl)
+本研究以普通人口統計、歷史資訊或市場機率作基準，檢驗八字、紫微、奇門、六壬、梅花、六爻、星曆及組合模型能否在未見資料上降低預測損失。所有候選均在正式評分前鎖定。
 
-## 第 4.5 階段與 G2-C
+## 終期結論
 
-新增 30 個可評估生命事件任務，3 個因樣本不足保留缺額。折外 120,968 筆、開放時外 28,396 筆任務觀測中，沒有新增規則、流派或組合模型通過完整的優勢及負控制門檻。生產選擇維持普通統計基準。題幹依賴模板的事件模型支援為 40/196，開放資料固定詞組按人去重為 50,379/51,674。兩者均不代表競賽覆蓋率。
+**沒有模型或規則同時通過校正與負控制要求。生產方法維持 T0。** 這個結果限於實際測試的資料、規則與時段。
 
-- [多領域結果與限制](reports/stage4_5_domain_and_stem_bridge.md) · [各任務指標及消融](reports/expansion/audit_tables.md)
-- [多系統融合及殘差規則](reports/stage4_fusion_and_new_rules.md) · [動態時刻與外應](reports/stage3_horary_timestamp_benchmark.md)
-- [時外預鎖](configs/domains_oot_freeze.json) · [G2-C 硬凍結清單](configs/frozen_models_manifest.json) · [未來終期預案](configs/terminal_plan.json)
+| 檢查 | 結果 |
+|---|---|
+| 全球算命師大賽 | 金組 101/345，保守金組 87/306，銀組 41/195，全集 142/540。解析 13 題，嚴格映射 0 題，術數機率改變 0 題。得分來自詞面或均勻回退，無法估計映射子集表現 |
+| 外部終期 | 原九來源 49,404 列，30 項生命任務 26,208 列。同人、同事跨任務可重疊。35 項任務每一列都可以同時找到正反兩種方向的解釋 |
+| 24,872 個登記位置 | 實測 23,009 項。10,955 項通過 ±0.002 BSS 等效，2,410 項同值，9,644 項未定。另 1,863 個資料不足位置保留在校正分母 |
 
-本輪在 G2-C 硬凍結並推送後停下。競賽及開放資料終期持續封存。未啟動第 5、6 階段。研究結果不可作醫療、法律、投資或其他個人決策依據。
+[全部模型及區間](reports/terminal/models.md) · [逐屆原始分與跳水分](reports/terminal/editions.tsv) · [雙向解釋](reports/terminal/directions.md) · [神煞與規則](reports/terminal/rules.md) · [共識覆蓋曲線](reports/terminal/selective.md) · [完整檢定索引](reports/terminal/family.parquet)
+
+## 研究路徑
+
+1. [排盤及競賽來源](reports/stage0_engine_and_vault_audit.md)和[研究規約](AGENTS.md)界定有效樣本與資料隔離。
+2. [T0 與同盤一致性](reports/stage1_track0_and_ceiling.md)、[來源及欄位](data/discovery/README.md)、[抽樣規則](configs/zone1_design.json)與[時間驗證](configs/validation_plan.json)記錄一般基準。
+3. [命理消融與神煞排名](reports/stage2_natal_ablation_and_shensha_ranking.md)、[命理特徵](data/features/README.md)與[動態時刻及客觀外應](reports/stage3_horary_timestamp_benchmark.md)分別檢查各派。
+4. [融合與殘差規則](reports/stage4_fusion_and_new_rules.md)、[生命任務及題幹](reports/stage4_5_domain_and_stem_bridge.md)與[各任務消融](reports/expansion/audit_tables.md)記錄開放區的探索與確認。受控模板的支援率不能用來推估大賽實際覆蓋率。
+5. [實驗登記鏈](experiments/forking_paths_ledger.jsonl)、[G2-C 凍結清單](configs/frozen_models_manifest.json)、[終期預案](configs/terminal_plan.json)、[附錄預先規約](audit/MEASUREMENT.md)及[獨立複核](reports/terminal/independent.json)串連 4,306 組事前登記與結案、一次性申領及統計校正。
 
 ## 本機檢查
 
@@ -39,20 +45,21 @@ python scripts/fetch_data.py --offline
 python -m pytest -q
 ~~~
 
-## 公開與隔離資料
+## 複核已發布的終期結果
 
-在已完成第一階段封裝的 Git 複本中，可單獨校驗已公開的原始分割索引、樣本數和處理後檔案，再用固定的樣本外預測重算每個二元指標。此路徑不需下載原始來源。
+完整 Git 歷史與研究依賴安裝妥當後即可驗證。以下核算只使用版本庫中的公開資料，無須擷取題目、答案或個人保留資料。
 
 ~~~bash
-python scripts/fetch_data.py --offline --discovery
-python scripts/verify_public.py
-python scripts/verify_domains_oot.py
-python scripts/verify_domain_results.py
-python scripts/render_domain_tables.py --check
-python scripts/verify_final_freeze.py
+python -m audit.results
+python -m audit.tables --check
+python -m audit.plot --check
+python -m audit.exhibits --check
 python scripts/audit_repository.py
 ~~~
 
-版本庫附可分發的匿名發現區 Parquet、逐筆普通機率、每來源的清洗報告及內容摘要。受授權限制的 CURA 原表只留在保管工作區。另有開放區時外確認與終期兩段，後者須與競賽封存檔一同在第五階段一次核驗。不能將缺失的條目補成已解封資料。
+`unseal_count = 1`。唯一的終期資格已用完，所有受限保管檔重新鎖定。請勿重跑解封程式、重設申領或依終期結果調整模型。舊階段報告記錄的是當時狀態。G2-C 的解封前檢查只適用於歷史暫停版本。
 
-資料源獨立訓練及校準。Wikidata 有精度、元旦及重複篩選，仍有知名人物與國籍變化的選擇偏差。主場位置不一定反映臨時改場，預測市場的正式結算時間不等於事件首次公開時間。這些限制影響可外推的範圍。
+- 凍結清單 SHA-256 為 `3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227`。
+- 收據 SHA-256 為 `763d4d8c732bd817d1e85b0e52d78d86100f079524839ddc11866de226e67613`。
+
+資料包含公眾人物、職業檔及已選入的市場與事件，分布與一般人口可能差距很大。受限原表、競賽明文及終期逐人預測均不入庫。公開複本可驗證承諾、統計摘要和校正，無法重建受限原始資料。研究結果不得用於醫療、法律、投資、災害預警或個人決策。
