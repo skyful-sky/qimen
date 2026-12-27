@@ -1,5 +1,9 @@
 # 研究進度
 
+**ALL_STAGES_COMPLETE**　2026-12-27 UTC，G0 至 G4 全部驗收完成。僅解封一次，原始保管檔已重新鎖定。下方依時序保留各階段當時的狀態。
+
+[終期白皮書](reports/FINAL_EMPIRICAL_WHITE_PAPER.md) · [正式收據](reports/gate3_vault_receipt.json) · [前瞻驗收](reports/gate4_readiness.md) · [即時榜單](predictions/PROSPECTIVE_LEADERBOARD.md) · [狀態](state/PROJECT_STATE.json)
+
 ## Stage 0 · 建置與盲化
 
 G0 待驗。2026-12-23 UTC 確認私人遠端為空、預設分支 main。實際平台為 Windows，獨立 CPython 3.12.12 環境，Node 24.22.3。原沙箱 Git 回報 `Could not resolve host: github.com`，允許連線後複製成功。
@@ -432,3 +436,9 @@ G3 已核驗並推送，驗收提交 `5d4ba99e17abfbce907399acc1ed91299cf9575e`�
 ## Stage 6　G4 前瞻驗收
 
 [上線驗收報告](reports/gate4_readiness.md)列出效度邊界、取樣時間、來源限制、結算及公開重核命令。首批於 b4210b21e20aaa876ff11aaad7064d4bc5d2e49e 推送。從 GitHub 核對首批、白皮書、G3 收據及工作流的 Git 物件均一致。獨立驗算首批每行雜湊、22 個鍵及母題、報價與時距。全新公開複本可重建終期彙總、圖表和前瞻帳目。工作流清單回報共 1 個，狀態 active。管理員權限端點 GET /repos/skyful-sky/qimen/actions/permissions 回傳 HTTP 403 Resource not accessible by integration，未更動管理設定。未發動 GitHub 執行，首次代管排程的實際執行、寫入能力及耗時仍未觀察。此門檻只驗收就緒與真實首批，不代表已有前瞻技能成績。
+
+## ALL_STAGES_COMPLETE
+
+G4 已核驗並推送，驗收提交 `ca49afe8cc7aef92f6093e967a57bf58bf1fb576`。
+
+G3 與 G4 禁止再以終期資料選模。4,306 組試驗均已結案。G4 驗收版本在本機 204 項測試全部通過。往後增量限於已登記前瞻流程的真實新事件與結算，孤立的待核事件不填零。
