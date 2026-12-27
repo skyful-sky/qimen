@@ -1,6 +1,6 @@
 {
-  "stage": "Stage 5",
-  "updated_utc": "2026-12-27T04:32:52.654654+00:00",
+  "stage": "Stage 6",
+  "updated_utc": "2026-12-27T04:40:37.096672+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -770,11 +770,20 @@
         "all_rows_two_directions": 35
       }
     },
-    "G4": "pending"
+    "G4": {
+      "status": "pending",
+      "protocol_sha256": "a5a24504a0f53bb01184abbea0418b0aadb911c307422cdcbcdbfeae95eebe57",
+      "production": "T0",
+      "parity": {
+        "market": 7695,
+        "football": 12724,
+        "tolerance": 5e-16
+      }
+    }
   },
   "active_hypotheses": [],
   "next": [
-    "G3 驗收提交通過測試與推送核對後，啟動第 6 階段。不得重啟終期評分。"
+    "實作前瞻公開來源、只追加存證及自動結算，完成真實乾跑與首批。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -794,11 +803,12 @@
     "G1": "9741b08fe9ce1d0984d89b7d5793df2d819990c6",
     "G2-A": "ba8c431ccdd0774e88425efcad83d181b618f4d9",
     "G2-B": "4f0a7009b7f515f38bd9a80b63f274188474c61b",
-    "G2-C": "7815826c249c6eec38eebcdecca7289f6f1b35f4"
+    "G2-C": "7815826c249c6eec38eebcdecca7289f6f1b35f4",
+    "G3": "5d4ba99e17abfbce907399acc1ed91299cf9575e"
   },
   "discovery_sealed": true,
   "discovery_sha256": "81d66442e4dc1db32ffaf2326b535091c81dfe7598afbce984555d38afa8b655",
-  "substage": "Stage 5",
+  "substage": "Stage 6",
   "unseal_hold": false,
   "stop_after": "G4",
   "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",

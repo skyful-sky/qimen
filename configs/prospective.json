@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "horizon_hours": [72, 168],
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "receipt_sha256": "763d4d8c732bd817d1e85b0e52d78d86100f079524839ddc11866de226e67613",
+  "limits": {"polymarket": 12, "metaculus": 5, "epl": 10, "football": 8},
+  "gamma": {"limit": 100, "max_age_minutes": 30, "spread": 0.05, "min_side": 0.02, "min_volume_24h": 100},
+  "epl": {"tag": 306, "max_spread": 0.12, "sum": [0.85, 1.15]},
+  "leagues": ["E1", "E2", "E3", "EC"],
+  "forecast": "僅使用解封前已選定的 T0。依當時可見共識或主和客三項正規化機率裁切至 [0.001, 0.999]。所有術數增量棄權。每個來源單獨評分。",
+  "schedule": "UTC 發布時間起含兩端。足球按預定開球，Polymarket 按預定截止，Metaculus 按預定結算且預測窗口至少還有 72 小時。每個識別碼只登記一次。",
+  "sample": "Polymarket 排除體育、爭議及無成交量證據，按 24 小時量遞減、整數編號遞增，每個母題全期至多一筆。其他來源按時刻及編號排序。英超取 Gamma 三項報價與 ESPN 賽程交集，其他英格蘭聯賽取 Football-Data 賽前平均賠率。缺少可見機率不製造預測。HKJFMA 只監測公告。",
+  "settlement": "只接受已結算二元值、完場比分或正式作廢狀態。未決不打分。已於發布前結算、條件已變或確認作廢者公開停計。單純報價、賽程消失和暫停不能推斷賽果。",
+  "reporting": "每筆前瞻預測均與同一筆 T0 配對。分來源報告 Brier、對數損失、相對技能、校準、強判比例和未決數。只作前瞻描述，沒有以其成績重設權重或檢定族。"
+}

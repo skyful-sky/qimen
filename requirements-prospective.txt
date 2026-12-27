@@ -1,0 +1,2 @@
+# CPython 3.12 標準函式庫與 Ubuntu 既有 IANA 時區資料足夠。
+# 無第三方執行依賴。此檔同時用作 setup-python 的 pip 快取鍵。
