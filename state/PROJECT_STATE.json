@@ -1,9 +1,9 @@
 {
   "stage": "Stage 5",
-  "updated_utc": "2026-12-27T04:08:44.000866+00:00",
-  "vault_sealed": true,
+  "updated_utc": "2026-12-27T04:18:13.298685+00:00",
+  "vault_sealed": false,
   "vault_materialized": true,
-  "unseal_count": 0,
+  "unseal_count": 1,
   "gates": {
     "G0": {
       "status": "passed",
@@ -658,14 +658,106 @@
       "status": "pending",
       "authorization_sha256": "5956476bd2a640617da4e4928989ae5ff0c25674d4dd378ed5d5e6e00a6745c5",
       "planned": 24872,
-      "measurement_sha256": "607e56f34be611047c58aaa76cfe475528501297180d8360546c694b04e9b180"
+      "measurement_sha256": "607e56f34be611047c58aaa76cfe475528501297180d8360546c694b04e9b180",
+      "receipt_sha256": "763d4d8c732bd817d1e85b0e52d78d86100f079524839ddc11866de226e67613",
+      "prediction_sha256": "69f9bc790bb35dfe41c8ab100dcb0c1348cabfa94ba44a57b79ca7cfcac06fe5",
+      "supplement_sha256": "8f154f008749cf771ac4c2ab744df78babc3b4ab9ec71710ec80b6dcbfa0b9a2",
+      "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+      "claim_commit": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+      "family": {
+        "denominator": 24872,
+        "missing": 1863,
+        "observed": 23009
+      },
+      "models": 1196,
+      "rules": 21813,
+      "n": {
+        "source": 49404,
+        "life": 26208
+      },
+      "external_tasks": 39,
+      "counts": {
+        "panel": {
+          "models": {
+            "n": 300,
+            "passed": 0,
+            "equivalent": 0,
+            "identical": 296,
+            "both": 0,
+            "inconclusive": 4
+          },
+          "rules": {
+            "n": 0,
+            "passed": 0,
+            "equivalent": 0,
+            "identical": 0,
+            "both": 0,
+            "inconclusive": 0
+          }
+        },
+        "source": {
+          "models": {
+            "n": 278,
+            "passed": 0,
+            "equivalent": 32,
+            "identical": 38,
+            "both": 0,
+            "inconclusive": 208
+          },
+          "rules": {
+            "n": 5853,
+            "passed": 0,
+            "equivalent": 2839,
+            "identical": 841,
+            "both": 0,
+            "inconclusive": 2173
+          }
+        },
+        "life": {
+          "models": {
+            "n": 618,
+            "passed": 0,
+            "equivalent": 29,
+            "identical": 199,
+            "both": 0,
+            "inconclusive": 390
+          },
+          "rules": {
+            "n": 15960,
+            "passed": 0,
+            "equivalent": 8055,
+            "identical": 1036,
+            "both": 0,
+            "inconclusive": 6869
+          }
+        }
+      },
+      "coverage": {
+        "any_changed": 0,
+        "any_choice_changed": 0,
+        "exact_and_mapped": 0,
+        "mapped": 0,
+        "mapped_subjects": 0,
+        "parsed": 13,
+        "reasons": {
+          "內容不完整或涉及親屬": 7,
+          "無對應結果模型": 6,
+          "至少一項未辨識": 316,
+          "隔離": 211
+        },
+        "subjects": 112
+      },
+      "claim_sha256": "b943579dedf382a68640987fd10303f6f732ddec09118543e380d193498c12ce",
+      "executed": 1,
+      "receipt_utc": "2026-12-27T04:18:04.552603+00:00",
+      "independent_sha256": "9a1a0c0f031a342064cf727dfeaf953a9b5d71a80278546e0838fc35d6f45bed"
     },
     "G4": "pending"
   },
   "active_hypotheses": [],
   "next": [
-    "以凍結入口申領一次，稽核四分區與外部終期，完成 G3 白皮書。",
-    "推送 G3 後才進入第 6 階段。"
+    "只使用公開終期彙總完成白皮書與 G3 驗收，禁止再次解封或改動任何凍結輸入。",
+    "待 G3 通過及推送後啟動第 6 階段。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
@@ -692,5 +784,6 @@
   "substage": "Stage 5",
   "unseal_hold": false,
   "stop_after": "G4",
-  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227"
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "vault_files_locked": true
 }

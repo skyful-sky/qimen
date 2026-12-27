@@ -1,0 +1,9 @@
+{
+  "data_sha256": "4d57794435609502c3485aaec348b2d43c7c10ce33b87717b81ad8e10d0b6cf9",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 900,
+  "source": "when_award",
+  "utc": "2026-12-27T04:16:55.976107+00:00"
+}

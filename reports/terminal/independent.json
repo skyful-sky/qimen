@@ -1,0 +1,90 @@
+{
+  "claim_commit": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "counts": {
+    "life": {
+      "models": {
+        "both": 0,
+        "equivalent": 29,
+        "identical": 199,
+        "inconclusive": 390,
+        "n": 618,
+        "passed": 0
+      },
+      "rules": {
+        "both": 0,
+        "equivalent": 8055,
+        "identical": 1036,
+        "inconclusive": 6869,
+        "n": 15960,
+        "passed": 0
+      }
+    },
+    "panel": {
+      "models": {
+        "both": 0,
+        "equivalent": 0,
+        "identical": 296,
+        "inconclusive": 4,
+        "n": 300,
+        "passed": 0
+      },
+      "rules": {
+        "both": 0,
+        "equivalent": 0,
+        "identical": 0,
+        "inconclusive": 0,
+        "n": 0,
+        "passed": 0
+      }
+    },
+    "source": {
+      "models": {
+        "both": 0,
+        "equivalent": 32,
+        "identical": 38,
+        "inconclusive": 208,
+        "n": 278,
+        "passed": 0
+      },
+      "rules": {
+        "both": 0,
+        "equivalent": 2839,
+        "identical": 841,
+        "inconclusive": 2173,
+        "n": 5853,
+        "passed": 0
+      }
+    }
+  },
+  "coverage": {
+    "any_changed": 0,
+    "any_choice_changed": 0,
+    "exact_and_mapped": 0,
+    "mapped": 0,
+    "mapped_subjects": 0,
+    "parsed": 13,
+    "reasons": {
+      "內容不完整或涉及親屬": 7,
+      "無對應結果模型": 6,
+      "至少一項未辨識": 316,
+      "隔離": 211
+    },
+    "subjects": 112
+  },
+  "external_tasks": 39,
+  "family": {
+    "denominator": 24872,
+    "missing": 1863,
+    "observed": 23009
+  },
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "models": 1196,
+  "n": {
+    "life": 26208,
+    "source": 49404
+  },
+  "prediction_sha256": "69f9bc790bb35dfe41c8ab100dcb0c1348cabfa94ba44a57b79ca7cfcac06fe5",
+  "receipt_sha256": "763d4d8c732bd817d1e85b0e52d78d86100f079524839ddc11866de226e67613",
+  "rules": 21813,
+  "supplement_sha256": "8f154f008749cf771ac4c2ab744df78babc3b4ab9ec71710ec80b6dcbfa0b9a2"
+}

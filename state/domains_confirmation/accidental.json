@@ -1,0 +1,9 @@
+{
+  "data_sha256": "f33645f084e3caae5c504f071024818e2463b7fa8a17b63fd7460886fd2a5a06",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 1100,
+  "source": "accidental",
+  "utc": "2026-12-27T04:16:27.770978+00:00"
+}

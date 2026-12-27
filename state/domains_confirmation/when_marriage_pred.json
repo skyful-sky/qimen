@@ -1,0 +1,11 @@
+{
+  "data_sha256": "d90058f27c7a349b61c7a9323c53c1b5f6f9820e49b369faca77e6899f821f3a",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "predicted_utc": "2026-12-27T04:17:18.010395+00:00",
+  "prediction_sha256": "2de35be12b1d0036501b8eb726f5efe610a797329136c7c0780871589d1abc3a",
+  "rows": 130,
+  "source": "when_marriage",
+  "utc": "2026-12-27T04:17:17.443587+00:00"
+}

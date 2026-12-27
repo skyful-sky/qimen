@@ -1,0 +1,11 @@
+{
+  "data_sha256": "4bdc612ccc267f8d391accbc14287d4262915620a8119fb3d5d18bca6217627f",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "predicted_utc": "2026-12-27T04:17:27.537379+00:00",
+  "prediction_sha256": "576911d1a349be735fe21dba9925d1f37d43dcef1d200708e546ac4ea1db908f",
+  "rows": 1800,
+  "source": "which_acute_fatal",
+  "utc": "2026-12-27T04:17:25.797507+00:00"
+}

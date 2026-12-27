@@ -1,0 +1,9 @@
+{
+  "data_sha256": "b2e1f427f53ebd677a375285222c74c95f9fdf6ed40b4d7b46061dc1fbcdc140",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 1800,
+  "source": "which_graduate",
+  "utc": "2026-12-27T04:17:49.947989+00:00"
+}

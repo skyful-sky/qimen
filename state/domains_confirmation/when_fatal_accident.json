@@ -1,0 +1,9 @@
+{
+  "data_sha256": "69d58ff450aeac88a822b3936cf9e0caa9d05f0e0cfb46848accfed07b7c9c5f",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 40,
+  "source": "when_fatal_accident",
+  "utc": "2026-12-27T04:17:12.555589+00:00"
+}

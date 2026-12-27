@@ -1,0 +1,9 @@
+{
+  "data_sha256": "145c6ee3e9fe93f6666468e8bfff875c3b3135830fdafa0f77a3008629034b18",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 1800,
+  "source": "which_marriage",
+  "utc": "2026-12-27T04:17:56.710503+00:00"
+}

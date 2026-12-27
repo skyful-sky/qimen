@@ -1,0 +1,9 @@
+{
+  "data_sha256": "89bc581ebd6ba40fa0ba2db107e37c377812584ef8e8270c707c81f425b56dde",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 197,
+  "source": "medical_record",
+  "utc": "2026-12-27T04:16:49.614835+00:00"
+}

@@ -1,0 +1,198 @@
+{
+  "claim": {
+    "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+    "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+    "manifest_sha256": "89917ece30628c4b98dfd049fe9f34f66261ca815ad08aea133380aae51395cf",
+    "utc": "2026-12-27T04:09:28.444643+00:00"
+  },
+  "completed": "2026-12-27T04:18:04.552603+00:00",
+  "summary": {
+    "family": {
+      "denominator": 24872,
+      "missing": 1863,
+      "observed": 23009
+    },
+    "life": {
+      "accidental": {
+        "path": "reports/terminal/life/accidental.json.zst",
+        "sha256": "d173e2da5fb8cc97b36ac1ac23a58001c2039616aa7c4ba9e1167815efd5fd03"
+      },
+      "acute_cause": {
+        "path": "reports/terminal/life/acute_cause.json.zst",
+        "sha256": "46e188c83fadab3d35af9c8723cb767dd2ff80a88ae88d4bc490910e3b12b0d8"
+      },
+      "degree_doctor": {
+        "path": "reports/terminal/life/degree_doctor.json.zst",
+        "sha256": "50f883da3551630ffa4f79252bc5c0a20f93bffda7fcf8bc42a04d1b435693dc"
+      },
+      "degree_high": {
+        "path": "reports/terminal/life/degree_high.json.zst",
+        "sha256": "7e4b669455b389dc586cec6b4c6f24bab060b741f33f6bba34ab7cfc7d62be16"
+      },
+      "divorced": {
+        "path": "reports/terminal/life/divorced.json.zst",
+        "sha256": "5d969823f2040dee701c6df1bda962ab02431b28c59ae9a42f290acd6bccd3c8"
+      },
+      "medical_record": {
+        "path": "reports/terminal/life/medical_record.json.zst",
+        "sha256": "42f9355c8ceb320571b8a5dfa0433daaabde9fefb6b16ca1eb909b99b3a7b8b5"
+      },
+      "parent": {
+        "path": "reports/terminal/life/parent.json.zst",
+        "sha256": "9f011bb8149fd3f66d3deb6c3f485f7a49790ada374c5c4a6a34e6c40b98847f"
+      },
+      "spouse": {
+        "path": "reports/terminal/life/spouse.json.zst",
+        "sha256": "88322283aa35db20d4b60c4c5cb8be61619c0d2ee312ab0df59f9d823784d9d3"
+      },
+      "wealth_up": null,
+      "when_acute_fatal": {
+        "path": "reports/terminal/life/when_acute_fatal.json.zst",
+        "sha256": "096f0c724ed9a6c3f113b5f4ed3c3c891a959995c73b1ef6fde46d9833901ea1"
+      },
+      "when_award": {
+        "path": "reports/terminal/life/when_award.json.zst",
+        "sha256": "78c6e6834026be092940195e70753cc57edba82e2b99f82e0fec71ae968928ed"
+      },
+      "when_birth_child": {
+        "path": "reports/terminal/life/when_birth_child.json.zst",
+        "sha256": "d67384aa73d5138d97dd60871740886be405f1ca160451051038ea57df7d1fb7"
+      },
+      "when_conviction": {
+        "path": "reports/terminal/life/when_conviction.json.zst",
+        "sha256": "d4dfafd2f150522d0a615a3d6c816ec050cf64d0e7131ecc72495216c62a812e"
+      },
+      "when_country_move": null,
+      "when_divorce": {
+        "path": "reports/terminal/life/when_divorce.json.zst",
+        "sha256": "cff67e56bd4d968d04bb61ee1f83f8bcbf6f95f048f7925f88e8e41ff1783db2"
+      },
+      "when_enrolment": {
+        "path": "reports/terminal/life/when_enrolment.json.zst",
+        "sha256": "1c1e071310e676ac8f105def31e63669d35d512151474af891457a8ab666ee57"
+      },
+      "when_fatal_accident": {
+        "path": "reports/terminal/life/when_fatal_accident.json.zst",
+        "sha256": "df380c2844d5ed0c8e21b9b7ef11badd228cb8650d78ada7deb15509a9440e40"
+      },
+      "when_graduate": {
+        "path": "reports/terminal/life/when_graduate.json.zst",
+        "sha256": "0b0b1fb79d3aa64a3281de9019ebd010e1c772bd7235f4e7b9c87833421f02e9"
+      },
+      "when_health": null,
+      "when_marriage": {
+        "path": "reports/terminal/life/when_marriage.json.zst",
+        "sha256": "a837f07fd3475f199b676fa3420d8e4cfa68d83ea59480a59da7d35445d03740"
+      },
+      "when_position": {
+        "path": "reports/terminal/life/when_position.json.zst",
+        "sha256": "fcb7df8109f569c8fe6d676ff7da5af4fb2542ac154251eb77a31a2da5cc1c15"
+      },
+      "which_acute_fatal": {
+        "path": "reports/terminal/life/which_acute_fatal.json.zst",
+        "sha256": "7f85f2c041158b1e6b70bff32fa8d8092e287ddd1fa38ad7469373fe62365117"
+      },
+      "which_award": {
+        "path": "reports/terminal/life/which_award.json.zst",
+        "sha256": "c3c3174c3877220eb7e858509779eb9c2f1a116d79cc225a148fd9dae120619b"
+      },
+      "which_birth_child": {
+        "path": "reports/terminal/life/which_birth_child.json.zst",
+        "sha256": "e2c9c055224910dcccce7dcd09441c4c6df45992b6849ae515ec2724a1ceb571"
+      },
+      "which_conviction": {
+        "path": "reports/terminal/life/which_conviction.json.zst",
+        "sha256": "012f81de1514ff340b3fc8938ec394296a4eeb217559bdd3d24abde7c184298a"
+      },
+      "which_country_move": {
+        "path": "reports/terminal/life/which_country_move.json.zst",
+        "sha256": "fb41679e7649c3ddc8dd31d8eaaa01c181357684d0ce87c1347f44b4b397749e"
+      },
+      "which_divorce": {
+        "path": "reports/terminal/life/which_divorce.json.zst",
+        "sha256": "727f98b1210390a182cc76e49e3f7432de73c2f4e0d3fd443ea70342250679da"
+      },
+      "which_enrolment": {
+        "path": "reports/terminal/life/which_enrolment.json.zst",
+        "sha256": "9a2c08c872d23ea19f23ea697608f34720fcabc4669684c432cd22feeed28d84"
+      },
+      "which_fatal_accident": {
+        "path": "reports/terminal/life/which_fatal_accident.json.zst",
+        "sha256": "01a26d9b0f18de9a5ea2daabd3fee698a917a41bf2c54162a613aaa0b6ed8c81"
+      },
+      "which_graduate": {
+        "path": "reports/terminal/life/which_graduate.json.zst",
+        "sha256": "4446da7e739376f83fbc3ca8cb58fef52dcdcf9ff30de417a531198bae02de51"
+      },
+      "which_health": {
+        "path": "reports/terminal/life/which_health.json.zst",
+        "sha256": "dddd5844220a06eeb91b92af0df9e562dcc884e555dcd36c355ebd009bf3ba20"
+      },
+      "which_marriage": {
+        "path": "reports/terminal/life/which_marriage.json.zst",
+        "sha256": "8916a1aaf2d530fae1b5855e7bba29a9d949391823ccab7082c425d02c81d689"
+      },
+      "which_position": {
+        "path": "reports/terminal/life/which_position.json.zst",
+        "sha256": "e33e319f97e9f7ce356be226db9053f99f13294f70a3a99405e6bdd606b13b4b"
+      }
+    },
+    "panel": {
+      "conservative_gold": {
+        "path": "reports/terminal/panel/conservative_gold.json.zst",
+        "sha256": "371f2bbb8c3f87ccff7667fb361a97b201cac6ed9b66df2bb3eb6994f375e6e5"
+      },
+      "gold": {
+        "path": "reports/terminal/panel/gold.json.zst",
+        "sha256": "2e098b874587e653b4d250728ae22cabb846103e8e8159a1964c3d286fa1fa5b"
+      },
+      "pooled": {
+        "path": "reports/terminal/panel/pooled.json.zst",
+        "sha256": "524a98600b9f70265da8f6f5c7c747b6693eb790e2aeefba09abc9a5352b3ba7"
+      },
+      "silver": {
+        "path": "reports/terminal/panel/silver.json.zst",
+        "sha256": "0262bdb5ead2b3fcced3affa47f4b0a570ae83d352ef4141a2542b8a494940c4"
+      }
+    },
+    "prediction_sha256": "69f9bc790bb35dfe41c8ab100dcb0c1348cabfa94ba44a57b79ca7cfcac06fe5",
+    "source": {
+      "annual": {
+        "path": "reports/terminal/source/annual.json.zst",
+        "sha256": "39e88534151b5f6b525e4d3360074052d89c83c9dec60b796cd8cd8f50e4d1dc"
+      },
+      "cura": {
+        "path": "reports/terminal/source/cura.json.zst",
+        "sha256": "7c041664f0dddcd1cf1902ffd4d1ae26a9d859955e2515e6a2690cb1fb9f3584"
+      },
+      "east_asian": {
+        "path": "reports/terminal/source/east_asian.json.zst",
+        "sha256": "c2fda85c6910a342ba7b83a34a79fed72f3479a10224b1e1c5b712f1784fae69"
+      },
+      "fomc": {
+        "path": "reports/terminal/source/fomc.json.zst",
+        "sha256": "0beb60017d0cfe92954e9a331892db8d14ccc65413756d2e5acafcd8d351bab2"
+      },
+      "football": {
+        "path": "reports/terminal/source/football.json.zst",
+        "sha256": "55e0a736bcb6f7a3f1b7b904646ea536ffd6da5b50717e96385f3807d2a69969"
+      },
+      "market": {
+        "path": "reports/terminal/source/market.json.zst",
+        "sha256": "df0490ace5fd26aff6cad7327936f86dd8716746fb1035b9b88afb87467c9333"
+      },
+      "occupation": {
+        "path": "reports/terminal/source/occupation.json.zst",
+        "sha256": "ccc61ea2e3d7d0253b7f4a7e9dc6aaafa9bf51ed31854d3078dd3b209d51cb40"
+      },
+      "quake": {
+        "path": "reports/terminal/source/quake.json.zst",
+        "sha256": "7892e35364730df44ab59261141171f12cda3f340894695a11f5903c8e9a42cd"
+      },
+      "wikidata": {
+        "path": "reports/terminal/source/wikidata.json.zst",
+        "sha256": "52b7294dd75f64be8076b26abe16ee6d1098d3de9014eda8e7ac8d9747794a44"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "data_sha256": "ed60d4d9331d77f7ed6b29921078140b186b837258eff6f46be92bd21ec97848",
+  "freeze_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "git_sha": "64e3a118dad5d50ada9ea861e6d9892549ee0d0e",
+  "part": "confirmation",
+  "rows": 1800,
+  "source": "which_enrolment",
+  "utc": "2026-12-27T04:17:43.735751+00:00"
+}
