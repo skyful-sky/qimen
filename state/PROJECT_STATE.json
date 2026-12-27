@@ -1,6 +1,6 @@
 {
   "stage": "Stage 6",
-  "updated_utc": "2026-12-27T04:40:37.096672+00:00",
+  "updated_utc": "2026-12-27T09:17:08.808189+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -778,12 +778,19 @@
         "market": 7695,
         "football": 12724,
         "tolerance": 5e-16
+      },
+      "cli_sha256": "db6aa3179f0570b8ac0a994ff89ba1f607f920f9724501d8fc0418c415be0a9c",
+      "historical_transport_check": {
+        "polymarket": 2,
+        "epl": 1,
+        "football": 3,
+        "metaculus_hidden": 1
       }
     }
   },
   "active_hypotheses": [],
   "next": [
-    "實作前瞻公開來源、只追加存證及自動結算，完成真實乾跑與首批。"
+    "驗證並推送唯一的省額度工作流，然後從已推送的推論版本取新報價，乾跑、存證與核對。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [

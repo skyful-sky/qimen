@@ -150,16 +150,16 @@ def consensus(feed, quote):
 
 def predict(feed, key, deadline, info):
     p = consensus(feed, info["quote"])
-    return dict(
-        kind="forecast",
-        key=f"{feed}:{key}",
-        due=stamp(deadline),
-        evidence=info,
-        route="T0",
-        p=p,
-        p0=p,
-        abstain=True,
-    )
+    return {
+        "kind": "forecast",
+        "key": f"{feed}:{key}",
+        "due": stamp(deadline),
+        "evidence": info,
+        "route": "T0",
+        "p": p,
+        "p0": p,
+        "abstain": True,
+    }
 
 
 def losses(p, y):
