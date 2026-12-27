@@ -1,6 +1,6 @@
 {
   "stage": "Stage 6",
-  "updated_utc": "2026-12-27T09:17:08.808189+00:00",
+  "updated_utc": "2026-12-27T09:19:25.593474+00:00",
   "vault_sealed": false,
   "vault_materialized": true,
   "unseal_count": 1,
@@ -785,12 +785,19 @@
         "epl": 1,
         "football": 3,
         "metaculus_hidden": 1
+      },
+      "workflow_sha256": "28b4e3106ada262ce5f51f0233bda453a50a3ad5ebeab0485780325310980d08",
+      "actionlint": "1.7.12",
+      "smoke": {
+        "batch_and_verify_s": 3.797,
+        "replay_dry_s": 3.151,
+        "replay_new": 0
       }
     }
   },
   "active_hypotheses": [],
   "next": [
-    "驗證並推送唯一的省額度工作流，然後從已推送的推論版本取新報價，乾跑、存證與核對。"
+    "確認遠端工作流可用後，從已推送版本即時乾跑並發表首批前瞻存證。"
   ],
   "source_files_verified": 146,
   "exposed_editions": [
