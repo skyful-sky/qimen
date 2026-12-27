@@ -1,0 +1,23 @@
+{
+  "bootstrap": 5000,
+  "confirmatory_denominator": 24872,
+  "files": {
+    "audit/MEASUREMENT.md": "44ce2b70c009a0e8ba50ef50f8f84a21d8a7601aeacabc5297da72ee965a003d",
+    "audit/__init__.py": "5c7a9981435580b71d88d27577c3f2287474b8e70431b86cb4281534676a0522",
+    "audit/check_open.py": "05973b46e6872888d6cf4c4ed7a1880970b6765f84f6455bf2527fb8c0f24137",
+    "audit/gate3.py": "5019b558738190c7ef6b49ccb4be4564dfd72769583c575c79e5d5266a90b764",
+    "audit/observe.py": "d02ec90ec2bbec66847dc3583e98fa53abb573a302add2bd2d25f17f3d6158e4",
+    "tests/test_gate3_measurement.py": "13802ad2bd449846d07ba5d3775d904c25e8de47f4dea13aabc9ce1a12fd928b"
+  },
+  "formal_entry": "scripts/unseal_vault_once.py",
+  "frozen_sha256": "3a803c51270e9cd4c8def8ecb52b3238676c6c5adeeaa830c59c2ef0c1d4a227",
+  "permutations": 1000,
+  "population": [
+    "mapped",
+    "any_changed",
+    "specific"
+  ],
+  "purpose": "同次評分的描述統計，無新增效度檢定，不選模型。",
+  "registered_utc": "2026-12-27T04:08:44.000866+00:00",
+  "validated_discovery_tasks": 39
+}

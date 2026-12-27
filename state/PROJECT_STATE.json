@@ -1,6 +1,6 @@
 {
   "stage": "Stage 5",
-  "updated_utc": "2026-12-27T04:03:43.208180+00:00",
+  "updated_utc": "2026-12-27T04:08:44.000866+00:00",
   "vault_sealed": true,
   "vault_materialized": true,
   "unseal_count": 0,
@@ -657,7 +657,8 @@
     "G3": {
       "status": "pending",
       "authorization_sha256": "5956476bd2a640617da4e4928989ae5ff0c25674d4dd378ed5d5e6e00a6745c5",
-      "planned": 24872
+      "planned": 24872,
+      "measurement_sha256": "607e56f34be611047c58aaa76cfe475528501297180d8360546c694b04e9b180"
     },
     "G4": "pending"
   },
